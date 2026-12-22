@@ -8,16 +8,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 INSUFFICIENT_HISTORY_COLUMNS = [
     "account_id",
     "total_debit_days",
@@ -42,7 +32,7 @@ def detect_unusual_debit_activity_with_metadata(
     """
     if df.empty:
         return (
-            pd.DataFrame(columns=ALERT_COLUMNS),
+            pd.DataFrame(columns=config.ALERT_COLUMNS),
             pd.DataFrame(columns=INSUFFICIENT_HISTORY_COLUMNS),
         )
 
@@ -63,7 +53,7 @@ def detect_unusual_debit_activity_with_metadata(
 
     if debits.empty:
         return (
-            pd.DataFrame(columns=ALERT_COLUMNS),
+            pd.DataFrame(columns=config.ALERT_COLUMNS),
             pd.DataFrame(columns=INSUFFICIENT_HISTORY_COLUMNS),
         )
 
@@ -150,22 +140,6 @@ def detect_unusual_debit_activity_with_metadata(
                 )
 
     return (
-        pd.DataFrame(alert_rows, columns=ALERT_COLUMNS),
+        pd.DataFrame(alert_rows, columns=config.ALERT_COLUMNS),
         pd.DataFrame(insufficient_rows, columns=INSUFFICIENT_HISTORY_COLUMNS),
     )
-
-
-def detect_unusual_debit_activity(
-    df: pd.DataFrame,
-    std_multiplier: float | None = None,
-    min_history_days: int | None = None,
-    include_failed_pending: bool | None = None,
-) -> pd.DataFrame:
-    """Convenience wrapper returning only the R07 alert DataFrame."""
-    alerts_df, _ = detect_unusual_debit_activity_with_metadata(
-        df,
-        std_multiplier=std_multiplier,
-        min_history_days=min_history_days,
-        include_failed_pending=include_failed_pending,
-    )
-    return alerts_df

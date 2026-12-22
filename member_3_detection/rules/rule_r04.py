@@ -11,16 +11,6 @@ from .. import config
 
 EARTH_RADIUS_KM = 6371.0
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
     """Compute great-circle distance in kilometers between two WGS84 coordinates."""
@@ -64,7 +54,7 @@ def detect_distant_location_transactions(
     safely (never assumed suspicious simply because strings differ).
     """
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     max_min = config.R04_MAX_TIME_MINUTES if max_time_minutes is None else int(max_time_minutes)
     min_km = config.R04_MIN_DISTANCE_KM if min_distance_km is None else float(min_distance_km)
@@ -78,7 +68,7 @@ def detect_distant_location_transactions(
     if excl_neg:
         work = work.loc[work["transaction_amount"] > 0]
     if work.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     has_lat_lon_cols = {"latitude", "longitude"}.issubset(work.columns)
     rule_name = str(config.RULE_METADATA["R04"]["name"])
@@ -137,4 +127,4 @@ def detect_distant_location_transactions(
             prev_row = row
             prev_coords = curr_coords
 
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

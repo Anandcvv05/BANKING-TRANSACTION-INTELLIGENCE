@@ -6,16 +6,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def detect_rapid_transactions(
     df: pd.DataFrame,
@@ -30,7 +20,7 @@ def detect_rapid_transactions(
     and transactions from different accounts are never grouped together.
     """
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     window_min = config.R02_WINDOW_MINUTES if window_minutes is None else int(window_minutes)
     min_count = config.R02_MIN_TXN_COUNT if min_txn_count is None else int(min_txn_count)
@@ -44,9 +34,9 @@ def detect_rapid_transactions(
     if excl_neg:
         work = work.loc[work["transaction_amount"] > 0]
     if work.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
-    window_seconds = window_minutes_to_sec(window_min)
+    window_seconds = float(window_min) * 60.0
     rule_name = str(config.RULE_METADATA["R02"]["name"])
     rows = []
 
@@ -112,9 +102,4 @@ def detect_rapid_transactions(
                     }
                 )
 
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
-
-
-def window_minutes_to_sec(minutes: int) -> float:
-    """Convert minutes to seconds."""
-    return float(minutes) * 60.0
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

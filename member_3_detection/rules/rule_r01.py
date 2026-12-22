@@ -6,16 +6,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def detect_high_value_transactions(
     df: pd.DataFrame,
@@ -24,7 +14,7 @@ def detect_high_value_transactions(
 ) -> pd.DataFrame:
     """Flag transactions whose amount exceeds the configurable high-value threshold."""
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     limit = config.R01_HIGH_VALUE_THRESHOLD if threshold is None else float(threshold)
     include_non_success = (
@@ -40,7 +30,7 @@ def detect_high_value_transactions(
 
     flagged = work.loc[mask].sort_values(["transaction_timestamp", "transaction_id"])
     if flagged.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     rule_name = str(config.RULE_METADATA["R01"]["name"])
     rows = []
@@ -62,4 +52,4 @@ def detect_high_value_transactions(
                 "related_transaction_ids": "",
             }
         )
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

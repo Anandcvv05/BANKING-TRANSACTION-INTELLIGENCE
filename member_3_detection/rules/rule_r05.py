@@ -9,16 +9,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def detect_repeated_failures_then_success(
     df: pd.DataFrame,
@@ -32,7 +22,7 @@ def detect_repeated_failures_then_success(
     failure buffer after a matched sequence so earlier failures are never double-counted.
     """
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     min_fails = config.R05_MIN_FAILED_COUNT if min_failed_count is None else int(min_failed_count)
     win_min = config.R05_WINDOW_MINUTES if window_minutes is None else int(window_minutes)
@@ -102,4 +92,4 @@ def detect_repeated_failures_then_success(
                 failed_buf.clear()
             # Pending transactions do not count as failures and do not break the streak
 
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

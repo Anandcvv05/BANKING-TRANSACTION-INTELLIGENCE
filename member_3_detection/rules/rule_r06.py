@@ -8,16 +8,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def detect_inactive_or_blocked_account_transactions(
     df: pd.DataFrame,
@@ -25,7 +15,7 @@ def detect_inactive_or_blocked_account_transactions(
 ) -> pd.DataFrame:
     """Flag all transactions belonging to Inactive or Blocked accounts (never Active)."""
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     targets = {
         s.strip().lower()
@@ -40,7 +30,7 @@ def detect_inactive_or_blocked_account_transactions(
         ["transaction_timestamp", "transaction_id"]
     )
     if flagged.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     rule_name = str(config.RULE_METADATA["R06"]["name"])
     rows = []
@@ -62,4 +52,4 @@ def detect_inactive_or_blocked_account_transactions(
                 "related_transaction_ids": "",
             }
         )
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

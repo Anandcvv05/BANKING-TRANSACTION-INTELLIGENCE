@@ -8,8 +8,8 @@ from typing import Dict
 
 import pandas as pd
 
+from . import config
 from .rules import (
-    ALERT_COLUMNS,
     detect_distant_location_transactions,
     detect_high_daily_volume,
     detect_high_value_transactions,
@@ -63,7 +63,7 @@ def run_all_detection_rules(valid_df: pd.DataFrame) -> RuleExecutionResult:
             subset=["transaction_id", "detection_rule"], keep="first"
         ).reset_index(drop=True)
     else:
-        combined = pd.DataFrame(columns=ALERT_COLUMNS)
+        combined = pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     for rule_id, rdf in by_rule.items():
         logger.info("Rule %s generated %d alert(s) (%d unique txns)", rule_id, len(rdf), rdf["transaction_id"].nunique() if not rdf.empty else 0)

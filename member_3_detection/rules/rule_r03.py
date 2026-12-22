@@ -6,16 +6,6 @@ import pandas as pd
 
 from .. import config
 
-ALERT_COLUMNS = [
-    "transaction_id",
-    "account_id",
-    "detection_rule",
-    "rule_name",
-    "reason_for_flagging",
-    "rule_metric_value",
-    "related_transaction_ids",
-]
-
 
 def detect_high_daily_volume(
     df: pd.DataFrame,
@@ -24,7 +14,7 @@ def detect_high_daily_volume(
 ) -> pd.DataFrame:
     """Flag all transactions on account-days exceeding the daily transaction count limit."""
     if df.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     limit = config.R03_MAX_DAILY_TXNS if max_daily_txns is None else int(max_daily_txns)
     excl_neg = (
@@ -37,7 +27,7 @@ def detect_high_daily_volume(
     if excl_neg:
         work = work.loc[work["transaction_amount"] > 0]
     if work.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     work["_date_key"] = pd.to_datetime(work["transaction_date"], errors="coerce").dt.strftime("%Y-%m-%d")
     daily_counts = (
@@ -50,7 +40,7 @@ def detect_high_daily_volume(
         ["account_id", "_date_key", "transaction_timestamp", "transaction_id"]
     )
     if flagged.empty:
-        return pd.DataFrame(columns=ALERT_COLUMNS)
+        return pd.DataFrame(columns=config.ALERT_COLUMNS)
 
     rule_name = str(config.RULE_METADATA["R03"]["name"])
     rows = []
@@ -70,4 +60,4 @@ def detect_high_daily_volume(
                 "related_transaction_ids": "",
             }
         )
-    return pd.DataFrame(rows, columns=ALERT_COLUMNS)
+    return pd.DataFrame(rows, columns=config.ALERT_COLUMNS)

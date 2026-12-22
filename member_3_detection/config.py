@@ -62,9 +62,14 @@ REQUIRED_TRANSACTION_COLUMNS = [
     "transaction_status",
 ]
 
-REQUIRED_ACCOUNT_COLUMNS = [
+ALERT_COLUMNS = [
+    "transaction_id",
     "account_id",
-    "account_status",
+    "detection_rule",
+    "rule_name",
+    "reason_for_flagging",
+    "rule_metric_value",
+    "related_transaction_ids",
 ]
 
 ALLOWED_TRANSACTION_TYPES = {"Credit", "Debit"}
