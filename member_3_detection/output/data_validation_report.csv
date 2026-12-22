@@ -1,0 +1,12 @@
+source_row_index,transaction_id,account_id,severity,issue_category,details
+-1,TXN001525,ACC0001,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -2955.71 (merchant=Amazon India Refund) retained as refund/reversal.
+-1,TXN001526,ACC0019,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -1328.40 (merchant=Flipkart Order Reversal) retained as refund/reversal.
+-1,TXN001527,ACC0001,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -1406.18 (merchant=Metro Card Cashback) retained as refund/reversal.
+-1,TXN001528,ACC0002,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -4157.73 (merchant=Swiggy Cancelled Return) retained as refund/reversal.
+-1,TXN001529,ACC0009,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -1564.78 (merchant=HDFC Chargeback Reversed) retained as refund/reversal.
+-1,TXN001530,ACC0004,WARNING,NEGATIVE_REFUND_AMOUNT,Negative Credit amount -1908.34 (merchant=Airline Ticket Refund) retained as refund/reversal.
+-1,TXN001563,ACC0004,WARNING,MISSING_TRANSACTION_LOCATION,transaction_location is NULL/blank; skipped during R04 Haversine distance checks.
+-1,TXN001565,ACC0004,WARNING,MISSING_TRANSACTION_LOCATION,transaction_location is NULL/blank; skipped during R04 Haversine distance checks.
+-1,TXN001562,ACC0004,WARNING,MISSING_MERCHANT_NAME,Optional merchant_name is NULL/blank; transaction retained.
+-1,TXN001564,ACC0004,WARNING,MISSING_MERCHANT_NAME,Optional merchant_name is NULL/blank; transaction retained.
+-1,TXN001566,ACC0004,WARNING,MISSING_MERCHANT_NAME,Optional merchant_name is NULL/blank; transaction retained.

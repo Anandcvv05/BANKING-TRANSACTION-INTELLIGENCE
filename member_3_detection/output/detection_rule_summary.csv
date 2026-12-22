@@ -1,0 +1,8 @@
+detection_rule,rule_name,description,rule_weight,alert_count,unique_transactions_flagged,unique_accounts_flagged,total_amount_involved,low_risk_txns,medium_risk_txns,high_risk_txns
+R01,High-Value Transaction,"Transaction amount exceeds ₹100,000.00",2,12,12,10,6611562.48,6,0,6
+R02,Multiple Transactions Within 10 Minutes,Same account performs >= 2 transactions within a rolling 10-minute window,2,48,48,10,594991.42,13,25,10
+R03,High Daily Transaction Volume,Account performs more than 10 transactions in one calendar day,2,25,25,1,121730.55,0,25,0
+R04,Distant Locations Within Short Time,Consecutive transactions > 100 km apart (Haversine) within 60 minutes,3,11,11,11,225224.53,0,7,4
+R05,Repeated Failures Followed by Success,At least 3 failed transactions followed by a successful transaction within 60 minutes,3,4,4,1,194000.0,0,0,4
+R06,Inactive or Blocked Account Transaction,Transaction attempted or completed on an Inactive or Blocked account,5,18,18,18,407782.35,0,0,18
+R07,Unusually High Debit Activity,Daily debit total exceeds historical mean + (3 × std) using strictly prior history (min 3 debit days),3,33,33,23,4131597.94,0,17,16

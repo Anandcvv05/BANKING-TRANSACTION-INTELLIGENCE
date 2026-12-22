@@ -1,0 +1,25 @@
+metric,value
+total_transactions_examined,1523
+transactions_flagged,104
+total_rule_alerts,151
+unique_accounts_flagged,55
+r01_alerts,12
+r02_alerts,48
+r03_alerts,25
+r04_alerts,11
+r05_alerts,4
+r06_alerts,18
+r07_alerts,33
+low_risk_count,19
+medium_risk_count,49
+high_risk_count,36
+accounts_low_risk_count,4
+accounts_medium_risk_count,19
+accounts_high_risk_count,32
+validation_input_rows,1523
+validation_excluded_rows,0
+validation_warning_count,11
+r07_insufficient_history_accounts,33
+data_source,csv
+data_source_details,Cleaned CSV datasets in `datasets/cleaned` (read-only fallback)
+run_timestamp_utc,2026-12-22 05:58:41 UTC
