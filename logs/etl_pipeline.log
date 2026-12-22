@@ -1,0 +1,127 @@
+2026-12-22 03:59:04 | INFO     | banking_etl | ============================================================
+2026-12-22 03:59:04 | INFO     | banking_etl | Starting Banking Transaction Intelligence ETL Pipeline
+2026-12-22 03:59:04 | INFO     | banking_etl | Raw dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw | Processed dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/processed | Reports dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/reports
+2026-12-22 03:59:04 | INFO     | banking_etl | ============================================================
+2026-12-22 03:59:04 | INFO     | banking_etl | === STAGE 1: EXTRACT ===
+2026-12-22 03:59:04 | ERROR    | banking_etl | Missing required raw dataset file(s):
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/customers.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/accounts.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/branches.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/transactions.csv
+Place the original CSV files in data/raw/ before running the pipeline.
+2026-12-22 03:59:04 | ERROR    | banking_etl | ETL Pipeline FAILED: Missing required raw dataset file(s):
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/customers.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/accounts.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/branches.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/transactions.csv
+Place the original CSV files in data/raw/ before running the pipeline.
+Traceback (most recent call last):
+  File "/home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/python/etl_pipeline.py", line 145, in run_pipeline
+    raw_datasets, raw_hashes_before = extract_datasets(raw_dir, stage_records, logger)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/python/etl_pipeline.py", line 112, in extract_datasets
+    raise FileNotFoundError(msg)
+FileNotFoundError: Missing required raw dataset file(s):
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/customers.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/accounts.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/branches.csv
+  - /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw/transactions.csv
+Place the original CSV files in data/raw/ before running the pipeline.
+2026-12-22 04:01:21 | INFO     | banking_etl | ============================================================
+2026-12-22 04:01:21 | INFO     | banking_etl | Starting Banking Transaction Intelligence ETL Pipeline
+2026-12-22 04:01:21 | INFO     | banking_etl | Raw dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw | Processed dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/processed | Reports dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/reports
+2026-12-22 04:01:21 | INFO     | banking_etl | ============================================================
+2026-12-22 04:01:21 | INFO     | banking_etl | === STAGE 1: EXTRACT ===
+2026-12-22 04:01:21 | INFO     | banking_etl | Loaded dataset 'customers' from customers.csv using encoding 'utf-8-sig' (134 rows x 7 cols)
+2026-12-22 04:01:21 | INFO     | banking_etl | Columns [customers]: ['customer_id', 'customer_name', 'email', 'phone_number', 'city', 'state', 'registration_date']
+2026-12-22 04:01:21 | INFO     | banking_etl | Loaded dataset 'accounts' from accounts.csv using encoding 'utf-8-sig' (196 rows x 7 cols)
+2026-12-22 04:01:21 | INFO     | banking_etl | Columns [accounts]: ['account_id', 'customer_id', 'account_type', 'branch_name', 'account_open_date', 'account_status', 'available_balance']
+2026-12-22 04:01:21 | INFO     | banking_etl | Loaded dataset 'branches' from branches.csv using encoding 'utf-8-sig' (15 rows x 5 cols)
+2026-12-22 04:01:21 | INFO     | banking_etl | Columns [branches]: ['branch_id', 'branch_name', 'city', 'state', 'branch_manager']
+2026-12-22 04:01:21 | INFO     | banking_etl | Loaded dataset 'transactions' from transactions.csv using encoding 'utf-8-sig' (1578 rows x 10 cols)
+2026-12-22 04:01:21 | INFO     | banking_etl | Columns [transactions]: ['transaction_id', 'account_id', 'transaction_date', 'transaction_time', 'transaction_type', 'transaction_amount', 'transaction_mode', 'merchant_name', 'transaction_location', 'transaction_status']
+2026-12-22 04:01:21 | INFO     | banking_etl | === STAGE 2: EXPLORE ===
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [customers] rows=134 cols=7 exact_dups=3 dup_ids=4 missing_cells=4 format_anomalies={'invalid_email_format': 2, 'invalid_registration_date_format': 2} ref_issues={}
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [customers] inferred_types={'customer_id': 'string', 'customer_name': 'string', 'email': 'string', 'phone_number': 'string', 'city': 'string', 'state': 'string', 'registration_date': 'string'}
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [branches] rows=15 cols=5 exact_dups=1 dup_ids=2 missing_cells=1 format_anomalies={} ref_issues={}
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [branches] inferred_types={'branch_id': 'string', 'branch_name': 'string', 'city': 'string', 'state': 'string', 'branch_manager': 'string'}
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [accounts] rows=196 cols=7 exact_dups=3 dup_ids=4 missing_cells=2 format_anomalies={'invalid_available_balance_numeric': 1} ref_issues={'missing_customer_references': 3, 'missing_branch_name_references': 2}
+2026-12-22 04:01:21 | INFO     | banking_etl | PROFILE [accounts] inferred_types={'account_id': 'string', 'customer_id': 'string', 'account_type': 'string', 'branch_name': 'string', 'account_open_date': 'date', 'account_status': 'string', 'available_balance': 'string'}
+2026-12-22 04:01:22 | INFO     | banking_etl | PROFILE [transactions] rows=1578 cols=10 exact_dups=8 dup_ids=10 missing_cells=14 format_anomalies={'invalid_transaction_date_format': 3, 'invalid_transaction_time_format': 3, 'invalid_transaction_amount_numeric': 3} ref_issues={'missing_account_references': 6}
+2026-12-22 04:01:22 | INFO     | banking_etl | PROFILE [transactions] inferred_types={'transaction_id': 'string', 'account_id': 'string', 'transaction_date': 'date', 'transaction_time': 'date', 'transaction_type': 'string', 'transaction_amount': 'numeric', 'transaction_mode': 'string', 'merchant_name': 'string', 'transaction_location': 'string', 'transaction_status': 'string'}
+2026-12-22 04:01:22 | INFO     | banking_etl | === STAGE 3: VALIDATE ===
+2026-12-22 04:01:23 | INFO     | banking_etl | VALIDATE [customers] issues=18 duplicates=5 missing_cells=4 ref_issues=0
+2026-12-22 04:01:23 | INFO     | banking_etl | VALIDATE [branches] issues=5 duplicates=3 missing_cells=1 ref_issues=0
+2026-12-22 04:01:23 | INFO     | banking_etl | VALIDATE [accounts] issues=23 duplicates=5 missing_cells=2 ref_issues=6
+2026-12-22 04:01:23 | INFO     | banking_etl | VALIDATE [transactions] issues=327 duplicates=13 missing_cells=14 ref_issues=9
+2026-12-22 04:01:23 | INFO     | banking_etl | === STAGE 4: CLEAN ===
+2026-12-22 04:01:23 | INFO     | banking_etl | CLEAN [customers] standardized 134 records
+2026-12-22 04:01:23 | INFO     | banking_etl | CLEAN [branches] standardized 15 records
+2026-12-22 04:01:23 | INFO     | banking_etl | CLEAN [accounts] standardized 196 records
+2026-12-22 04:01:23 | INFO     | banking_etl | CLEAN [transactions] standardized 1578 records
+2026-12-22 04:01:23 | INFO     | banking_etl | === STAGE 5: CLASSIFY ===
+2026-12-22 04:01:23 | INFO     | banking_etl | CLASSIFY [customers] total=134 VALID=119 INVALID=12 INCOMPLETE=3
+2026-12-22 04:01:23 | INFO     | banking_etl | CLASSIFY [branches] total=15 VALID=11 INVALID=3 INCOMPLETE=1
+2026-12-22 04:01:23 | INFO     | banking_etl | CLASSIFY [accounts] total=196 VALID=179 INVALID=15 INCOMPLETE=2
+2026-12-22 04:01:23 | INFO     | banking_etl | CLASSIFY [transactions] total=1578 VALID=1523 INVALID=48 INCOMPLETE=7
+2026-12-22 04:01:23 | INFO     | banking_etl | === STAGE 6: GENERATE REPORTS ===
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported data_quality_report.csv (373 rows)
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported data_quality_summary.csv (4 rows)
+2026-12-22 04:01:23 | INFO     | banking_etl | === STAGE 7: EXPORT CLEANED CSV FILES ===
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported cleaned_customers.csv (119 eligible unique records)
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported cleaned_branches.csv (11 eligible unique records)
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported cleaned_accounts.csv (179 eligible unique records)
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported cleaned_transactions.csv (1523 eligible unique records)
+2026-12-22 04:01:23 | INFO     | banking_etl | Verified raw dataset SHA-256 hashes are unchanged.
+2026-12-22 04:01:23 | INFO     | banking_etl | === STAGE 8: FINAL SUMMARY ===
+2026-12-22 04:01:23 | INFO     | banking_etl | Exported processing_summary.csv (27 rows)
+2026-12-22 04:01:23 | INFO     | banking_etl | ETL Pipeline completed SUCCESSFULLY.
+2026-12-22 04:01:51 | INFO     | banking_etl | ============================================================
+2026-12-22 04:01:51 | INFO     | banking_etl | Starting Banking Transaction Intelligence ETL Pipeline
+2026-12-22 04:01:51 | INFO     | banking_etl | Raw dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/raw | Processed dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/processed | Reports dir: /home/antigravity/BANKING-TRANSACTION-INTELLIGENCE/data/reports
+2026-12-22 04:01:51 | INFO     | banking_etl | ============================================================
+2026-12-22 04:01:51 | INFO     | banking_etl | === STAGE 1: EXTRACT ===
+2026-12-22 04:01:51 | INFO     | banking_etl | Loaded dataset 'customers' from customers.csv using encoding 'utf-8-sig' (134 rows x 7 cols)
+2026-12-22 04:01:51 | INFO     | banking_etl | Columns [customers]: ['customer_id', 'customer_name', 'email', 'phone_number', 'city', 'state', 'registration_date']
+2026-12-22 04:01:51 | INFO     | banking_etl | Loaded dataset 'accounts' from accounts.csv using encoding 'utf-8-sig' (196 rows x 7 cols)
+2026-12-22 04:01:51 | INFO     | banking_etl | Columns [accounts]: ['account_id', 'customer_id', 'account_type', 'branch_name', 'account_open_date', 'account_status', 'available_balance']
+2026-12-22 04:01:51 | INFO     | banking_etl | Loaded dataset 'branches' from branches.csv using encoding 'utf-8-sig' (15 rows x 5 cols)
+2026-12-22 04:01:51 | INFO     | banking_etl | Columns [branches]: ['branch_id', 'branch_name', 'city', 'state', 'branch_manager']
+2026-12-22 04:01:51 | INFO     | banking_etl | Loaded dataset 'transactions' from transactions.csv using encoding 'utf-8-sig' (1578 rows x 10 cols)
+2026-12-22 04:01:51 | INFO     | banking_etl | Columns [transactions]: ['transaction_id', 'account_id', 'transaction_date', 'transaction_time', 'transaction_type', 'transaction_amount', 'transaction_mode', 'merchant_name', 'transaction_location', 'transaction_status']
+2026-12-22 04:01:51 | INFO     | banking_etl | === STAGE 2: EXPLORE ===
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [customers] rows=134 cols=7 exact_dups=3 dup_ids=4 missing_cells=4 format_anomalies={'invalid_email_format': 2, 'invalid_registration_date_format': 2} ref_issues={}
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [customers] inferred_types={'customer_id': 'string', 'customer_name': 'string', 'email': 'string', 'phone_number': 'string', 'city': 'string', 'state': 'string', 'registration_date': 'string'}
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [branches] rows=15 cols=5 exact_dups=1 dup_ids=2 missing_cells=1 format_anomalies={} ref_issues={}
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [branches] inferred_types={'branch_id': 'string', 'branch_name': 'string', 'city': 'string', 'state': 'string', 'branch_manager': 'string'}
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [accounts] rows=196 cols=7 exact_dups=3 dup_ids=4 missing_cells=2 format_anomalies={'invalid_available_balance_numeric': 1} ref_issues={'missing_customer_references': 3, 'missing_branch_name_references': 2}
+2026-12-22 04:01:51 | INFO     | banking_etl | PROFILE [accounts] inferred_types={'account_id': 'string', 'customer_id': 'string', 'account_type': 'string', 'branch_name': 'string', 'account_open_date': 'date', 'account_status': 'string', 'available_balance': 'string'}
+2026-12-22 04:01:52 | INFO     | banking_etl | PROFILE [transactions] rows=1578 cols=10 exact_dups=8 dup_ids=10 missing_cells=14 format_anomalies={'invalid_transaction_date_format': 3, 'invalid_transaction_time_format': 3, 'invalid_transaction_amount_numeric': 3} ref_issues={'missing_account_references': 6}
+2026-12-22 04:01:52 | INFO     | banking_etl | PROFILE [transactions] inferred_types={'transaction_id': 'string', 'account_id': 'string', 'transaction_date': 'date', 'transaction_time': 'time', 'transaction_type': 'string', 'transaction_amount': 'numeric', 'transaction_mode': 'string', 'merchant_name': 'string', 'transaction_location': 'string', 'transaction_status': 'string'}
+2026-12-22 04:01:52 | INFO     | banking_etl | === STAGE 3: VALIDATE ===
+2026-12-22 04:01:53 | INFO     | banking_etl | VALIDATE [customers] issues=18 duplicates=5 missing_cells=4 ref_issues=0
+2026-12-22 04:01:53 | INFO     | banking_etl | VALIDATE [branches] issues=5 duplicates=3 missing_cells=1 ref_issues=0
+2026-12-22 04:01:53 | INFO     | banking_etl | VALIDATE [accounts] issues=23 duplicates=5 missing_cells=2 ref_issues=6
+2026-12-22 04:01:53 | INFO     | banking_etl | VALIDATE [transactions] issues=327 duplicates=13 missing_cells=14 ref_issues=9
+2026-12-22 04:01:53 | INFO     | banking_etl | === STAGE 4: CLEAN ===
+2026-12-22 04:01:53 | INFO     | banking_etl | CLEAN [customers] standardized 134 records
+2026-12-22 04:01:53 | INFO     | banking_etl | CLEAN [branches] standardized 15 records
+2026-12-22 04:01:53 | INFO     | banking_etl | CLEAN [accounts] standardized 196 records
+2026-12-22 04:01:53 | INFO     | banking_etl | CLEAN [transactions] standardized 1578 records
+2026-12-22 04:01:53 | INFO     | banking_etl | === STAGE 5: CLASSIFY ===
+2026-12-22 04:01:53 | INFO     | banking_etl | CLASSIFY [customers] total=134 VALID=119 INVALID=12 INCOMPLETE=3
+2026-12-22 04:01:53 | INFO     | banking_etl | CLASSIFY [branches] total=15 VALID=11 INVALID=3 INCOMPLETE=1
+2026-12-22 04:01:53 | INFO     | banking_etl | CLASSIFY [accounts] total=196 VALID=179 INVALID=15 INCOMPLETE=2
+2026-12-22 04:01:53 | INFO     | banking_etl | CLASSIFY [transactions] total=1578 VALID=1523 INVALID=48 INCOMPLETE=7
+2026-12-22 04:01:53 | INFO     | banking_etl | === STAGE 6: GENERATE REPORTS ===
+2026-12-22 04:01:53 | INFO     | banking_etl | Exported data_quality_report.csv (373 rows)
+2026-12-22 04:01:53 | INFO     | banking_etl | Exported data_quality_summary.csv (4 rows)
+2026-12-22 04:01:53 | INFO     | banking_etl | === STAGE 7: EXPORT CLEANED CSV FILES ===
+2026-12-22 04:01:53 | INFO     | banking_etl | Exported cleaned_customers.csv (119 eligible unique records)
+2026-12-22 04:01:53 | INFO     | banking_etl | Exported cleaned_branches.csv (11 eligible unique records)
+2026-12-22 04:01:53 | INFO     | banking_etl | Exported cleaned_accounts.csv (179 eligible unique records)
+2026-12-22 04:01:54 | INFO     | banking_etl | Exported cleaned_transactions.csv (1523 eligible unique records)
+2026-12-22 04:01:54 | INFO     | banking_etl | Verified raw dataset SHA-256 hashes are unchanged.
+2026-12-22 04:01:54 | INFO     | banking_etl | === STAGE 8: FINAL SUMMARY ===
+2026-12-22 04:01:54 | INFO     | banking_etl | Exported processing_summary.csv (27 rows)
+2026-12-22 04:01:54 | INFO     | banking_etl | ETL Pipeline completed SUCCESSFULLY.

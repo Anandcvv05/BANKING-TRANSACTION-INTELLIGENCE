@@ -1,0 +1,197 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+ACC0001,CUST0001,Savings,Kolkata Park Street,01/05/2023,Active,739330.96
+ACC0002,CUST0002,Savings,Jaipur Malviya Nagar,20-09-2023,Active,112254.21
+ACC0003,CUST0003,Current,New Delhi Connaught Place,01-Jan-2023,Active,381832.32
+ACC0004,CUST0004,Savings,Chennai Anna Nagar,2023-06-19,Active,259870.83
+ACC0005,CUST0005,Savings,Andheri West,21/06/2022,Active,422630.43
+ACC0006,CUST0006,Current,Kolkata Park Street,14-02-2024,active,-6036.00
+ACC0007,CUST0007,Savings,Chennai Anna Nagar,23-Sep-2022,Active,80013.33
+ACC0008,CUST0008,Savings,Chennai Anna Nagar,2022-12-09,Active,"₹481,085.59"
+ACC0009,CUST0009,current,Mumbai Main,04/02/2024,Active,16522.43
+ACC0010,CUST0010,Savings,pune camp,14-09-2022,Active,107338.91
+ACC0011,CUST0011,Savings,Kolkata Park Street,23-Aug-2023,Active,Rs. 101692.32
+ACC0012,CUST0012,Current,Bengaluru MG Road,2024-05-05,active,721578.95
+ACC0013,CUST0013,Savings,Kochi Central,12/06/2024,Active,740284.09
+ACC0014,CUST0014,Savings,Andheri West,05-10-2023,Active,328937.15
+ACC0015,CUST0015,CA,Kolkata Park Street,03-Jan-2024,Active,152822.52
+ACC0016,CUST0016,Savings,Kolkata Park Street,2023-10-11,Active,"₹568,941.93"
+ACC0017,CUST0017,Savings,Jaipur Malviya Nagar,02/06/2024,Active,599637.07
+ACC0018,CUST0018,Current,Mumbai Main,19-04-2024,active,-5323.00
+ACC0019,CUST0019,Savings,Chennai Anna Nagar,23-Jul-2024,Active,272144.44
+ACC0020,CUST0020,Savings,pune camp,2025-03-24,Active,696371.73
+ACC0021,CUST0021,Current,Pune Camp,22/06/2022,Active,539056.45
+ACC0022,CUST0022,Savings,Jaipur Malviya Nagar,21-02-2025,Active,Rs. 55920.54
+ACC0023,CUST0023,Savings,Chennai Anna Nagar,17-Mar-2023,Active,301421.03
+ACC0024,CUST0024,Current,New Delhi Connaught Place,2023-04-16,active,"₹729,039.53"
+ACC0025,CUST0025,Savings,Andheri West,06/04/2024,Active,-350.00
+ACC0026,CUST0026,Savings,Pune Camp,29-07-2023,Active,30568.53
+ACC0027,CUST0027,current,Andheri West,20-Jun-2022,Active,224095.09
+ACC0028,CUST0028,Savings,Chennai Anna Nagar,2023-08-27,Active,521199.85
+ACC0029,CUST0029,Savings,Jaipur Malviya Nagar,27/02/2025,Active,246377.68
+ACC0030,CUST0030,CA,mumbai main,22-02-2024,active,57001.18
+ACC0031,CUST0031,Savings,Kolkata Park Street,22-Apr-2024,Active,660296.92
+ACC0032,CUST0032,Savings,Kolkata Park Street,2025-03-26,Active,"₹505,190.91"
+ACC0033,CUST0033,Current,Chennai Anna Nagar,22/03/2024,Active,Rs. 384956.32
+ACC0034,CUST0034,Savings,Jaipur Malviya Nagar,18-01-2024,Active,406971.25
+ACC0035,CUST0035,Savings,Chennai Anna Nagar,07-Aug-2023,Active,373549.70
+ACC0036,CUST0036,current,Chennai Anna Nagar,2023-11-17,active,434774.42
+ACC0037,CUST0037,Savings,Jaipur Malviya Nagar,11/02/2024,Active,597421.52
+ACC0038,CUST0038,Savings,Ahmedabad Navrangpura,14-06-2023,Active,257870.84
+ACC0039,CUST0039,Current,New Delhi Connaught Place,05-Jul-2025,Active,220118.75
+ACC0040,CUST0040,Savings,chennai anna nagar,2024-04-13,Active,"₹149,539.96"
+ACC0041,CUST0041,Savings,Mumbai Main,14/09/2025,Active,337134.80
+ACC0042,CUST0042,Current,Andheri West,31-10-2025,active,287793.14
+ACC0043,CUST0043,Savings,New Delhi Connaught Place,15-Jul-2023,Active,459453.81
+ACC0044,CUST0044,Savings,Pune Camp,2023-02-28,Active,Rs. 260054.63
+ACC0045,CUST0045,current,New Delhi Connaught Place,31/07/2023,Active,8215.32
+ACC0046,CUST0046,Savings,Bengaluru MG Road,08-12-2024,Active,127982.84
+ACC0047,CUST0047,Savings,New Delhi Connaught Place,06-Oct-2024,Active,662164.03
+ACC0048,CUST0048,Current,Andheri West,2024-09-15,active,"₹411,588.30"
+ACC0049,CUST0049,Savings,New Delhi Connaught Place,15/01/2024,Active,82097.02
+ACC0050,CUST0050,Savings,andheri west,03-06-2022,Active,253248.13
+ACC0051,CUST0051,Current,Chennai Anna Nagar,04-Oct-2022,Active,109912.99
+ACC0052,CUST0052,Savings,Bengaluru MG Road,2024-01-16,Active,449567.35
+ACC0053,CUST0053,Savings,Kochi Central,23/10/2024,Active,717771.92
+ACC0054,CUST0054,current,Ahmedabad Navrangpura,04-07-2023,active,154875.83
+ACC0055,CUST0055,Savings,Mumbai Main,11-Apr-2024,Active,Rs. 96200.91
+ACC0056,CUST0056,Savings,New Delhi Connaught Place,2024-08-02,Active,"₹194,460.30"
+ACC0057,CUST0057,Current,Bengaluru MG Road,08/05/2023,Active,162790.05
+ACC0058,CUST0058,Savings,Bengaluru MG Road,03-11-2024,Active,5920.78
+ACC0059,CUST0059,Savings,Kolkata Park Street,25-Apr-2023,Active,654322.78
+ACC0060,CUST0060,CA,mumbai main,2023-05-19,active,523663.44
+ACC0061,CUST0061,Savings,New Delhi Connaught Place,18/02/2023,Active,438483.92
+ACC0062,CUST0062,Savings,Andheri West,05-02-2024,Active,173968.18
+ACC0063,CUST0063,current,New Delhi Connaught Place,20-Jan-2025,Active,571541.01
+ACC0064,CUST0064,Savings,Kolkata Park Street,2023-10-09,Active,"₹694,997.44"
+ACC0065,CUST0065,Savings,Ahmedabad Navrangpura,06/04/2025,Active,31460.99
+ACC0066,CUST0066,Current,Hyderabad Banjara Hills,06-12-2024,active,Rs. 215058.80
+ACC0067,CUST0067,Savings,Ahmedabad Navrangpura,30-Aug-2024,Active,91072.78
+ACC0068,CUST0068,Savings,Kochi Central,2025-06-25,Active,655966.97
+ACC0069,CUST0069,Current,Andheri West,15/01/2023,Active,303327.81
+ACC0070,CUST0070,Savings,ahmedabad navrangpura,17-07-2024,Active,13657.63
+ACC0071,CUST0071,Savings,Chennai Anna Nagar,17-Feb-2024,Active,113940.29
+ACC0072,CUST0072,current,Chennai Anna Nagar,2023-01-10,active,"₹461,332.30"
+ACC0073,CUST0073,Savings,Mumbai Main,27/05/2023,Active,636702.16
+ACC0074,CUST0074,Savings,Mumbai Main,03-02-2023,Active,669272.37
+ACC0075,CUST0075,CA,Jaipur Malviya Nagar,26-Oct-2023,Active,374222.50
+ACC0076,CUST0076,Savings,Kolkata Park Street,2023-07-09,Active,257693.45
+ACC0077,CUST0077,Savings,Hyderabad Banjara Hills,03/11/2024,Active,Rs. 33232.60
+ACC0078,CUST0078,Current,Mumbai Main,29-02-2024,active,200156.53
+ACC0079,CUST0079,Savings,Bengaluru MG Road,04-Sep-2025,Active,678080.94
+ACC0080,CUST0080,Savings,mumbai main,2022-10-21,Active,"₹715,966.13"
+ACC0081,CUST0081,current,Ahmedabad Navrangpura,10/05/2025,Active,465724.30
+ACC0082,CUST0082,Savings,Mumbai Main,17-05-2023,Active,299762.13
+ACC0083,CUST0083,Savings,New Delhi Connaught Place,18-Jan-2023,Active,125298.51
+ACC0084,CUST0084,Current,Jaipur Malviya Nagar,2024-12-10,active,204449.36
+ACC0085,CUST0085,Savings,Mumbai Main,25/07/2025,Active,132494.54
+ACC0086,CUST0086,Savings,Hyderabad Banjara Hills,31-05-2024,Active,712240.11
+ACC0087,CUST0087,Current,Ahmedabad Navrangpura,15-Mar-2025,Active,466031.82
+ACC0088,CUST0088,Savings,Andheri West,2025-05-04,Active,"₹39,085.61"
+ACC0089,CUST0089,Savings,Hyderabad Banjara Hills,12/01/2024,Active,561082.83
+ACC0090,CUST0090,current,new delhi connaught place,26-01-2024,active,261362.56
+ACC0091,CUST0091,Savings,Chennai Anna Nagar,03-Jan-2025,Active,168606.72
+ACC0092,CUST0092,Savings,Kochi Central,2022-08-01,Active,203737.97
+ACC0093,CUST0093,Current,Kochi Central,15/03/2025,Active,609210.59
+ACC0094,CUST0094,Savings,Kochi Central,12-06-2023,Active,123351.82
+ACC0095,CUST0095,Savings,Ahmedabad Navrangpura,22-Jul-2025,Active,729725.30
+ACC0096,CUST0096,Current,Kochi Central,2024-11-14,active,"₹848,082.11"
+ACC0097,CUST0097,Savings,Kochi Central,25/02/2023,Active,565993.63
+ACC0098,CUST0098,Savings,Kochi Central,11-05-2024,Active,227847.59
+ACC0099,CUST0099,current,Hyderabad Banjara Hills,29-Jul-2024,Active,Rs. 428072.43
+ACC0100,CUST0100,Savings,kolkata park street,2023-03-02,Active,487272.21
+ACC0101,CUST0101,Savings,Mumbai Main,26/01/2024,Active,48706.51
+ACC0102,CUST0102,Current,Andheri West,21-10-2023,active,196229.08
+ACC0103,CUST0103,Savings,Andheri West,31-Oct-2024,Active,212092.02
+ACC0104,CUST0104,Savings,Chennai Anna Nagar,2025-04-02,Active,"₹824,231.74"
+ACC0105,CUST0105,CA,Kochi Central,14/10/2022,Active,600512.24
+ACC0106,CUST0106,Savings,Jaipur Malviya Nagar,06-06-2025,Active,639883.88
+ACC0107,CUST0107,Savings,Kolkata Park Street,27-May-2025,Active,336207.91
+ACC0108,CUST0108,current,Hyderabad Banjara Hills,2024-08-13,active,651110.52
+ACC0109,CUST0109,Savings,Kochi Central,30/04/2024,Active,562847.77
+ACC0110,CUST0110,Savings,andheri west,10-03-2023,Active,Rs. 206832.29
+ACC0111,CUST0111,Current,Kochi Central,22-Feb-2025,Active,110081.22
+ACC0112,CUST0112,Savings,Jaipur Malviya Nagar,2025-05-05,Active,"₹116,141.37"
+ACC0113,CUST0113,Savings,Jaipur Malviya Nagar,25/09/2024,Active,594752.90
+ACC0114,CUST0114,Current,Ahmedabad Navrangpura,18-09-2023,active,309282.99
+ACC0115,CUST0115,Savings,Hyderabad Banjara Hills,02-Apr-2023,Active,202448.17
+ACC0116,CUST0116,Savings,Pune Camp,2023-05-21,Active,24689.36
+ACC0117,CUST0117,current,Ahmedabad Navrangpura,03/10/2024,Active,11458.31
+ACC0118,CUST0118,Savings,Andheri West,15-03-2024,Active,226193.53
+ACC0119,CUST0119,Savings,Kolkata Park Street,26-Jan-2023,Active,311427.03
+ACC0120,CUST0001,CA,jaipur malviya nagar,2023-12-15,active,"₹339,689.66"
+ACC0121,CUST0002,Savings,Hyderabad Banjara Hills,28/07/2025,Active,Rs. 181857.41
+ACC0122,CUST0003,Savings,Hyderabad Banjara Hills,12-10-2023,Active,177055.85
+ACC0123,CUST0004,Current,Bengaluru MG Road,26-Jul-2023,Active,698745.85
+ACC0124,CUST0005,Savings,Bengaluru MG Road,2025-06-11,Active,105395.86
+ACC0125,CUST0006,Savings,Bengaluru MG Road,05/06/2023,Active,604387.84
+ACC0126,CUST0007,current,Kochi Central,14-03-2024,active,65601.78
+ACC0127,CUST0008,Savings,Kolkata Park Street,11-Sep-2022,Active,119533.64
+ACC0128,CUST0009,Savings,Jaipur Malviya Nagar,2025-09-29,Active,"₹180,612.00"
+ACC0129,CUST0010,Current,Chennai Anna Nagar,17/09/2023,Active,19676.59
+ACC0130,CUST0011,Savings,new delhi connaught place,09-11-2024,Active,72904.73
+ACC0131,CUST0012,Savings,Kochi Central,08-Jan-2023,Active,177836.24
+ACC0132,CUST0013,Current,Bengaluru MG Road,2025-03-05,active,Rs. 413187.20
+ACC0133,CUST0014,Savings,Kochi Central,15/06/2022,Active,615609.03
+ACC0134,CUST0015,Savings,Kolkata Park Street,22-09-2025,Active,390908.55
+ACC0135,CUST0016,current,Bengaluru MG Road,17-Jun-2022,Active,463129.68
+ACC0136,CUST0017,Savings,Kochi Central,2022-08-18,Active,"₹171,935.67"
+ACC0137,CUST0018,Savings,Kochi Central,24/05/2025,Active,547400.79
+ACC0138,CUST0019,Current,Jaipur Malviya Nagar,19-12-2024,active,572079.14
+ACC0139,CUST0020,Savings,Kochi Central,24-Jul-2025,Active,387104.93
+ACC0140,CUST0021,Savings,kolkata park street,2025-09-11,Active,250522.03
+ACC0141,CUST0022,Current,Bengaluru MG Road,06/11/2023,Active,742773.86
+ACC0142,CUST0023,Savings,Ahmedabad Navrangpura,13-07-2025,Active,478365.01
+ACC0143,CUST0024,Savings,Hyderabad Banjara Hills,19-Feb-2024,Active,Rs. 93903.15
+ACC0144,CUST0025,current,Kochi Central,2023-10-11,active,"₹245,069.30"
+ACC0145,CUST0026,Savings,Mumbai Main,28/02/2023,Active,513444.48
+ACC0146,CUST0027,Savings,Mumbai Main,24-12-2023,Active,268445.83
+ACC0147,CUST0028,Current,New Delhi Connaught Place,17-Apr-2024,Active,375570.96
+ACC0148,CUST0029,Savings,Pune Camp,2025-04-21,Active,131612.47
+ACC0149,CUST0030,Savings,Andheri West,04/09/2022,Active,91201.75
+ACC0150,CUST0031,CA,kolkata park street,12-03-2025,active,6261.51
+ACC0151,CUST0032,Savings,Bengaluru MG Road,18-Aug-2025,Active,132878.33
+ACC0152,CUST0033,Savings,Hyderabad Banjara Hills,2024-12-23,Active,"₹493,953.77"
+ACC0153,CUST0034,current,Ahmedabad Navrangpura,06/06/2022,Active,318783.97
+ACC0154,CUST0035,Savings,Kolkata Park Street,12-07-2022,Active,Rs. 267593.59
+ACC0155,CUST0036,Savings,Hyderabad Banjara Hills,07-Oct-2023,Active,51788.37
+ACC0156,CUST0037,Current,Pune Camp,2022-11-02,dormant,293218.41
+ACC0157,CUST0038,Savings,New Delhi Connaught Place,02/03/2025,Inactive,505454.27
+ACC0158,CUST0039,Savings,Chennai Anna Nagar,15-01-2023,Inactive,95957.53
+ACC0159,CUST0040,Current,Andheri West,24-Nov-2022,dormant,499614.36
+ACC0160,CUST0041,Savings,bengaluru mg road,2023-08-09,Inactive,"₹612,174.42"
+ACC0161,CUST0042,Savings,Hyderabad Banjara Hills,02/06/2022,Inactive,75661.44
+ACC0162,CUST0043,current,Chennai Anna Nagar,04-10-2025,dormant,724940.01
+ACC0163,CUST0044,Savings,New Delhi Connaught Place,25-Aug-2023,Inactive,742096.85
+ACC0164,CUST0045,Savings,New Delhi Connaught Place,2024-02-06,Inactive,516778.96
+ACC0165,CUST0046,CA,Kolkata Park Street,21/12/2024,dormant,Rs. 391468.58
+ACC0166,CUST0047,Savings,Kolkata Park Street,11-05-2024,Inactive,174516.10
+ACC0167,CUST0048,Savings,Jaipur Malviya Nagar,21-Nov-2022,Inactive,385794.18
+ACC0168,CUST0049,Current,Mumbai Main,2022-12-02,dormant,"₹630,815.10"
+ACC0169,CUST0050,Savings,Kolkata Park Street,24/10/2022,Inactive,54062.47
+ACC0170,CUST0051,Savings,hyderabad banjara hills,15-09-2024,Inactive,148528.11
+ACC0171,CUST0052,current,Andheri West,22-Nov-2022,Blocked,747094.47
+ACC0172,CUST0053,Savings,Hyderabad Banjara Hills,2022-10-02,frozen,524598.46
+ACC0173,CUST0054,Savings,Ahmedabad Navrangpura,07/01/2023,Blocked,416989.07
+ACC0174,CUST0055,Current,Pune Camp,18-11-2023,frozen,50271.79
+ACC0175,CUST0056,Savings,Mumbai Main,23-Jan-2024,Blocked,170629.78
+ACC0176,CUST0057,Savings,New Delhi Connaught Place,2025-01-08,frozen,"₹210,921.76"
+ACC0177,CUST0058,Current,Kochi Central,30/04/2024,Blocked,664814.08
+ACC0178,CUST0059,Savings,Bengaluru MG Road,29-07-2025,frozen,268211.17
+ACC0179,CUST0060,Savings,Kolkata Park Street,07-Jul-2025,Blocked,593534.29
+ACC0180,CUST0061,current,kolkata park street,2024-11-10,frozen,742861.45
+ACC0001,CUST0001,Savings,Kolkata Park Street,01/05/2023,Active,739330.96
+ACC0011,CUST0011,Savings,Kolkata Park Street,23-Aug-2023,Active,Rs. 101692.32
+ACC0021,CUST0021,Current,Pune Camp,22/06/2022,Active,539056.45
+ACC0180,CUST0001,Savings,Mumbai Main,2024-02-10,Blocked,999999.00
+ACC0181,CUST9991,Savings,Mumbai Main,2025-01-15,Active,25000.00
+ACC0182,CUST9992,Savings,Mumbai Main,2025-01-15,Active,25000.00
+ACC0183,CUST9993,Savings,Mumbai Main,2025-01-15,Active,25000.00
+ACC0184,CUST0002,Current,Ghost Branch,2025-02-01,Active,42000.00
+ACC0185,CUST0002,Current,Legacy Branch X,2025-02-01,Active,42000.00
+ACC0186,CUST0003,Fixed Deposit,Andheri West,2025-02-15,Active,100000.00
+ACC0187,CUST0004,Loan,Pune Camp,2025-03-01,Active,50000.00
+ACC0188,CUST0005,Savings,Bengaluru MG Road,2025-03-05,SuspendedXYZ,15000.00
+ACC0189,CUST0006,Current,Chennai Anna Nagar,2025-03-08,PendingKYC,18000.00
+ACC0190,CUST0007,Savings,Hyderabad Banjara Hills,2025-03-10,Active,BAD_BAL
+ACC0191,CUST0008,Savings,Kochi Central,,Active,12000.00
+ACC0192,CUST0009,Current,,2025-04-01,Active,22000.00

@@ -18,7 +18,7 @@ A production-quality Python ETL and Data Quality pipeline that ingests banking m
 BANKING-TRANSACTION-INTELLIGENCE/
 ├── dashboard/              # Team dashboard deliverables (Mission 05)
 ├── data/
-│   ├── raw/                # Original read-only CSVs (gitignored)
+│   ├── raw/                # Original read-only CSVs (synthetic demo data)
 │   ├── processed/          # MySQL-ready cleaned CSV outputs
 │   └── reports/            # Data-quality & processing summary CSVs
 ├── database/               # Team MySQL database artifacts (Mission 02)
@@ -115,7 +115,7 @@ pytest tests/ -v
 - Built extraction, profiling, validation, duplicate differentiation, cleaning, classification, reporting, and MySQL-preparation modules.
 - Implemented automated `pytest` tests verifying all core ETL and data-quality behaviors.
 - Authored complete technical documentation and execution guides.
-- **Dataset Status:** Since the initial GitHub repository contained no CSV files, deterministic synthetic hackathon-aligned datasets (matching the official Day 02 Data Pack schema and embedding all incident/anomaly scenarios) were generated in `data/raw/` (gitignored) per user request and can be swapped with official datasets anytime.
+- **Dataset Status:** Since the initial GitHub repository contained no CSV files, deterministic synthetic hackathon-aligned datasets (matching the official Day 02 Data Pack schema and embedding all incident/anomaly scenarios) were generated in `data/raw/` and committed per explicit user request; swap them with official datasets anytime.
 
 ## Latest Verified Execution Results
 

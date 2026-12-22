@@ -1,0 +1,1579 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status
+TXN000001,ACC0141,2026-11-30,19:41:43,DR,"₹2,552.15",imps,MakeMyTrip Travel,Mumbai,completed
+TXN000002,ACC0019,19/11/2026,11:50,Credit,13048.17,NEFT,Westside Apparel,Bengaluru,Success
+TXN000003,ACC0003,21-10-2026,09:39 PM,Credit,11107.84,Card,Tata Power Utility,Lucknow,Success
+TXN000004,ACC0147,24-Oct-2026,12:49:53 PM,Debit,3533.13,Card,Indian Oil Fuel,Jaipur,Success
+TXN000005,ACC0056,2026-11-07,07:11:34,Debit,33340.58,NEFT,Croma Electronics,Mumbai,Success
+TXN000006,ACC0037,07/10/2026,18:23,Credit,8873.37,ATM,Tata Power Utility,Ahmedabad,Success
+TXN000007,ACC0089,27-10-2026,07:29 PM,Credit,14669.58,ATM,Tata Power Utility,New Delhi,Success
+TXN000008,ACC0056,04-Oct-2026,09:10:04 AM,Debit,19731.46,NEFT,MakeMyTrip Travel,Bengaluru,Success
+TXN000009,ACC0016,2026-10-10,11:34:36,Debit,10212.04,NEFT,Amazon India,Hyderabad,Success
+TXN000010,ACC0103,08/10/2026,07:23,Debit,21131.63,UPI,Flipkart Marketplace,Lucknow,Success
+TXN000011,ACC0024,09-10-2026,06:15 PM,Debit,1206.02,Card,BookMyShow Events,Pune,Success
+TXN000012,ACC0135,25-Oct-2026,07:22:28 PM,Debit,7274.68,NEFT,Apollo Pharmacy,Jaipur,Success
+TXN000013,ACC0076,2026-11-02,09:51:20,Debit,3016.18,ATM,Tata Power Utility,Pune,Success
+TXN000014,ACC0127,05/10/2026,07:34,Debit,27955.46,NEFT,Swiggy Foods,Bengaluru,Success
+TXN000015,ACC0027,21-11-2026,08:08 PM,Credit,19837.95,imps,Urban Company,Mumbai,Success
+TXN000016,ACC0057,24-Nov-2026,08:05:01 AM,Debit,14133.47,IMPS,Amazon India,Jaipur,Success
+TXN000017,ACC0079,2026-10-28,11:00:16,Debit,27049.24,UPI,Amazon India,Chennai,completed
+TXN000018,ACC0102,13/12/2026,08:58,Debit,"₹29,018.83",IMPS,Cafe Coffee Day,Kochi,Success
+TXN000019,ACC0118,18-12-2026,03:20 PM,Debit,8330.19,IMPS,Airtel Broadband,Bengaluru,Success
+TXN000020,ACC0095,05-Nov-2026,07:35:11 AM,DR,13868.51,UPI,Cafe Coffee Day,Mumbai,Success
+TXN000021,ACC0055,2026-10-15,19:09:26,Credit,14393.06,UPI,Metro Cash & Carry,Jaipur,Success
+TXN000022,ACC0122,03/12/2026,15:59,Debit,5344.12,NEFT,Airtel Broadband,Hyderabad,successful
+TXN000023,ACC0074,26-11-2026,03:52 PM,Debit,11316.09,UPI,Tata Power Utility,Lucknow,Success
+TXN000024,ACC0116,07-Oct-2026,10:56:45 PM,credit,5304.21,NEFT,MedPlus Health,Chennai,Success
+TXN000025,ACC0005,2026-11-14,22:36:48,Debit,6225.37,ATM,Amazon India,Jaipur,Success
+TXN000026,ACC0108,28/11/2026,19:49,Credit,17801.11,IMPS,Reliance Fresh,Kochi,Success
+TXN000027,ACC0007,16-11-2026,01:11 PM,Debit,26083.33,IMPS,Amazon India,Pune,Success
+TXN000028,ACC0090,06-Dec-2026,09:07:20 AM,Debit,14636.68,UPI,BookMyShow Events,Mumbai,Success
+TXN000029,ACC0013,2026-10-06,17:08:01,Debit,2483.12,neft,MakeMyTrip Travel,Kochi,Success
+TXN000030,ACC0127,22/10/2026,18:03,Credit,Rs. 10300.52,NEFT,Swiggy Foods,New Delhi,Success
+TXN000031,ACC0026,27-11-2026,06:30 AM,Debit,32644.12,Card,Flipkart Marketplace,Mumbai,Success
+TXN000032,ACC0136,09-Oct-2026,07:25:38 AM,Debit,18812.47,Debit Card,Blue Dart Courier,Lucknow,Success
+TXN000033,ACC0027,2026-10-19,19:35:06,Debit,254.49,NEFT,Starbucks India,Mumbai,completed
+TXN000034,ACC0142,02/11/2026,14:32,Credit,34936.61,Card,Indian Oil Fuel,Bengaluru,Success
+TXN000035,ACC0111,17-10-2026,05:36 PM,Credit,"₹14,485.50",UPI,Tata Power Utility,Kolkata,Success
+TXN000036,ACC0071,05-Dec-2026,08:10:22 PM,Debit,34516.16,ATM,BigBasket Online,Mumbai,Success
+TXN000037,ACC0096,2026-10-05,15:21:52,Debit,12257.81,NEFT,Apollo Pharmacy,Kochi,Success
+TXN000038,ACC0015,19/11/2026,14:00,Debit,2403.30,NEFT,Blue Dart Courier,Kolkata,Success
+TXN000039,ACC0029,04-12-2026,10:25 AM,DR,24956.78,NEFT,MedPlus Health,Mumbai,Pending
+TXN000040,ACC0075,10-Oct-2026,01:01:17 PM,Debit,14891.32,Card,Reliance Fresh,Chennai,Success
+TXN000041,ACC0091,2026-11-08,06:35:58,Credit,30328.46,ATM,Croma Electronics,Kolkata,Success
+TXN000042,ACC0031,08/12/2026,22:22,Debit,19488.18,IMPS,Airtel Broadband,Jaipur,Success
+TXN000043,ACC0005,27-10-2026,10:24 AM,Debit,11145.37,atm,Croma Electronics,Bengaluru,successful
+TXN000044,ACC0134,08-Dec-2026,03:39:15 PM,Debit,25375.46,IMPS,Airtel Broadband,New Delhi,Success
+TXN000045,ACC0008,2026-12-09,19:11:44,Debit,22681.63,IMPS,Apollo Pharmacy,Hyderabad,Failed
+TXN000046,ACC0099,02/10/2026,06:37,Credit,24093.01,UPI,Starbucks India,Lucknow,Success
+TXN000047,ACC0083,11-11-2026,11:01 AM,debit,11852.47,UPI,Urban Company,Hyderabad,Success
+TXN000048,ACC0075,08-Nov-2026,08:09:53 AM,Debit,5318.54,UPI,MakeMyTrip Travel,Kolkata,Failed
+TXN000049,ACC0042,2026-10-11,21:18:50,Credit,15396.61,NEFT,Swiggy Foods,Mumbai,completed
+TXN000050,ACC0106,08/11/2026,12:45,Debit,2585.13,Card,Blue Dart Courier,Mumbai,Success
+TXN000051,ACC0080,23-10-2026,05:22 PM,Debit,23517.18,Card,MedPlus Health,Kochi,Success
+TXN000052,ACC0045,01-Oct-2026,10:41:54 PM,Credit,"₹12,335.18",ATM,MedPlus Health,Kolkata,Success
+TXN000053,ACC0103,2026-12-22,16:43:03,Debit,23856.00,IMPS,Airtel Broadband,New Delhi,Pending
+TXN000054,ACC0007,06/10/2026,17:55,Debit,12057.13,NEFT,Starbucks India,Mumbai,Success
+TXN000055,ACC0011,01-11-2026,07:28 PM,Credit,814.31,NEFT,Apollo Pharmacy,Lucknow,Success
+TXN000056,ACC0107,31-Oct-2026,10:53:35 PM,Debit,1840.16,UPI,Airtel Broadband,New Delhi,Success
+TXN000057,ACC0047,2026-11-11,11:24:35,Debit,9059.03,card,Reliance Fresh,Kochi,Success
+TXN000058,ACC0043,10/12/2026,12:03,CR,5676.65,Card,Croma Electronics,New Delhi,Success
+TXN000059,ACC0025,17-11-2026,05:33 PM,Debit,Rs. 13799.98,Card,DMart Retail,Pune,Success
+TXN000060,ACC0014,14-Nov-2026,08:56:49 PM,Debit,14072.02,NEFT,Zomato Dining,Kolkata,Success
+TXN000061,ACC0028,2026-12-08,15:04:16,Credit,18677.91,Card,MakeMyTrip Travel,Kochi,Success
+TXN000062,ACC0055,14/10/2026,09:44,Debit,22079.45,Card,Amazon India,Mumbai,Success
+TXN000063,ACC0030,08-11-2026,10:13 PM,Debit,25529.13,Debit Card,Amazon India,Pune,Pending
+TXN000064,ACC0040,07-Dec-2026,08:26:01 AM,Credit,4307.27,UPI,Amazon India,Bengaluru,Failed
+TXN000065,ACC0119,2026-10-20,07:05:35,Credit,10750.12,Card,DMart Retail,Bengaluru,completed
+TXN000066,ACC0129,22/11/2026,09:59,Debit,4750.04,UPI,Cafe Coffee Day,Mumbai,Success
+TXN000067,ACC0034,07-12-2026,08:28 PM,Debit,22918.56,NEFT,Tata Power Utility,Kochi,Success
+TXN000068,ACC0010,17-Dec-2026,08:53:32 PM,Debit,11207.49,Card,Reliance Fresh,Mumbai,Success
+TXN000069,ACC0040,2026-10-03,20:15:47,Credit,"₹13,227.79",IMPS,Croma Electronics,Kochi,Success
+TXN000070,ACC0007,02/12/2026,17:59,debit,18328.17,ATM,BigBasket Online,Chennai,Pending
+TXN000071,ACC0034,28-10-2026,10:08 AM,Credit,6444.02,imps,Flipkart Marketplace,Lucknow,Success
+TXN000072,ACC0132,13-Dec-2026,11:28:54 AM,Debit,3961.51,NEFT,Reliance Fresh,Kochi,Success
+TXN000073,ACC0038,2026-12-12,10:29:39,Credit,30807.53,UPI,Zomato Dining,Mumbai,Success
+TXN000074,ACC0147,21/12/2026,08:27,Credit,29855.31,ATM,Apollo Pharmacy,Kochi,Success
+TXN000075,ACC0114,03-11-2026,07:22 AM,Debit,3724.93,UPI,Amazon India,Bengaluru,Success
+TXN000076,ACC0031,13-Dec-2026,08:29:15 AM,Debit,26181.41,ATM,Amazon India,Mumbai,Success
+TXN000077,ACC0092,2026-12-19,07:27:49,DR,32628.76,IMPS,HPCL Petrol Pump,Lucknow,Success
+TXN000078,ACC0110,10/12/2026,15:08,Debit,6461.99,ATM,Zomato Dining,Pune,Success
+TXN000079,ACC0089,07-10-2026,01:17 PM,Credit,12727.71,ATM,Blue Dart Courier,Mumbai,Success
+TXN000080,ACC0108,05-Nov-2026,10:03:21 PM,Debit,22116.81,UPI,Jio Fiber,New Delhi,Success
+TXN000081,ACC0064,2026-11-26,15:11:43,Debit,21295.81,ATM,Croma Electronics,Mumbai,completed
+TXN000082,ACC0102,03/11/2026,09:56,Credit,12643.42,NEFT,MedPlus Health,Hyderabad,Success
+TXN000083,ACC0035,06-11-2026,08:52 PM,Debit,24775.13,ATM,Jio Fiber,Kolkata,Failed
+TXN000084,ACC0066,14-Nov-2026,06:09:28 AM,Debit,13336.88,Card,Amazon India,Kolkata,Success
+TXN000085,ACC0023,2026-10-20,22:14:15,Debit,18637.91,neft,Jio Fiber,New Delhi,Failed
+TXN000086,ACC0042,11/11/2026,22:31,Debit,"₹29,179.01",IMPS,Indian Oil Fuel,Lucknow,Success
+TXN000087,ACC0064,17-11-2026,01:38 PM,Debit,1593.24,NEFT,Swiggy Foods,Lucknow,Success
+TXN000088,ACC0084,29-Nov-2026,09:14:50 PM,Debit,Rs. 8741.37,IMPS,Amazon India,Pune,Success
+TXN000089,ACC0111,2026-11-15,20:12:25,Debit,20416.99,UPI,MedPlus Health,Jaipur,Success
+TXN000090,ACC0085,21/11/2026,21:20,Debit,8527.63,NEFT,Tata Power Utility,Kolkata,Pending
+TXN000091,ACC0027,09-11-2026,06:55 PM,Debit,32594.40,ATM,Swiggy Foods,Pune,Success
+TXN000092,ACC0063,13-Nov-2026,10:27:01 PM,Debit,10711.41,UPI,MakeMyTrip Travel,Chennai,Success
+TXN000093,ACC0048,2026-10-07,18:32:03,debit,27057.00,UPI,Zomato Dining,New Delhi,Success
+TXN000094,ACC0032,08/12/2026,17:25,Debit,1798.37,Debit Card,MedPlus Health,Kochi,Success
+TXN000095,ACC0005,04-11-2026,09:04 PM,Credit,31628.89,Card,IRCTC Railways,Mumbai,Success
+TXN000096,ACC0081,01-Dec-2026,10:47:31 AM,DR,11026.76,UPI,Cafe Coffee Day,Pune,Success
+TXN000097,ACC0134,2026-12-14,18:36:17,Debit,32469.65,Card,Metro Cash & Carry,Bengaluru,completed
+TXN000098,ACC0021,18/10/2026,09:30,Credit,25164.20,IMPS,MedPlus Health,Kolkata,Success
+TXN000099,ACC0141,02-10-2026,06:54 AM,Debit,15857.40,atm,MakeMyTrip Travel,Mumbai,Success
+TXN000100,ACC0125,18-Nov-2026,07:30:26 PM,Debit,3568.88,NEFT,DMart Retail,Kochi,Success
+TXN000101,ACC0023,2026-10-16,08:31:36,Credit,24375.70,UPI,Croma Electronics,Hyderabad,Success
+TXN000102,ACC0031,12/11/2026,08:53,Credit,27235.37,Card,HPCL Petrol Pump,Pune,Success
+TXN000103,ACC0090,30-11-2026,08:19 PM,Credit,"₹18,298.69",NEFT,Tata Power Utility,Kolkata,Success
+TXN000104,ACC0146,18-Dec-2026,06:11:14 PM,Credit,7717.64,IMPS,BookMyShow Events,Chennai,Success
+TXN000105,ACC0092,2026-11-26,15:04:50,Debit,2503.13,UPI,Urban Company,Kolkata,Success
+TXN000106,ACC0015,05/10/2026,12:59,Credit,22294.84,ATM,MedPlus Health,Hyderabad,successful
+TXN000107,ACC0001,23-10-2026,04:43 PM,Credit,9667.10,Card,Cafe Coffee Day,Jaipur,Success
+TXN000108,ACC0090,22-Dec-2026,08:26:34 AM,Debit,13614.13,ATM,Indian Oil Fuel,Bengaluru,Success
+TXN000109,ACC0050,2026-12-02,21:24:57,Credit,2128.94,Card,Swiggy Foods,Bengaluru,Success
+TXN000110,ACC0013,04/12/2026,07:54,Debit,28973.64,ATM,BookMyShow Events,Kolkata,Success
+TXN000111,ACC0037,24-10-2026,10:17 PM,Debit,31502.30,ATM,Tata Power Utility,Mumbai,Success
+TXN000112,ACC0070,29-Oct-2026,01:02:11 PM,Credit,23962.53,IMPS,Zomato Dining,Lucknow,Success
+TXN000113,ACC0141,2026-11-18,18:43:04,Credit,31494.24,card,Zomato Dining,Mumbai,completed
+TXN000114,ACC0040,08/11/2026,16:12,Credit,21741.87,UPI,Apollo Pharmacy,Mumbai,Success
+TXN000115,ACC0058,16-12-2026,11:08 AM,CR,23900.55,UPI,Urban Company,Lucknow,Success
+TXN000116,ACC0037,21-Nov-2026,07:48:26 PM,debit,30585.80,UPI,Jio Fiber,Chennai,Success
+TXN000117,ACC0100,2026-11-01,07:56:52,Credit,Rs. 26874.37,IMPS,DMart Retail,Bengaluru,Success
+TXN000118,ACC0040,29/10/2026,11:47,Debit,26415.28,IMPS,BookMyShow Events,Jaipur,Success
+TXN000119,ACC0032,24-11-2026,09:20 AM,Debit,7155.87,ATM,Cafe Coffee Day,Lucknow,Success
+TXN000120,ACC0121,10-Nov-2026,12:00:36 PM,Credit,"₹21,500.33",Card,IRCTC Railways,Hyderabad,Failed
+TXN000121,ACC0034,2026-12-10,09:50:28,Credit,2324.20,IMPS,DMart Retail,Pune,Failed
+TXN000122,ACC0012,03/10/2026,07:31,Credit,34653.19,ATM,BookMyShow Events,Mumbai,Success
+TXN000123,ACC0073,22-11-2026,07:18 AM,Debit,30005.06,Card,Apollo Pharmacy,Bengaluru,Success
+TXN000124,ACC0112,04-Oct-2026,05:13:59 PM,Debit,2618.89,IMPS,Amazon India,Mumbai,Success
+TXN000125,ACC0094,2026-12-18,10:02:08,Debit,21122.55,Debit Card,Apollo Pharmacy,Mumbai,Failed
+TXN000126,ACC0102,18/12/2026,15:08,Credit,16792.89,ATM,MakeMyTrip Travel,Mumbai,Success
+TXN000127,ACC0030,13-11-2026,08:27 AM,Debit,15388.47,card,IRCTC Railways,Chennai,successful
+TXN000128,ACC0145,02-Dec-2026,08:34:35 AM,Credit,6547.17,UPI,Westside Apparel,Mumbai,Success
+TXN000129,ACC0070,2026-10-23,12:29:30,Debit,34998.38,ATM,Starbucks India,Kolkata,completed
+TXN000130,ACC0062,08/12/2026,20:31,Debit,27545.58,ATM,Indian Oil Fuel,Kochi,Success
+TXN000131,ACC0051,14-10-2026,03:40 PM,Debit,13879.80,UPI,Airtel Broadband,Mumbai,Success
+TXN000132,ACC0133,23-Nov-2026,08:44:33 AM,Debit,23062.51,ATM,Starbucks India,Pune,Success
+TXN000133,ACC0107,2026-11-16,07:50:24,Debit,18496.37,IMPS,Tata Power Utility,Hyderabad,Success
+TXN000134,ACC0122,04/12/2026,12:51,DR,25281.03,IMPS,Reliance Fresh,Kolkata,Success
+TXN000135,ACC0131,28-10-2026,08:53 AM,Debit,10677.02,NEFT,MakeMyTrip Travel,Pune,Success
+TXN000136,ACC0032,27-Oct-2026,03:46:37 PM,Debit,13672.20,UPI,Tata Power Utility,Pune,Success
+TXN000137,ACC0034,2026-11-13,07:28:03,Credit,"₹8,876.62",NEFT,HPCL Petrol Pump,Mumbai,Success
+TXN000138,ACC0101,07/10/2026,13:37,Debit,1036.52,NEFT,Tata Power Utility,New Delhi,Success
+TXN000139,ACC0105,23-11-2026,02:39 PM,credit,31376.53,ATM,Reliance Fresh,Mumbai,Success
+TXN000140,ACC0006,29-Oct-2026,11:10:49 AM,Debit,3825.04,Card,BookMyShow Events,Bengaluru,Success
+TXN000141,ACC0085,2026-11-03,21:32:24,Debit,16984.63,imps,BigBasket Online,Hyderabad,Failed
+TXN000142,ACC0135,20/11/2026,13:11,Debit,25680.65,IMPS,Flipkart Marketplace,Kochi,Success
+TXN000143,ACC0032,14-12-2026,10:21 AM,Debit,3997.82,NEFT,Apollo Pharmacy,New Delhi,Pending
+TXN000144,ACC0127,22-Dec-2026,04:43:45 PM,Credit,11724.98,ATM,Airtel Broadband,New Delhi,Success
+TXN000145,ACC0074,2026-12-15,18:46:05,Debit,33726.99,UPI,Airtel Broadband,Kolkata,completed
+TXN000146,ACC0051,02/11/2026,18:49,Credit,Rs. 31025.86,ATM,Amazon India,Bengaluru,Pending
+TXN000147,ACC0142,21-11-2026,09:52 AM,Debit,26515.04,ATM,Cafe Coffee Day,Mumbai,Failed
+TXN000148,ACC0113,12-Nov-2026,12:54:36 PM,Credit,33752.86,IMPS,Metro Cash & Carry,Mumbai,Pending
+TXN000149,ACC0093,2026-10-16,09:31:41,Debit,10668.70,ATM,DMart Retail,Ahmedabad,Success
+TXN000150,ACC0070,29/10/2026,20:28,Debit,24612.81,Card,Zomato Dining,Mumbai,Success
+TXN000151,ACC0126,20-12-2026,10:32 PM,Credit,15318.18,NEFT,Tata Power Utility,New Delhi,Success
+TXN000152,ACC0010,07-Oct-2026,02:10:20 PM,Debit,1503.78,ATM,Apollo Pharmacy,Pune,Failed
+TXN000153,ACC0041,2026-11-23,16:27:14,DR,5257.39,NEFT,HPCL Petrol Pump,New Delhi,Success
+TXN000154,ACC0113,12/12/2026,06:42,Debit,"₹8,729.68",ATM,Croma Electronics,Mumbai,Success
+TXN000155,ACC0092,04-12-2026,06:16 AM,Debit,26812.53,upi,MedPlus Health,Jaipur,Failed
+TXN000156,ACC0127,16-Nov-2026,12:43:21 PM,Credit,25431.16,Debit Card,Starbucks India,Kochi,Success
+TXN000157,ACC0029,2026-12-03,16:35:28,Debit,24940.61,IMPS,Zomato Dining,Jaipur,Success
+TXN000158,ACC0124,26/11/2026,21:20,Debit,3933.89,ATM,Swiggy Foods,Chennai,Success
+TXN000159,ACC0027,11-11-2026,07:08 AM,Credit,12299.41,UPI,Airtel Broadband,Kolkata,Failed
+TXN000160,ACC0099,04-Dec-2026,08:07:13 AM,Debit,16955.66,IMPS,Blue Dart Courier,Kolkata,Success
+TXN000161,ACC0069,2026-11-09,06:02:04,Debit,32951.25,IMPS,DMart Retail,Mumbai,completed
+TXN000162,ACC0133,07/10/2026,16:52,credit,17403.52,NEFT,Airtel Broadband,Mumbai,Success
+TXN000163,ACC0133,27-11-2026,11:41 AM,Credit,5364.73,UPI,Blue Dart Courier,New Delhi,Success
+TXN000164,ACC0095,21-Nov-2026,08:08:20 AM,Credit,990.43,ATM,BookMyShow Events,Mumbai,Success
+TXN000165,ACC0139,2026-11-13,15:42:12,Debit,34756.32,UPI,Westside Apparel,Kolkata,Success
+TXN000166,ACC0113,06/11/2026,18:50,Debit,25048.98,ATM,Metro Cash & Carry,Lucknow,Success
+TXN000167,ACC0134,07-10-2026,02:51 PM,Debit,14297.36,IMPS,Amazon India,Jaipur,Success
+TXN000168,ACC0081,24-Nov-2026,03:39:37 PM,Credit,26836.15,IMPS,Indian Oil Fuel,Hyderabad,Success
+TXN000169,ACC0092,2026-11-01,09:45:13,Credit,26395.23,card,IRCTC Railways,Kochi,successful
+TXN000170,ACC0057,14/11/2026,15:41,Debit,14296.49,IMPS,Starbucks India,Mumbai,Pending
+TXN000171,ACC0068,08-12-2026,09:05 PM,Credit,"₹7,220.41",IMPS,Metro Cash & Carry,Mumbai,Success
+TXN000172,ACC0077,19-Nov-2026,07:17:22 AM,DR,16650.30,Card,BookMyShow Events,Lucknow,Success
+TXN000173,ACC0100,2026-11-01,06:01:27,Debit,23115.09,ATM,Apollo Pharmacy,Pune,Success
+TXN000174,ACC0080,16/12/2026,21:05,Credit,27645.59,UPI,Apollo Pharmacy,Hyderabad,Success
+TXN000175,ACC0137,07-11-2026,02:31 PM,Debit,Rs. 17879.39,NEFT,Swiggy Foods,Lucknow,Success
+TXN000176,ACC0020,06-Nov-2026,09:37:53 PM,Credit,13315.65,ATM,BigBasket Online,New Delhi,Success
+TXN000177,ACC0060,2026-10-21,20:20:57,Debit,19569.94,UPI,Metro Cash & Carry,Kolkata,completed
+TXN000178,ACC0124,14/12/2026,14:00,Credit,33697.34,IMPS,Westside Apparel,Chennai,Success
+TXN000179,ACC0075,02-12-2026,11:18 AM,Credit,4006.83,ATM,Apollo Pharmacy,Mumbai,Success
+TXN000180,ACC0063,24-Nov-2026,06:26:58 AM,Debit,11509.13,NEFT,Indian Oil Fuel,Hyderabad,Failed
+TXN000181,ACC0144,2026-11-27,17:14:04,Debit,6944.85,UPI,HPCL Petrol Pump,Kolkata,Success
+TXN000182,ACC0062,26/10/2026,15:35,Debit,828.84,Card,Reliance Fresh,Kolkata,Success
+TXN000183,ACC0115,22-11-2026,05:11 PM,Debit,11546.70,neft,BigBasket Online,Mumbai,Success
+TXN000184,ACC0090,01-Oct-2026,01:48:48 PM,Credit,7145.13,UPI,Metro Cash & Carry,Hyderabad,Success
+TXN000185,ACC0006,2026-12-01,16:13:12,debit,29061.07,Card,MedPlus Health,Ahmedabad,Success
+TXN000186,ACC0083,20/11/2026,11:29,Debit,28487.26,IMPS,Amazon India,Mumbai,Success
+TXN000187,ACC0042,14-11-2026,07:00 PM,Debit,23469.42,Debit Card,Urban Company,Kolkata,Success
+TXN000188,ACC0033,03-Oct-2026,08:55:52 PM,Debit,"₹24,801.66",UPI,Starbucks India,Pune,Failed
+TXN000189,ACC0106,2026-11-11,12:36:58,Credit,19648.28,Card,Airtel Broadband,Ahmedabad,Pending
+TXN000190,ACC0113,19/10/2026,07:17,Credit,29009.38,NEFT,MedPlus Health,Kolkata,successful
+TXN000191,ACC0139,02-10-2026,10:19 AM,DR,10812.03,UPI,Indian Oil Fuel,Bengaluru,Success
+TXN000192,ACC0129,22-Nov-2026,10:43:39 PM,Credit,13803.57,IMPS,MakeMyTrip Travel,Bengaluru,Pending
+TXN000193,ACC0057,2026-11-20,22:35:09,Debit,5369.15,ATM,Reliance Fresh,Kolkata,completed
+TXN000194,ACC0041,03/10/2026,21:13,Credit,2831.89,UPI,Cafe Coffee Day,Kolkata,Success
+TXN000195,ACC0007,17-10-2026,03:23 PM,Credit,23610.38,ATM,Urban Company,Jaipur,Success
+TXN000196,ACC0090,25-Oct-2026,06:57:21 AM,Debit,4292.67,ATM,Tata Power Utility,Hyderabad,Failed
+TXN000197,ACC0086,2026-10-01,17:44:44,Credit,7331.30,card,Cafe Coffee Day,Mumbai,Success
+TXN000198,ACC0123,26/11/2026,14:33,Debit,14127.68,ATM,Croma Electronics,Jaipur,Success
+TXN000199,ACC0070,18-10-2026,04:14 PM,Debit,15647.47,Card,DMart Retail,Chennai,Success
+TXN000200,ACC0099,04-Dec-2026,07:36:02 PM,Debit,340.74,UPI,Westside Apparel,New Delhi,Success
+TXN000201,ACC0009,2026-11-15,14:29:50,Credit,17127.05,NEFT,MedPlus Health,Jaipur,Success
+TXN000202,ACC0120,07/12/2026,19:54,Credit,31959.58,ATM,Westside Apparel,New Delhi,Success
+TXN000203,ACC0140,15-10-2026,08:58 PM,Debit,16635.72,IMPS,Tata Power Utility,Kolkata,Success
+TXN000204,ACC0139,14-Nov-2026,10:27:27 PM,Debit,Rs. 11766.83,UPI,Cafe Coffee Day,Hyderabad,Success
+TXN000205,ACC0055,2026-12-15,07:30:04,Debit,"₹16,685.74",IMPS,Reliance Fresh,Pune,Failed
+TXN000206,ACC0077,29/11/2026,10:05,Credit,8256.46,NEFT,DMart Retail,Kolkata,Success
+TXN000207,ACC0013,23-10-2026,11:06 AM,Credit,8813.82,ATM,Apollo Pharmacy,New Delhi,Success
+TXN000208,ACC0048,10-Dec-2026,07:13:52 AM,debit,4986.93,IMPS,Swiggy Foods,Jaipur,Success
+TXN000209,ACC0015,2026-10-21,11:19:21,Debit,16508.91,ATM,Urban Company,Jaipur,completed
+TXN000210,ACC0022,06/11/2026,14:24,DR,225.54,Card,MakeMyTrip Travel,Pune,Success
+TXN000211,ACC0073,10-11-2026,07:48 PM,Credit,14361.64,atm,Cafe Coffee Day,Hyderabad,successful
+TXN000212,ACC0106,04-Dec-2026,08:04:16 PM,Credit,7769.20,NEFT,Swiggy Foods,Pune,Success
+TXN000213,ACC0057,2026-12-22,07:42:17,Debit,26284.08,NEFT,Amazon India,Jaipur,Success
+TXN000214,ACC0048,22/10/2026,18:16,Debit,7091.15,IMPS,Tata Power Utility,Ahmedabad,Success
+TXN000215,ACC0002,10-10-2026,10:25 PM,Debit,4332.46,UPI,MakeMyTrip Travel,Pune,Pending
+TXN000216,ACC0023,01-Nov-2026,04:24:53 PM,Credit,29271.77,Card,Cafe Coffee Day,Kochi,Success
+TXN000217,ACC0079,2026-11-02,13:52:54,Credit,17281.20,UPI,MakeMyTrip Travel,Jaipur,Success
+TXN000218,ACC0080,30/11/2026,06:28,Credit,34176.48,Debit Card,MakeMyTrip Travel,Jaipur,Success
+TXN000219,ACC0011,14-11-2026,02:29 PM,Debit,17716.80,ATM,MakeMyTrip Travel,Kolkata,Success
+TXN000220,ACC0107,16-Nov-2026,05:19:15 PM,Debit,19452.63,UPI,Cafe Coffee Day,Jaipur,Success
+TXN000221,ACC0036,2026-10-02,17:44:55,Credit,5602.85,ATM,Croma Electronics,Mumbai,Success
+TXN000222,ACC0010,25/10/2026,19:09,Credit,"₹2,050.54",IMPS,Tata Power Utility,Chennai,Success
+TXN000223,ACC0031,20-11-2026,06:36 AM,Debit,12801.39,UPI,Jio Fiber,Jaipur,Success
+TXN000224,ACC0056,01-Dec-2026,09:10:26 PM,Debit,3052.00,ATM,BigBasket Online,New Delhi,Success
+TXN000225,ACC0123,2026-10-04,19:24:03,Debit,9663.19,card,HPCL Petrol Pump,Jaipur,completed
+TXN000226,ACC0081,16/12/2026,07:43,Debit,18042.81,Card,Indian Oil Fuel,Bengaluru,Success
+TXN000227,ACC0095,28-10-2026,02:00 PM,Debit,1019.56,ATM,Cafe Coffee Day,Jaipur,Success
+TXN000228,ACC0015,20-Dec-2026,06:08:08 AM,Credit,5646.39,Card,Swiggy Foods,Kolkata,Success
+TXN000229,ACC0046,2026-11-20,09:38:48,DR,8776.90,UPI,Cafe Coffee Day,Ahmedabad,Success
+TXN000230,ACC0124,11/12/2026,19:30,Debit,5510.09,Card,Tata Power Utility,Hyderabad,Success
+TXN000231,ACC0067,21-10-2026,06:11 AM,credit,1252.37,NEFT,Croma Electronics,Lucknow,Success
+TXN000232,ACC0128,12-Oct-2026,02:59:42 PM,Debit,20824.58,UPI,Starbucks India,Lucknow,successful
+TXN000233,ACC0146,2026-11-01,17:01:07,Debit,Rs. 24285.07,Card,Swiggy Foods,Hyderabad,Success
+TXN000234,ACC0133,04/10/2026,16:00,Credit,31756.20,NEFT,Westside Apparel,Chennai,Success
+TXN000235,ACC0025,15-11-2026,06:11 PM,Debit,18436.73,IMPS,Indian Oil Fuel,Lucknow,Failed
+TXN000236,ACC0031,01-Dec-2026,07:33:16 PM,Debit,33110.58,NEFT,Swiggy Foods,Lucknow,Success
+TXN000237,ACC0048,2026-11-15,22:58:26,Debit,27997.83,Card,HPCL Petrol Pump,Kolkata,Success
+TXN000238,ACC0083,20/10/2026,22:50,Debit,22536.01,ATM,DMart Retail,Chennai,Success
+TXN000239,ACC0091,17-10-2026,09:25 PM,Debit,"₹33,523.44",atm,Tata Power Utility,Bengaluru,Success
+TXN000240,ACC0083,02-Dec-2026,08:23:11 PM,Debit,26108.71,ATM,MakeMyTrip Travel,Chennai,Success
+TXN000241,ACC0106,2026-10-03,18:28:11,Credit,28414.56,UPI,MakeMyTrip Travel,Bengaluru,completed
+TXN000242,ACC0004,02/10/2026,17:42,Credit,17913.62,ATM,Apollo Pharmacy,Mumbai,Pending
+TXN000243,ACC0078,25-10-2026,09:24 AM,Credit,7823.06,NEFT,HPCL Petrol Pump,Bengaluru,Success
+TXN000244,ACC0072,28-Nov-2026,04:12:22 PM,Debit,34073.21,Card,Amazon India,Jaipur,Success
+TXN000245,ACC0087,2026-10-06,11:17:22,Credit,1346.29,Card,Croma Electronics,Ahmedabad,Success
+TXN000246,ACC0072,23/10/2026,09:30,Debit,7320.41,UPI,Amazon India,New Delhi,Success
+TXN000247,ACC0029,02-12-2026,08:04 AM,Debit,27079.62,UPI,Reliance Fresh,Chennai,Success
+TXN000248,ACC0125,08-Oct-2026,06:50:43 PM,DR,31377.63,NEFT,MedPlus Health,Mumbai,Success
+TXN000249,ACC0098,2026-11-09,11:27:13,Debit,10255.38,Debit Card,Cafe Coffee Day,Kochi,Success
+TXN000250,ACC0057,09/12/2026,17:07,Debit,12279.02,NEFT,Cafe Coffee Day,Mumbai,Success
+TXN000251,ACC0042,04-12-2026,06:39 AM,Debit,29469.53,IMPS,MakeMyTrip Travel,Hyderabad,Success
+TXN000252,ACC0113,28-Oct-2026,06:10:50 PM,Debit,31273.02,UPI,Apollo Pharmacy,Pune,Success
+TXN000253,ACC0064,2026-10-03,19:11:11,Credit,16244.07,imps,Airtel Broadband,Ahmedabad,successful
+TXN000254,ACC0039,17/12/2026,06:41,debit,20403.85,NEFT,MakeMyTrip Travel,Mumbai,Success
+TXN000255,ACC0132,08-10-2026,10:18 AM,Debit,12365.54,NEFT,Tata Power Utility,Kolkata,Success
+TXN000256,ACC0011,16-Oct-2026,12:55:25 PM,Debit,"₹14,803.38",NEFT,HPCL Petrol Pump,Jaipur,Success
+TXN000257,ACC0112,2026-10-04,14:52:24,Debit,33518.39,Card,HPCL Petrol Pump,Pune,completed
+TXN000258,ACC0124,29/10/2026,18:35,Debit,25054.24,IMPS,Starbucks India,Mumbai,Success
+TXN000259,ACC0122,17-12-2026,06:39 PM,Debit,234.44,Card,Croma Electronics,Kochi,Failed
+TXN000260,ACC0014,14-Nov-2026,04:22:43 PM,Debit,12677.96,UPI,Metro Cash & Carry,Chennai,Success
+TXN000261,ACC0116,2026-10-25,20:19:48,Debit,8172.56,UPI,Zomato Dining,Kolkata,Success
+TXN000262,ACC0132,23/10/2026,20:42,Credit,Rs. 28004.46,IMPS,Amazon India,Chennai,Success
+TXN000263,ACC0131,19-11-2026,08:59 PM,Credit,3564.57,Card,IRCTC Railways,Kochi,Success
+TXN000264,ACC0038,05-Dec-2026,02:52:10 PM,Credit,1852.62,Card,MakeMyTrip Travel,Mumbai,Success
+TXN000265,ACC0008,2026-12-19,09:08:16,Debit,26959.46,NEFT,Reliance Fresh,Jaipur,Success
+TXN000266,ACC0001,12/12/2026,11:43,Debit,18297.81,ATM,Flipkart Marketplace,Kochi,Success
+TXN000267,ACC0004,20-10-2026,10:52 PM,CR,11577.99,neft,Apollo Pharmacy,Kolkata,Success
+TXN000268,ACC0076,03-Oct-2026,06:46:06 AM,Debit,9623.58,IMPS,Zomato Dining,Kolkata,Success
+TXN000269,ACC0069,2026-11-18,06:08:01,Debit,20458.37,Card,Urban Company,Bengaluru,Success
+TXN000270,ACC0087,05/10/2026,13:16,Credit,19646.25,Card,DMart Retail,Bengaluru,Success
+TXN000271,ACC0088,25-11-2026,08:19 PM,Credit,17251.51,UPI,Swiggy Foods,Mumbai,Success
+TXN000272,ACC0026,22-Oct-2026,11:51:49 AM,Credit,5990.50,NEFT,Jio Fiber,Ahmedabad,Success
+TXN000273,ACC0033,2026-11-05,18:40:10,Debit,"₹9,019.79",IMPS,Tata Power Utility,Ahmedabad,completed
+TXN000274,ACC0146,04/10/2026,13:52,Credit,1681.77,IMPS,Blue Dart Courier,Kochi,Pending
+TXN000275,ACC0087,18-11-2026,05:43 PM,Debit,13404.76,IMPS,DMart Retail,Hyderabad,Success
+TXN000276,ACC0045,18-Dec-2026,06:58:27 AM,Debit,15537.25,ATM,Indian Oil Fuel,Bengaluru,Pending
+TXN000277,ACC0020,2026-12-11,16:44:53,debit,11908.15,Card,Jio Fiber,Mumbai,Success
+TXN000278,ACC0063,15/11/2026,09:52,Debit,17922.22,UPI,MakeMyTrip Travel,Chennai,Success
+TXN000279,ACC0004,07-10-2026,08:26 AM,Debit,19590.79,NEFT,Cafe Coffee Day,Jaipur,Success
+TXN000280,ACC0019,17-Dec-2026,01:35:13 PM,Credit,31420.14,Debit Card,DMart Retail,New Delhi,Success
+TXN000281,ACC0003,2026-11-25,16:31:09,Debit,12395.27,upi,Amazon India,Jaipur,Success
+TXN000282,ACC0006,27/10/2026,13:30,Credit,11321.45,ATM,DMart Retail,Kochi,Pending
+TXN000283,ACC0078,17-12-2026,07:02 PM,Debit,28329.72,IMPS,HPCL Petrol Pump,Mumbai,Failed
+TXN000284,ACC0024,02-Nov-2026,09:14:55 AM,Credit,18290.34,UPI,Blue Dart Courier,Chennai,Success
+TXN000285,ACC0132,2026-12-15,15:04:09,Debit,12877.68,IMPS,BookMyShow Events,New Delhi,Success
+TXN000286,ACC0066,07/10/2026,17:56,CR,32829.20,Card,Apollo Pharmacy,Kochi,Success
+TXN000287,ACC0070,20-10-2026,11:03 AM,Debit,4234.66,IMPS,Jio Fiber,Kochi,Failed
+TXN000288,ACC0058,11-Dec-2026,08:26:22 AM,Debit,8495.58,NEFT,Amazon India,Hyderabad,Success
+TXN000289,ACC0010,2026-11-15,12:39:40,Debit,792.06,Card,BigBasket Online,Chennai,completed
+TXN000290,ACC0090,07/12/2026,22:42,Credit,"₹21,218.99",Card,Amazon India,Mumbai,Success
+TXN000291,ACC0108,08-10-2026,06:30 PM,Debit,Rs. 3908.04,ATM,Blue Dart Courier,Bengaluru,Success
+TXN000292,ACC0126,21-Oct-2026,06:56:33 AM,Debit,3161.69,NEFT,HPCL Petrol Pump,Hyderabad,Success
+TXN000293,ACC0118,2026-10-04,08:55:08,Debit,3955.50,ATM,BigBasket Online,Ahmedabad,Success
+TXN000294,ACC0142,02/11/2026,10:11,Credit,14493.37,ATM,MedPlus Health,Kolkata,Success
+TXN000295,ACC0024,17-11-2026,11:13 AM,Debit,29542.33,atm,DMart Retail,Kolkata,successful
+TXN000296,ACC0068,29-Nov-2026,09:53:55 PM,Debit,21369.48,UPI,MedPlus Health,New Delhi,Success
+TXN000297,ACC0131,2026-10-28,16:35:05,Debit,7519.15,Card,Flipkart Marketplace,Mumbai,Success
+TXN000298,ACC0105,11/12/2026,14:29,Credit,4483.64,NEFT,Metro Cash & Carry,Pune,Success
+TXN000299,ACC0031,29-11-2026,07:13 PM,Credit,19813.32,UPI,Urban Company,Mumbai,Success
+TXN000300,ACC0063,01-Oct-2026,06:31:38 PM,debit,8661.94,Card,DMart Retail,Kolkata,Success
+TXN000301,ACC0144,2026-10-03,22:53:25,Credit,10334.63,UPI,Apollo Pharmacy,New Delhi,Success
+TXN000302,ACC0142,12/11/2026,09:25,Credit,15934.54,NEFT,Metro Cash & Carry,Chennai,Success
+TXN000303,ACC0104,03-12-2026,12:32 PM,Debit,3842.55,UPI,BookMyShow Events,Lucknow,Success
+TXN000304,ACC0073,18-Oct-2026,09:01:13 PM,Debit,34511.08,IMPS,MakeMyTrip Travel,Kolkata,Success
+TXN000305,ACC0121,2026-10-30,22:22:46,DR,13203.30,UPI,HPCL Petrol Pump,Hyderabad,completed
+TXN000306,ACC0036,18/12/2026,06:28,Debit,32480.12,Card,Tata Power Utility,Pune,Success
+TXN000307,ACC0001,20-11-2026,05:50 PM,Debit,"₹14,730.61",NEFT,Amazon India,Pune,Success
+TXN000308,ACC0124,05-Oct-2026,06:44:30 PM,Debit,22558.16,ATM,Blue Dart Courier,Jaipur,Success
+TXN000309,ACC0099,2026-10-08,22:01:51,Credit,13762.15,atm,Indian Oil Fuel,Mumbai,Success
+TXN000310,ACC0091,14/10/2026,09:45,Debit,11399.50,Card,Jio Fiber,Mumbai,Success
+TXN000311,ACC0138,21-12-2026,04:44 PM,Debit,17840.75,Debit Card,IRCTC Railways,Ahmedabad,Success
+TXN000312,ACC0023,01-Dec-2026,10:15:56 AM,Credit,13343.19,IMPS,Apollo Pharmacy,Kochi,Pending
+TXN000313,ACC0058,2026-11-02,16:11:55,Debit,22992.11,NEFT,Swiggy Foods,Kolkata,Success
+TXN000314,ACC0056,26/10/2026,13:07,Debit,12885.26,IMPS,BookMyShow Events,Lucknow,Success
+TXN000315,ACC0127,01-10-2026,09:21 PM,Debit,33693.23,UPI,MakeMyTrip Travel,Lucknow,Success
+TXN000316,ACC0077,15-Nov-2026,09:01:18 PM,Debit,866.31,NEFT,IRCTC Railways,Kochi,successful
+TXN000317,ACC0114,2026-10-09,11:11:34,Credit,31119.75,UPI,DMart Retail,Jaipur,Success
+TXN000318,ACC0089,23/10/2026,14:05,Debit,6652.06,UPI,Starbucks India,Hyderabad,Failed
+TXN000319,ACC0126,19-12-2026,06:00 PM,Debit,11859.51,NEFT,Indian Oil Fuel,Pune,Success
+TXN000320,ACC0088,10-Oct-2026,06:11:27 AM,Debit,Rs. 3914.23,ATM,Swiggy Foods,Jaipur,Success
+TXN000321,ACC0108,2026-10-20,10:48:39,Debit,28047.23,UPI,Starbucks India,Kolkata,Failed
+TXN000322,ACC0091,08/12/2026,20:30,Debit,2931.69,Card,Indian Oil Fuel,Jaipur,Failed
+TXN000323,ACC0090,27-11-2026,08:14 AM,debit,23114.65,atm,Amazon India,Kolkata,Pending
+TXN000324,ACC0066,10-Oct-2026,08:24:17 AM,CR,"₹18,950.05",UPI,MakeMyTrip Travel,Jaipur,Success
+TXN000325,ACC0144,2026-11-10,21:56:15,Credit,23060.60,IMPS,MakeMyTrip Travel,Lucknow,Success
+TXN000326,ACC0137,09/12/2026,20:23,Debit,22502.95,IMPS,Amazon India,Kochi,Success
+TXN000327,ACC0124,12-10-2026,07:55 AM,Credit,31545.03,IMPS,Croma Electronics,Mumbai,Success
+TXN000328,ACC0032,03-Nov-2026,08:48:34 AM,Debit,8120.95,ATM,MakeMyTrip Travel,Mumbai,Success
+TXN000329,ACC0033,2026-11-07,16:09:21,Credit,15125.40,ATM,Metro Cash & Carry,New Delhi,Success
+TXN000330,ACC0084,14/12/2026,07:14,Debit,19446.61,UPI,Apollo Pharmacy,Bengaluru,Success
+TXN000331,ACC0083,17-10-2026,10:39 PM,Credit,22686.96,ATM,HPCL Petrol Pump,Mumbai,Success
+TXN000332,ACC0131,26-Nov-2026,03:39:38 PM,Credit,10478.20,ATM,Reliance Fresh,Hyderabad,Success
+TXN000333,ACC0039,2026-12-17,13:35:43,Credit,33235.17,Card,Amazon India,Chennai,Success
+TXN000334,ACC0066,13/12/2026,14:34,Debit,28865.70,NEFT,Croma Electronics,Mumbai,Success
+TXN000335,ACC0053,16-10-2026,08:23 AM,Debit,10192.89,Card,Starbucks India,Kochi,Success
+TXN000336,ACC0141,13-Oct-2026,08:39:47 AM,Debit,2616.01,IMPS,DMart Retail,Chennai,Success
+TXN000337,ACC0101,2026-10-18,08:43:38,Credit,31482.48,card,MedPlus Health,Pune,completed
+TXN000338,ACC0137,14/12/2026,06:24,Debit,18843.27,IMPS,Croma Electronics,Bengaluru,Success
+TXN000339,ACC0085,31-10-2026,08:55 PM,Debit,31215.63,Card,Reliance Fresh,Lucknow,Success
+TXN000340,ACC0113,06-Nov-2026,05:03:01 PM,Debit,25233.70,UPI,MakeMyTrip Travel,Bengaluru,Success
+TXN000341,ACC0005,2026-11-26,16:10:02,Debit,"₹17,407.11",NEFT,DMart Retail,New Delhi,Success
+TXN000342,ACC0146,09/12/2026,06:54,Debit,5111.80,Debit Card,Swiggy Foods,Jaipur,Success
+TXN000343,ACC0124,03-12-2026,04:38 PM,DR,27791.51,NEFT,Flipkart Marketplace,Jaipur,Success
+TXN000344,ACC0033,15-Nov-2026,09:30:36 AM,Debit,20620.09,IMPS,Airtel Broadband,Bengaluru,Success
+TXN000345,ACC0048,2026-11-30,15:17:23,Credit,14109.39,Card,Indian Oil Fuel,Bengaluru,Success
+TXN000346,ACC0063,10/12/2026,20:07,debit,4218.79,ATM,Amazon India,Pune,Success
+TXN000347,ACC0076,12-12-2026,07:12 PM,Credit,32697.19,Card,Jio Fiber,Mumbai,Success
+TXN000348,ACC0068,11-Oct-2026,08:06:23 PM,Credit,10200.48,Card,MedPlus Health,Jaipur,Success
+TXN000349,ACC0096,2026-10-26,19:19:14,Debit,Rs. 14642.72,NEFT,Airtel Broadband,Lucknow,Success
+TXN000350,ACC0078,09/11/2026,10:58,Debit,25942.84,IMPS,Croma Electronics,Hyderabad,Success
+TXN000351,ACC0024,11-10-2026,09:08 PM,Debit,28422.86,upi,Blue Dart Courier,New Delhi,Success
+TXN000352,ACC0068,02-Oct-2026,09:45:14 PM,Debit,29769.03,IMPS,Blue Dart Courier,Bengaluru,Success
+TXN000353,ACC0079,2026-11-08,14:24:23,Debit,20922.27,NEFT,MedPlus Health,Mumbai,completed
+TXN000354,ACC0030,20/10/2026,07:27,Debit,7716.99,Card,MedPlus Health,Pune,Success
+TXN000355,ACC0007,22-12-2026,04:27 PM,Credit,27932.48,NEFT,Westside Apparel,Chennai,Success
+TXN000356,ACC0047,18-Dec-2026,10:10:28 PM,Credit,2532.38,ATM,Reliance Fresh,Mumbai,Success
+TXN000357,ACC0031,2026-11-27,11:20:24,Credit,16283.76,IMPS,Westside Apparel,Chennai,Success
+TXN000358,ACC0106,21/12/2026,22:36,Debit,"₹1,216.80",IMPS,Urban Company,Kochi,successful
+TXN000359,ACC0144,14-12-2026,10:27 AM,Credit,2899.14,IMPS,MakeMyTrip Travel,Pune,Success
+TXN000360,ACC0121,17-Oct-2026,07:53:47 AM,Debit,2227.12,NEFT,Flipkart Marketplace,Pune,Failed
+TXN000361,ACC0018,2026-10-27,22:42:46,Credit,4621.97,ATM,Metro Cash & Carry,Mumbai,Success
+TXN000362,ACC0004,07/10/2026,12:38,DR,22359.53,UPI,Westside Apparel,Ahmedabad,Success
+TXN000363,ACC0064,26-11-2026,10:24 PM,Debit,24952.90,UPI,Indian Oil Fuel,Pune,Success
+TXN000364,ACC0001,05-Dec-2026,05:03:30 PM,Credit,1039.77,ATM,Zomato Dining,Hyderabad,Success
+TXN000365,ACC0138,2026-10-08,19:52:34,Debit,6159.01,card,MakeMyTrip Travel,Ahmedabad,Success
+TXN000366,ACC0121,28/11/2026,16:50,Debit,27294.98,IMPS,Urban Company,Lucknow,Success
+TXN000367,ACC0134,26-10-2026,09:54 PM,Credit,198.46,UPI,IRCTC Railways,Kochi,Success
+TXN000368,ACC0037,02-Nov-2026,09:57:23 AM,Credit,26162.33,IMPS,Jio Fiber,Kolkata,Success
+TXN000369,ACC0073,2026-12-15,07:09:28,credit,30692.37,NEFT,HPCL Petrol Pump,Ahmedabad,completed
+TXN000370,ACC0080,14/12/2026,11:59,Credit,11092.39,IMPS,HPCL Petrol Pump,Mumbai,Success
+TXN000371,ACC0127,27-11-2026,08:33 PM,Debit,12237.70,IMPS,MedPlus Health,Pune,Success
+TXN000372,ACC0027,08-Nov-2026,06:03:56 AM,Credit,3697.08,NEFT,Urban Company,Kolkata,Success
+TXN000373,ACC0035,2026-10-13,11:22:40,Debit,10116.48,Debit Card,Swiggy Foods,Kolkata,Success
+TXN000374,ACC0112,02/10/2026,13:39,Debit,18759.14,UPI,Starbucks India,Pune,Success
+TXN000375,ACC0103,15-11-2026,07:50 AM,Debit,"₹2,312.04",NEFT,Starbucks India,Jaipur,Success
+TXN000376,ACC0081,13-Nov-2026,08:20:27 PM,Debit,17072.26,Card,Cafe Coffee Day,Chennai,declined
+TXN000377,ACC0042,2026-10-11,17:48:05,Debit,19885.95,NEFT,BigBasket Online,Bengaluru,Success
+TXN000378,ACC0096,02/11/2026,06:37,Credit,Rs. 1458.39,Card,Reliance Fresh,Pune,Success
+TXN000379,ACC0109,13-11-2026,11:40 AM,Debit,24073.97,atm,Starbucks India,Jaipur,successful
+TXN000380,ACC0030,02-Dec-2026,06:10:10 AM,Debit,20004.70,UPI,MedPlus Health,Pune,Success
+TXN000381,ACC0128,2026-10-01,21:32:49,DR,13352.98,IMPS,DMart Retail,Bengaluru,Success
+TXN000382,ACC0147,03/12/2026,07:08,Debit,20163.64,Card,DMart Retail,Pune,Success
+TXN000383,ACC0116,12-12-2026,08:15 PM,Credit,23982.86,Card,Amazon India,Chennai,Success
+TXN000384,ACC0093,02-Dec-2026,04:21:36 PM,Debit,26813.87,NEFT,Apollo Pharmacy,Kochi,Success
+TXN000385,ACC0069,2026-12-20,15:32:48,Debit,29831.58,UPI,IRCTC Railways,Pune,completed
+TXN000386,ACC0038,04/11/2026,20:56,Debit,23356.39,Card,Croma Electronics,Mumbai,Success
+TXN000387,ACC0031,22-10-2026,07:23 AM,Credit,10627.11,NEFT,Cafe Coffee Day,Mumbai,Failed
+TXN000388,ACC0078,28-Nov-2026,08:20:57 PM,Debit,4323.69,UPI,Swiggy Foods,New Delhi,Success
+TXN000389,ACC0121,2026-10-28,17:37:07,Debit,28722.79,NEFT,Westside Apparel,Ahmedabad,Success
+TXN000390,ACC0094,11/10/2026,07:03,Debit,7996.82,ATM,Cafe Coffee Day,Mumbai,Success
+TXN000391,ACC0104,29-10-2026,12:17 PM,Credit,3632.77,IMPS,MedPlus Health,New Delhi,Success
+TXN000392,ACC0119,23-Oct-2026,03:49:21 PM,credit,"₹17,751.94",Card,Apollo Pharmacy,Chennai,Success
+TXN000393,ACC0047,2026-10-16,20:11:53,Debit,1290.54,upi,HPCL Petrol Pump,Mumbai,Success
+TXN000394,ACC0031,04/10/2026,13:25,Debit,29512.74,IMPS,Croma Electronics,Jaipur,Success
+TXN000395,ACC0044,28-10-2026,05:03 PM,Debit,24792.40,UPI,Tata Power Utility,Pune,Success
+TXN000396,ACC0050,14-Dec-2026,07:54:51 AM,Credit,17673.06,IMPS,Amazon India,Hyderabad,Success
+TXN000397,ACC0051,2026-11-03,10:19:43,Debit,7238.69,UPI,Westside Apparel,New Delhi,Success
+TXN000398,ACC0047,04/11/2026,13:35,Debit,17505.54,ATM,IRCTC Railways,Bengaluru,Success
+TXN000399,ACC0116,08-12-2026,09:26 AM,Credit,22592.82,NEFT,Croma Electronics,Chennai,Success
+TXN000400,ACC0102,27-Oct-2026,07:04:43 AM,DR,19613.20,Card,Croma Electronics,Lucknow,successful
+TXN000401,ACC0018,2026-12-10,06:54:47,Debit,15899.03,NEFT,HPCL Petrol Pump,Mumbai,completed
+TXN000402,ACC0135,18/12/2026,08:04,Debit,5045.06,Card,Starbucks India,Hyderabad,Success
+TXN000403,ACC0125,13-12-2026,08:19 PM,Credit,33802.51,Card,Blue Dart Courier,Mumbai,Success
+TXN000404,ACC0042,20-Dec-2026,01:34:25 PM,Debit,4605.29,Debit Card,MedPlus Health,Lucknow,Success
+TXN000405,ACC0099,2026-10-24,19:14:33,Debit,18340.32,Card,Croma Electronics,Jaipur,Success
+TXN000406,ACC0072,23/10/2026,20:49,Debit,34886.73,IMPS,HPCL Petrol Pump,Kolkata,Success
+TXN000407,ACC0031,21-10-2026,04:31 PM,Credit,Rs. 17639.15,imps,MedPlus Health,Mumbai,Success
+TXN000408,ACC0134,13-Dec-2026,06:40:43 AM,Debit,25432.86,NEFT,Reliance Fresh,Mumbai,Success
+TXN000409,ACC0121,2026-12-08,19:55:03,Credit,"₹9,619.71",IMPS,Amazon India,Jaipur,Success
+TXN000410,ACC0052,22/10/2026,10:27,Debit,30313.68,IMPS,HPCL Petrol Pump,Kochi,Success
+TXN000411,ACC0125,26-10-2026,08:57 AM,Debit,21424.86,UPI,DMart Retail,Kolkata,Success
+TXN000412,ACC0102,13-Nov-2026,05:13:39 PM,Credit,11201.85,UPI,MakeMyTrip Travel,Ahmedabad,Success
+TXN000413,ACC0092,2026-10-30,20:06:43,Credit,33348.28,IMPS,Starbucks India,Kochi,Success
+TXN000414,ACC0086,28/10/2026,14:36,Debit,24506.51,UPI,BigBasket Online,Hyderabad,Success
+TXN000415,ACC0103,04-11-2026,08:00 AM,debit,9675.17,Card,Airtel Broadband,New Delhi,Success
+TXN000416,ACC0079,09-Oct-2026,03:40:43 PM,Debit,18406.34,Card,Jio Fiber,New Delhi,Success
+TXN000417,ACC0049,2026-11-17,20:23:39,Credit,14577.79,IMPS,DMart Retail,New Delhi,completed
+TXN000418,ACC0049,16/11/2026,18:22,Debit,20621.77,UPI,Zomato Dining,Ahmedabad,Success
+TXN000419,ACC0041,30-10-2026,11:27 AM,DR,19368.74,ATM,MedPlus Health,Pune,Success
+TXN000420,ACC0081,10-Nov-2026,06:00:23 PM,Debit,8523.33,NEFT,DMart Retail,Ahmedabad,Success
+TXN000421,ACC0041,2026-10-05,11:52:58,Debit,22709.37,neft,BookMyShow Events,Ahmedabad,in progress
+TXN000422,ACC0104,19/11/2026,09:58,Debit,12681.96,UPI,Indian Oil Fuel,Kochi,Failed
+TXN000423,ACC0124,17-10-2026,11:06 AM,Debit,27048.30,IMPS,MedPlus Health,Hyderabad,Success
+TXN000424,ACC0050,28-Oct-2026,10:13:58 PM,Debit,10721.49,IMPS,Croma Electronics,Bengaluru,Failed
+TXN000425,ACC0008,2026-11-19,07:30:08,Debit,5170.38,IMPS,Tata Power Utility,Lucknow,Failed
+TXN000426,ACC0076,04/10/2026,07:06,Debit,"₹34,029.98",ATM,BookMyShow Events,Bengaluru,Success
+TXN000427,ACC0138,08-11-2026,01:42 PM,Credit,26143.63,IMPS,HPCL Petrol Pump,Kolkata,Success
+TXN000428,ACC0147,05-Dec-2026,02:09:24 PM,Credit,146.64,ATM,Tata Power Utility,Mumbai,Success
+TXN000429,ACC0087,2026-10-26,11:18:39,Debit,22986.17,IMPS,Jio Fiber,Ahmedabad,Success
+TXN000430,ACC0034,25/11/2026,16:07,Debit,12648.96,UPI,BigBasket Online,Jaipur,Success
+TXN000431,ACC0004,18-11-2026,08:18 AM,Credit,21717.22,ATM,Croma Electronics,Lucknow,Success
+TXN000432,ACC0125,19-Dec-2026,05:07:05 PM,Credit,17025.39,IMPS,Zomato Dining,New Delhi,Success
+TXN000433,ACC0129,2026-11-11,18:43:41,Debit,30123.15,ATM,Starbucks India,Mumbai,completed
+TXN000434,ACC0055,10/10/2026,19:03,Credit,28123.56,NEFT,Westside Apparel,Hyderabad,Success
+TXN000435,ACC0115,25-11-2026,08:38 AM,Credit,5960.74,card,Amazon India,Pune,Success
+TXN000436,ACC0024,26-Oct-2026,06:38:35 PM,Debit,Rs. 6780.75,Card,Croma Electronics,Hyderabad,Success
+TXN000437,ACC0085,2026-10-07,10:52:53,Debit,16929.19,ATM,HPCL Petrol Pump,Ahmedabad,Success
+TXN000438,ACC0046,15/10/2026,12:17,CR,22192.26,UPI,Reliance Fresh,Chennai,Success
+TXN000439,ACC0043,04-12-2026,05:47 PM,Debit,30362.15,NEFT,Tata Power Utility,Mumbai,Success
+TXN000440,ACC0065,28-Nov-2026,01:13:07 PM,Debit,5696.29,UPI,HPCL Petrol Pump,Kolkata,Success
+TXN000441,ACC0019,2026-12-04,20:29:57,Debit,13031.31,UPI,Airtel Broadband,Kochi,Success
+TXN000442,ACC0077,07/10/2026,18:10,Credit,2359.66,UPI,Blue Dart Courier,Kolkata,successful
+TXN000443,ACC0031,12-11-2026,12:17 PM,Credit,"₹26,151.07",IMPS,Starbucks India,Mumbai,Failed
+TXN000444,ACC0043,16-Dec-2026,07:17:59 AM,Debit,18382.57,IMPS,Reliance Fresh,Pune,Success
+TXN000445,ACC0013,2026-10-14,15:47:29,Credit,32330.50,UPI,HPCL Petrol Pump,Jaipur,Success
+TXN000446,ACC0018,29/11/2026,22:00,Debit,29888.80,UPI,BigBasket Online,Pune,Success
+TXN000447,ACC0141,17-12-2026,06:48 AM,Credit,12934.45,Card,Swiggy Foods,Mumbai,Success
+TXN000448,ACC0045,02-Dec-2026,04:07:09 PM,Debit,17103.28,IMPS,Indian Oil Fuel,Bengaluru,Success
+TXN000449,ACC0110,2026-12-01,12:30:59,Credit,22032.01,card,BigBasket Online,Pune,completed
+TXN000450,ACC0021,18/10/2026,16:31,Credit,21933.22,ATM,Croma Electronics,Chennai,Success
+TXN000451,ACC0023,20-11-2026,02:03 PM,Credit,1058.24,Card,MakeMyTrip Travel,Bengaluru,in progress
+TXN000452,ACC0041,28-Nov-2026,08:16:51 PM,Debit,3497.59,ATM,DMart Retail,New Delhi,Success
+TXN000453,ACC0073,2026-12-10,21:12:48,Debit,29975.20,UPI,Reliance Fresh,Lucknow,Success
+TXN000454,ACC0029,03/10/2026,09:41,Credit,19606.12,NEFT,HPCL Petrol Pump,Mumbai,Success
+TXN000455,ACC0004,11-10-2026,04:41 PM,Credit,27555.00,NEFT,IRCTC Railways,Ahmedabad,Success
+TXN000456,ACC0145,19-Nov-2026,06:49:00 AM,Debit,14320.71,UPI,Apollo Pharmacy,New Delhi,Success
+TXN000457,ACC0100,2026-10-29,21:46:01,DR,23460.81,IMPS,Metro Cash & Carry,Mumbai,Success
+TXN000458,ACC0010,05/10/2026,10:43,Debit,4920.81,UPI,HPCL Petrol Pump,Mumbai,Success
+TXN000459,ACC0068,06-12-2026,01:30 PM,Credit,15800.76,ATM,Starbucks India,Kochi,Success
+TXN000460,ACC0147,19-Dec-2026,10:36:58 AM,Credit,"₹14,620.16",UPI,Metro Cash & Carry,New Delhi,Failed
+TXN000461,ACC0073,2026-11-06,10:02:50,debit,9377.63,ATM,Flipkart Marketplace,Bengaluru,Success
+TXN000462,ACC0003,04/10/2026,16:19,Debit,8697.12,Card,Airtel Broadband,Chennai,Success
+TXN000463,ACC0073,01-10-2026,09:03 AM,Debit,2192.20,imps,Blue Dart Courier,Mumbai,successful
+TXN000464,ACC0128,12-Nov-2026,09:29:42 PM,Credit,34708.11,NEFT,Apollo Pharmacy,Pune,Success
+TXN000465,ACC0023,2026-12-16,13:29:21,Debit,Rs. 4875.00,UPI,Zomato Dining,Bengaluru,completed
+TXN000466,ACC0098,21/12/2026,07:30,Credit,6874.24,Debit Card,MakeMyTrip Travel,Chennai,Success
+TXN000467,ACC0039,09-11-2026,08:34 AM,Debit,14378.42,UPI,Croma Electronics,Hyderabad,Pending
+TXN000468,ACC0077,01-Oct-2026,09:35:40 AM,Debit,19266.73,NEFT,Zomato Dining,Bengaluru,Success
+TXN000469,ACC0023,2026-12-04,20:28:19,Debit,24887.95,ATM,Flipkart Marketplace,Chennai,Success
+TXN000470,ACC0002,03/12/2026,20:22,Debit,22931.95,ATM,BookMyShow Events,Mumbai,Success
+TXN000471,ACC0139,29-11-2026,09:45 AM,Credit,7944.84,NEFT,Jio Fiber,Ahmedabad,Success
+TXN000472,ACC0051,16-Dec-2026,07:01:54 PM,Credit,26221.72,NEFT,IRCTC Railways,Bengaluru,Success
+TXN000473,ACC0025,2026-12-09,18:41:13,Credit,11844.48,UPI,IRCTC Railways,Kolkata,Success
+TXN000474,ACC0031,27/10/2026,14:18,Debit,26865.06,ATM,Blue Dart Courier,Kochi,Success
+TXN000475,ACC0113,13-12-2026,06:52 AM,Debit,32469.53,ATM,IRCTC Railways,Mumbai,Success
+TXN000476,ACC0094,23-Nov-2026,05:01:24 PM,CR,32639.75,ATM,Airtel Broadband,Pune,Success
+TXN000477,ACC0102,2026-10-30,13:22:13,Credit,"₹30,490.14",upi,BigBasket Online,Jaipur,Success
+TXN000478,ACC0131,21/11/2026,18:53,Credit,2305.08,Card,BookMyShow Events,Mumbai,Success
+TXN000479,ACC0139,14-10-2026,07:26 PM,Debit,14213.27,UPI,DMart Retail,Lucknow,Success
+TXN000480,ACC0099,10-Dec-2026,01:57:13 PM,Debit,13787.28,NEFT,Amazon India,Ahmedabad,Success
+TXN000481,ACC0079,2026-10-03,16:23:41,Credit,27041.15,IMPS,Amazon India,Ahmedabad,completed
+TXN000482,ACC0100,14/11/2026,18:44,Credit,29217.27,NEFT,BigBasket Online,Mumbai,Pending
+TXN000483,ACC0055,15-12-2026,11:57 AM,Debit,4038.30,ATM,Swiggy Foods,Mumbai,Success
+TXN000484,ACC0017,26-Oct-2026,09:19:32 AM,credit,10567.61,ATM,Airtel Broadband,New Delhi,successful
+TXN000485,ACC0055,2026-11-29,14:15:08,Debit,31459.88,ATM,Airtel Broadband,Ahmedabad,Success
+TXN000486,ACC0016,10/10/2026,10:42,Credit,548.35,UPI,Swiggy Foods,Bengaluru,Success
+TXN000487,ACC0017,28-10-2026,08:57 AM,Debit,2030.22,ATM,BookMyShow Events,Pune,Success
+TXN000488,ACC0001,22-Dec-2026,09:44:43 PM,Credit,11185.99,ATM,Reliance Fresh,Kolkata,Success
+TXN000489,ACC0138,2026-12-14,16:12:10,Debit,27624.54,IMPS,BookMyShow Events,Pune,Failed
+TXN000490,ACC0131,07/10/2026,19:47,Credit,25463.44,Card,BookMyShow Events,Bengaluru,Success
+TXN000491,ACC0022,08-11-2026,04:03 PM,Debit,31666.66,upi,IRCTC Railways,Lucknow,Success
+TXN000492,ACC0105,19-Oct-2026,01:30:04 PM,Debit,31964.84,IMPS,Tata Power Utility,Lucknow,Success
+TXN000493,ACC0087,2026-10-07,11:18:02,Credit,18412.11,NEFT,Airtel Broadband,Lucknow,Success
+TXN000494,ACC0042,04/10/2026,09:00,Debit,"₹4,380.44",UPI,BigBasket Online,Bengaluru,Success
+TXN000495,ACC0108,22-10-2026,12:45 PM,DR,9950.88,IMPS,Zomato Dining,Pune,Success
+TXN000496,ACC0044,16-Nov-2026,10:42:35 PM,Debit,29799.41,ATM,Croma Electronics,Mumbai,Success
+TXN000497,ACC0070,2026-10-12,10:57:20,Debit,32062.89,Debit Card,Jio Fiber,Pune,completed
+TXN000498,ACC0102,05/12/2026,22:59,Credit,4814.70,ATM,Metro Cash & Carry,Bengaluru,Success
+TXN000499,ACC0136,23-10-2026,04:10 PM,Debit,27317.16,UPI,Flipkart Marketplace,Lucknow,Success
+TXN000500,ACC0054,09-Dec-2026,12:34:14 PM,Debit,14644.63,Card,Jio Fiber,Mumbai,Pending
+TXN000501,ACC0088,2026-11-05,10:53:28,Debit,29051.75,UPI,Apollo Pharmacy,New Delhi,Success
+TXN000502,ACC0032,31/10/2026,10:42,Debit,20129.24,Card,Swiggy Foods,Pune,Pending
+TXN000503,ACC0127,22-12-2026,07:20 AM,Credit,31048.14,NEFT,BigBasket Online,Hyderabad,Success
+TXN000504,ACC0105,21-Dec-2026,02:32:17 PM,Debit,19965.23,UPI,Apollo Pharmacy,Kolkata,Success
+TXN000505,ACC0060,2026-10-21,21:19:52,Credit,25570.89,imps,Cafe Coffee Day,Mumbai,successful
+TXN000506,ACC0103,25/10/2026,17:22,Debit,25159.63,NEFT,Tata Power Utility,New Delhi,Failed
+TXN000507,ACC0054,14-11-2026,07:55 AM,credit,12602.75,IMPS,Metro Cash & Carry,Lucknow,Failed
+TXN000508,ACC0105,05-Nov-2026,12:30:52 PM,Credit,13701.15,IMPS,Tata Power Utility,Jaipur,Success
+TXN000509,ACC0093,2026-11-22,19:36:38,Credit,33665.33,UPI,Zomato Dining,Ahmedabad,Success
+TXN000510,ACC0087,12/11/2026,09:49,Debit,14652.54,ATM,Tata Power Utility,Pune,Success
+TXN000511,ACC0077,13-12-2026,04:15 PM,Credit,"₹15,024.73",IMPS,Westside Apparel,New Delhi,Success
+TXN000512,ACC0077,19-Dec-2026,06:06:02 AM,Credit,27504.76,IMPS,Flipkart Marketplace,Mumbai,Success
+TXN000513,ACC0063,2026-12-20,08:38:10,Debit,25791.56,UPI,HPCL Petrol Pump,Ahmedabad,completed
+TXN000514,ACC0082,04/12/2026,07:08,DR,29512.12,Card,Apollo Pharmacy,Lucknow,Success
+TXN000515,ACC0146,16-12-2026,12:42 PM,Credit,9601.18,NEFT,BigBasket Online,Bengaluru,Success
+TXN000516,ACC0104,13-Oct-2026,07:45:15 PM,Credit,18807.51,Card,Zomato Dining,Mumbai,Success
+TXN000517,ACC0129,2026-11-10,16:33:21,Credit,21507.59,NEFT,MedPlus Health,Kochi,Success
+TXN000518,ACC0142,12/11/2026,13:00,Debit,34081.84,ATM,Amazon India,Hyderabad,Success
+TXN000519,ACC0042,17-10-2026,06:00 PM,Debit,28777.88,card,Apollo Pharmacy,Hyderabad,Success
+TXN000520,ACC0009,17-Dec-2026,11:12:20 AM,Debit,26404.92,NEFT,Flipkart Marketplace,New Delhi,Success
+TXN000521,ACC0014,2026-11-24,13:35:36,Credit,22805.63,ATM,HPCL Petrol Pump,Mumbai,Success
+TXN000522,ACC0131,21/11/2026,19:35,Debit,19518.21,IMPS,Amazon India,Chennai,Success
+TXN000523,ACC0137,14-10-2026,06:14 PM,Debit,Rs. 10085.68,Card,Indian Oil Fuel,Ahmedabad,Success
+TXN000524,ACC0070,07-Oct-2026,07:35:03 AM,Debit,25193.47,UPI,Urban Company,Kochi,Failed
+TXN000525,ACC0100,2026-11-24,15:52:07,Credit,19285.36,IMPS,MedPlus Health,New Delhi,Success
+TXN000526,ACC0069,02/11/2026,16:04,Debit,31415.95,NEFT,Reliance Fresh,Kolkata,successful
+TXN000527,ACC0099,28-10-2026,05:20 PM,Debit,4792.45,ATM,IRCTC Railways,Mumbai,Success
+TXN000528,ACC0129,13-Nov-2026,07:57:32 AM,Debit,"₹12,208.30",Debit Card,MakeMyTrip Travel,Jaipur,Success
+TXN000529,ACC0067,2026-12-17,19:33:31,Debit,19519.54,ATM,Airtel Broadband,Chennai,completed
+TXN000530,ACC0026,27/10/2026,08:38,debit,7374.33,NEFT,BookMyShow Events,Mumbai,Success
+TXN000531,ACC0091,03-10-2026,02:21 PM,Credit,24825.39,NEFT,Cafe Coffee Day,Jaipur,Success
+TXN000532,ACC0048,09-Nov-2026,07:22:53 PM,Credit,22936.57,NEFT,Starbucks India,Jaipur,Success
+TXN000533,ACC0127,2026-12-19,08:15:09,DR,29743.89,upi,Flipkart Marketplace,Bengaluru,Success
+TXN000534,ACC0039,10/12/2026,07:49,Debit,22920.19,Card,HPCL Petrol Pump,Mumbai,Success
+TXN000535,ACC0059,10-10-2026,01:35 PM,Debit,4572.73,Card,Zomato Dining,Mumbai,Success
+TXN000536,ACC0069,05-Nov-2026,04:23:14 PM,Debit,15979.71,UPI,DMart Retail,Pune,Pending
+TXN000537,ACC0137,2026-12-20,22:24:28,Debit,12158.93,Card,Starbucks India,Lucknow,Success
+TXN000538,ACC0028,05/10/2026,14:52,Credit,32879.81,IMPS,Indian Oil Fuel,Jaipur,Failed
+TXN000539,ACC0030,10-10-2026,06:19 PM,Debit,20137.36,NEFT,MedPlus Health,Hyderabad,Success
+TXN000540,ACC0123,08-Dec-2026,09:54:47 PM,Debit,15989.37,IMPS,Westside Apparel,Pune,Success
+TXN000541,ACC0016,2026-12-12,21:41:27,Debit,32864.45,ATM,BigBasket Online,Jaipur,Success
+TXN000542,ACC0141,30/10/2026,06:06,Credit,19428.30,IMPS,DMart Retail,New Delhi,Success
+TXN000543,ACC0144,20-11-2026,10:19 PM,Debit,30780.39,UPI,Flipkart Marketplace,Kolkata,Success
+TXN000544,ACC0072,21-Nov-2026,06:14:18 AM,Debit,10417.72,ATM,Swiggy Foods,New Delhi,Failed
+TXN000545,ACC0051,2026-10-24,11:13:36,Credit,"₹9,741.96",NEFT,Airtel Broadband,Kochi,Pending
+TXN000546,ACC0016,20/10/2026,21:26,Debit,17412.63,NEFT,Starbucks India,Mumbai,Success
+TXN000547,ACC0107,21-10-2026,08:13 PM,Credit,3576.48,upi,Indian Oil Fuel,Bengaluru,successful
+TXN000548,ACC0028,14-Oct-2026,07:57:55 AM,Debit,3968.85,Card,BigBasket Online,New Delhi,Success
+TXN000549,ACC0086,2026-10-19,13:53:02,Debit,2788.91,ATM,Apollo Pharmacy,Hyderabad,Pending
+TXN000550,ACC0093,12/12/2026,15:59,Debit,19453.29,Card,Starbucks India,Chennai,Success
+TXN000551,ACC0125,03-12-2026,01:45 PM,Debit,3526.09,NEFT,Starbucks India,Hyderabad,Pending
+TXN000552,ACC0097,23-Oct-2026,10:12:36 AM,CR,Rs. 20711.86,Card,Airtel Broadband,Chennai,Success
+TXN000553,ACC0118,2026-12-02,17:46:32,debit,20876.82,NEFT,BigBasket Online,Hyderabad,Success
+TXN000554,ACC0018,18/12/2026,15:12,Debit,4187.58,Card,Apollo Pharmacy,New Delhi,Success
+TXN000555,ACC0056,29-11-2026,04:55 PM,Credit,32578.52,UPI,Croma Electronics,Hyderabad,Success
+TXN000556,ACC0071,04-Nov-2026,06:51:31 PM,Credit,30357.38,Card,IRCTC Railways,Hyderabad,Success
+TXN000557,ACC0085,2026-12-20,13:47:22,Debit,20352.78,Card,Metro Cash & Carry,Bengaluru,Success
+TXN000558,ACC0080,04/12/2026,16:12,Debit,10857.56,Card,Croma Electronics,New Delhi,Success
+TXN000559,ACC0112,27-11-2026,01:29 PM,Debit,8266.85,Debit Card,MedPlus Health,Chennai,Success
+TXN000560,ACC0081,30-Oct-2026,09:07:38 AM,Debit,13850.40,UPI,Metro Cash & Carry,Jaipur,Success
+TXN000561,ACC0017,2026-11-16,08:53:39,Debit,11016.24,card,DMart Retail,Lucknow,completed
+TXN000562,ACC0045,02/10/2026,19:29,Credit,"₹31,114.33",NEFT,MakeMyTrip Travel,Chennai,Success
+TXN000563,ACC0132,02-11-2026,05:28 PM,Debit,9806.90,NEFT,Reliance Fresh,Jaipur,Success
+TXN000564,ACC0128,24-Oct-2026,01:25:54 PM,Debit,13923.77,NEFT,BookMyShow Events,Pune,Success
+TXN000565,ACC0027,2026-10-25,15:17:23,Debit,21796.68,IMPS,Zomato Dining,Mumbai,Success
+TXN000566,ACC0097,11/10/2026,13:26,Debit,5650.93,UPI,Croma Electronics,Hyderabad,Success
+TXN000567,ACC0010,16-10-2026,06:00 AM,Credit,8090.13,IMPS,Cafe Coffee Day,Hyderabad,Success
+TXN000568,ACC0053,02-Nov-2026,11:24:42 AM,Debit,30464.63,ATM,BookMyShow Events,Hyderabad,successful
+TXN000569,ACC0038,2026-10-26,19:03:46,Debit,33123.38,IMPS,Swiggy Foods,Kolkata,Success
+TXN000570,ACC0077,17/10/2026,22:29,Debit,22425.77,Card,Urban Company,Chennai,Success
+TXN000571,ACC0132,16-10-2026,10:07 AM,CR,2613.30,NEFT,Metro Cash & Carry,Mumbai,Success
+TXN000572,ACC0072,28-Oct-2026,06:46:54 PM,Credit,33436.96,NEFT,Amazon India,Hyderabad,Failed
+TXN000573,ACC0028,2026-11-17,10:48:49,Credit,24904.79,Card,Swiggy Foods,Kolkata,Success
+TXN000574,ACC0115,27/10/2026,21:11,Credit,2524.93,NEFT,Croma Electronics,Hyderabad,Success
+TXN000575,ACC0108,22-11-2026,02:08 PM,Debit,26392.32,upi,Flipkart Marketplace,Ahmedabad,Success
+TXN000576,ACC0138,19-Nov-2026,01:38:40 PM,debit,15565.91,IMPS,Jio Fiber,Kochi,Success
+TXN000577,ACC0101,2026-11-06,10:55:00,Credit,2235.34,Card,Metro Cash & Carry,Bengaluru,completed
+TXN000578,ACC0075,16/12/2026,07:47,Credit,27795.89,Card,Indian Oil Fuel,Ahmedabad,Success
+TXN000579,ACC0071,31-10-2026,09:38 PM,Debit,"₹26,535.30",IMPS,MakeMyTrip Travel,Bengaluru,Failed
+TXN000580,ACC0021,15-Oct-2026,08:50:56 PM,Debit,7303.71,UPI,Tata Power Utility,Mumbai,Success
+TXN000581,ACC0096,2026-12-01,11:57:07,Credit,Rs. 18968.50,UPI,BigBasket Online,Kochi,Success
+TXN000582,ACC0117,30/10/2026,20:00,Debit,6741.84,IMPS,Metro Cash & Carry,Kochi,Success
+TXN000583,ACC0103,11-11-2026,10:17 PM,Credit,16543.16,NEFT,BigBasket Online,Chennai,Success
+TXN000584,ACC0030,03-Dec-2026,02:55:00 PM,Debit,4906.55,Card,Croma Electronics,Lucknow,Success
+TXN000585,ACC0070,2026-11-28,19:33:44,Credit,6223.50,ATM,Urban Company,Ahmedabad,Success
+TXN000586,ACC0138,08/12/2026,06:19,Credit,3509.91,UPI,Blue Dart Courier,Bengaluru,Success
+TXN000587,ACC0133,15-12-2026,04:15 PM,Debit,28691.46,ATM,Blue Dart Courier,Pune,Success
+TXN000588,ACC0101,14-Nov-2026,10:17:52 AM,Debit,10354.05,UPI,Flipkart Marketplace,Bengaluru,Success
+TXN000589,ACC0082,2026-11-28,19:55:23,Debit,16522.36,imps,Airtel Broadband,Ahmedabad,successful
+TXN000590,ACC0010,07/11/2026,10:48,CR,29456.06,Debit Card,Amazon India,Chennai,Success
+TXN000591,ACC0010,05-12-2026,10:52 PM,Credit,24760.54,ATM,BookMyShow Events,Hyderabad,Failed
+TXN000592,ACC0059,24-Oct-2026,08:38:13 AM,Debit,33471.27,NEFT,Cafe Coffee Day,Kolkata,Failed
+TXN000593,ACC0049,2026-12-04,21:21:56,Debit,34284.82,ATM,Reliance Fresh,New Delhi,completed
+TXN000594,ACC0057,12/12/2026,20:37,Debit,32567.88,UPI,IRCTC Railways,New Delhi,Success
+TXN000595,ACC0142,11-11-2026,11:23 AM,Credit,12271.88,Card,BigBasket Online,Kochi,Success
+TXN000596,ACC0122,08-Dec-2026,10:51:55 PM,Credit,"₹14,694.64",UPI,HPCL Petrol Pump,Lucknow,Success
+TXN000597,ACC0126,2026-11-10,20:57:13,Credit,11874.06,ATM,Jio Fiber,Ahmedabad,Success
+TXN000598,ACC0133,30/11/2026,08:27,Debit,27312.49,Card,HPCL Petrol Pump,Mumbai,Pending
+TXN000599,ACC0139,09-10-2026,07:43 AM,debit,15894.55,Card,Jio Fiber,Lucknow,Success
+TXN000600,ACC0122,10-Dec-2026,08:48:02 PM,Credit,23052.98,ATM,Starbucks India,Hyderabad,Success
+TXN000601,ACC0059,2026-12-22,15:27:26,Debit,3524.74,UPI,Airtel Broadband,Chennai,Success
+TXN000602,ACC0026,29/10/2026,12:15,Debit,31545.56,ATM,Jio Fiber,Pune,Success
+TXN000603,ACC0009,31-10-2026,07:21 PM,Debit,2344.26,neft,MakeMyTrip Travel,Mumbai,Success
+TXN000604,ACC0043,19-Dec-2026,07:34:44 AM,Debit,11814.40,Card,Swiggy Foods,Kochi,Success
+TXN000605,ACC0023,2026-11-23,13:36:13,Credit,4349.61,ATM,BigBasket Online,Bengaluru,Pending
+TXN000606,ACC0100,11/11/2026,19:43,Debit,33084.07,UPI,Metro Cash & Carry,Kochi,Success
+TXN000607,ACC0015,06-10-2026,09:19 AM,Credit,4316.09,UPI,Airtel Broadband,Mumbai,Success
+TXN000608,ACC0133,30-Oct-2026,10:45:42 AM,Debit,9476.75,IMPS,Metro Cash & Carry,Lucknow,Success
+TXN000609,ACC0075,2026-10-05,20:25:35,CR,3939.43,UPI,Amazon India,New Delhi,completed
+TXN000610,ACC0102,25/10/2026,19:15,Debit,Rs. 12662.96,ATM,Blue Dart Courier,Chennai,Pending
+TXN000611,ACC0134,23-10-2026,03:28 PM,Debit,13462.22,Card,Westside Apparel,Mumbai,Success
+TXN000612,ACC0132,21-Dec-2026,08:55:57 PM,Credit,31351.77,Card,Westside Apparel,New Delhi,Success
+TXN000613,ACC0100,2026-11-06,09:10:32,Credit,"₹12,897.83",UPI,Airtel Broadband,Lucknow,Pending
+TXN000614,ACC0002,11/11/2026,20:30,Credit,8512.46,NEFT,Metro Cash & Carry,New Delhi,Success
+TXN000615,ACC0065,26-11-2026,10:14 AM,Debit,25335.68,IMPS,Jio Fiber,Jaipur,Success
+TXN000616,ACC0120,21-Oct-2026,05:38:55 PM,Debit,5123.07,UPI,Swiggy Foods,Hyderabad,Success
+TXN000617,ACC0012,2026-10-04,16:53:17,Credit,26841.64,card,Cafe Coffee Day,Mumbai,Success
+TXN000618,ACC0057,03/11/2026,14:54,Debit,29511.57,NEFT,Flipkart Marketplace,Chennai,Success
+TXN000619,ACC0056,18-12-2026,12:56 PM,Credit,28561.61,Card,MedPlus Health,Pune,Success
+TXN000620,ACC0015,07-Dec-2026,02:41:49 PM,Debit,26407.70,ATM,Jio Fiber,Bengaluru,Success
+TXN000621,ACC0016,2026-12-01,14:08:36,Credit,12508.61,Debit Card,Apollo Pharmacy,Pune,Success
+TXN000622,ACC0144,07/10/2026,21:34,credit,16883.78,IMPS,Apollo Pharmacy,Bengaluru,Success
+TXN000623,ACC0099,03-10-2026,06:14 AM,Debit,34371.70,UPI,Jio Fiber,Kochi,Success
+TXN000624,ACC0046,07-Oct-2026,07:24:59 AM,Credit,26601.71,UPI,BigBasket Online,Chennai,Success
+TXN000625,ACC0128,2026-11-10,06:46:32,Credit,13029.40,NEFT,Tata Power Utility,Ahmedabad,completed
+TXN000626,ACC0019,22/10/2026,16:00,Debit,27067.45,UPI,IRCTC Railways,Bengaluru,Success
+TXN000627,ACC0031,23-11-2026,09:51 PM,Debit,21448.18,NEFT,Zomato Dining,Chennai,Success
+TXN000628,ACC0100,24-Oct-2026,12:04:03 PM,DR,8697.38,ATM,Swiggy Foods,Mumbai,Failed
+TXN000629,ACC0014,2026-11-11,07:59:56,Debit,34591.46,ATM,Jio Fiber,Jaipur,Failed
+TXN000630,ACC0093,10/11/2026,13:19,Debit,₹251.72,ATM,Jio Fiber,New Delhi,Failed
+TXN000631,ACC0082,06-12-2026,10:01 AM,Credit,28537.52,neft,Flipkart Marketplace,Jaipur,successful
+TXN000632,ACC0109,15-Dec-2026,06:49:19 PM,Debit,20412.51,ATM,Airtel Broadband,Bengaluru,Pending
+TXN000633,ACC0099,2026-11-14,13:26:07,Credit,5837.27,IMPS,Zomato Dining,Hyderabad,Success
+TXN000634,ACC0056,30/11/2026,06:30,Debit,13628.64,ATM,Urban Company,Bengaluru,Success
+TXN000635,ACC0114,06-10-2026,04:05 PM,Debit,7966.44,Card,Westside Apparel,Chennai,Success
+TXN000636,ACC0027,28-Nov-2026,08:34:45 AM,Debit,18191.10,ATM,DMart Retail,Lucknow,Success
+TXN000637,ACC0065,2026-10-08,12:44:52,Credit,29703.67,Card,Starbucks India,Kolkata,Success
+TXN000638,ACC0035,26/10/2026,18:37,Credit,5482.79,ATM,Blue Dart Courier,Jaipur,Success
+TXN000639,ACC0090,12-12-2026,07:37 AM,Debit,Rs. 34401.15,NEFT,BookMyShow Events,Bengaluru,Success
+TXN000640,ACC0006,07-Oct-2026,09:01:47 PM,Debit,8076.40,ATM,Airtel Broadband,Kochi,Failed
+TXN000641,ACC0046,2026-11-26,20:34:03,Credit,17970.43,Card,MakeMyTrip Travel,Mumbai,completed
+TXN000642,ACC0059,16/12/2026,10:45,Debit,5356.45,NEFT,Tata Power Utility,Hyderabad,Success
+TXN000643,ACC0112,01-11-2026,01:35 PM,Credit,15539.11,ATM,Zomato Dining,Mumbai,Success
+TXN000644,ACC0011,10-Nov-2026,09:20:02 AM,Debit,6655.31,Card,Blue Dart Courier,Kochi,Success
+TXN000645,ACC0020,2026-11-12,15:46:01,credit,25376.50,neft,MakeMyTrip Travel,Mumbai,Success
+TXN000646,ACC0085,28/11/2026,07:36,Credit,13495.02,ATM,Indian Oil Fuel,Pune,Success
+TXN000647,ACC0012,01-11-2026,10:31 AM,DR,"₹1,866.74",ATM,Indian Oil Fuel,Jaipur,Success
+TXN000648,ACC0141,05-Nov-2026,07:11:28 AM,Debit,18236.27,UPI,MakeMyTrip Travel,Kochi,Success
+TXN000649,ACC0036,2026-10-07,19:56:27,Debit,4443.81,Card,Apollo Pharmacy,Jaipur,Success
+TXN000650,ACC0045,21/10/2026,14:50,Credit,6573.75,IMPS,DMart Retail,Ahmedabad,Success
+TXN000651,ACC0111,18-10-2026,09:41 PM,Debit,3225.97,NEFT,Zomato Dining,Jaipur,Success
+TXN000652,ACC0131,16-Dec-2026,12:12:47 PM,Credit,10124.19,Debit Card,Metro Cash & Carry,Pune,successful
+TXN000653,ACC0117,2026-11-04,20:13:51,Debit,28214.08,UPI,BookMyShow Events,Mumbai,Success
+TXN000654,ACC0060,09/11/2026,17:37,Debit,13101.81,NEFT,DMart Retail,Hyderabad,Success
+TXN000655,ACC0096,11-10-2026,03:53 PM,Credit,31454.77,NEFT,Metro Cash & Carry,Chennai,Success
+TXN000656,ACC0078,03-Dec-2026,07:15:07 AM,Credit,2062.52,IMPS,MedPlus Health,Hyderabad,Success
+TXN000657,ACC0099,2026-11-20,17:30:02,Debit,26735.98,UPI,Swiggy Foods,Bengaluru,completed
+TXN000658,ACC0003,17/10/2026,14:29,Debit,2674.56,ATM,Cafe Coffee Day,Hyderabad,Success
+TXN000659,ACC0023,09-10-2026,09:52 AM,Debit,2854.95,upi,BigBasket Online,Ahmedabad,Success
+TXN000660,ACC0125,03-Oct-2026,10:37:41 AM,Debit,22317.29,ATM,MedPlus Health,Kolkata,Success
+TXN000661,ACC0095,2026-11-24,19:04:39,Debit,7225.60,Card,Flipkart Marketplace,New Delhi,Success
+TXN000662,ACC0065,17/10/2026,07:03,Debit,26272.01,IMPS,Reliance Fresh,Hyderabad,Success
+TXN000663,ACC0132,20-11-2026,07:24 PM,Debit,8124.56,ATM,Swiggy Foods,Hyderabad,Failed
+TXN000664,ACC0042,03-Dec-2026,02:57:33 PM,Debit,"₹33,437.15",NEFT,Reliance Fresh,Kolkata,Success
+TXN000665,ACC0003,2026-12-12,13:48:38,Credit,29317.16,UPI,MakeMyTrip Travel,Mumbai,Success
+TXN000666,ACC0079,29/10/2026,14:22,DR,8767.22,ATM,Tata Power Utility,Mumbai,Success
+TXN000667,ACC0084,08-10-2026,07:59 PM,Debit,9521.66,IMPS,Jio Fiber,Jaipur,Success
+TXN000668,ACC0088,22-Nov-2026,10:44:43 PM,debit,Rs. 8245.72,Card,IRCTC Railways,Chennai,Pending
+TXN000669,ACC0045,2026-12-22,15:07:08,Debit,9905.42,Card,Zomato Dining,Mumbai,Success
+TXN000670,ACC0090,05/10/2026,08:19,Debit,6022.18,ATM,Metro Cash & Carry,Chennai,Success
+TXN000671,ACC0107,25-10-2026,11:57 AM,Credit,19792.12,UPI,Apollo Pharmacy,Lucknow,Success
+TXN000672,ACC0068,04-Nov-2026,06:51:53 AM,Debit,27877.13,Card,Jio Fiber,Mumbai,Pending
+TXN000673,ACC0024,2026-10-14,14:34:27,Debit,18284.57,neft,MakeMyTrip Travel,Mumbai,completed
+TXN000674,ACC0131,18/11/2026,17:56,Debit,23897.84,NEFT,Metro Cash & Carry,Mumbai,Success
+TXN000675,ACC0049,07-12-2026,09:43 AM,Credit,1439.70,NEFT,Swiggy Foods,Ahmedabad,Success
+TXN000676,ACC0076,07-Oct-2026,08:52:26 AM,Debit,14363.28,ATM,IRCTC Railways,Mumbai,Success
+TXN000677,ACC0103,2026-11-16,17:55:48,Debit,25969.38,NEFT,Swiggy Foods,Mumbai,Success
+TXN000678,ACC0136,29/10/2026,06:18,Debit,29528.30,ATM,MedPlus Health,Hyderabad,Pending
+TXN000679,ACC0129,03-12-2026,09:08 AM,Credit,1521.05,Card,BigBasket Online,Mumbai,Success
+TXN000680,ACC0146,02-Oct-2026,07:26:39 AM,Debit,23995.02,ATM,MakeMyTrip Travel,Kolkata,Success
+TXN000681,ACC0123,2026-11-04,17:05:05,Debit,"₹12,296.56",ATM,Amazon India,Jaipur,Failed
+TXN000682,ACC0016,22/11/2026,21:33,Debit,17551.09,ATM,Jio Fiber,Ahmedabad,Success
+TXN000683,ACC0070,07-12-2026,10:43 AM,Credit,1652.38,Debit Card,Starbucks India,Bengaluru,Success
+TXN000684,ACC0005,27-Nov-2026,08:22:29 PM,Credit,6574.44,UPI,BookMyShow Events,Jaipur,Success
+TXN000685,ACC0040,2026-10-26,13:28:20,DR,14580.66,Card,Indian Oil Fuel,Mumbai,Success
+TXN000686,ACC0036,03/11/2026,08:27,Debit,24599.10,UPI,Indian Oil Fuel,Chennai,Failed
+TXN000687,ACC0089,13-12-2026,12:45 PM,Credit,23369.00,card,Metro Cash & Carry,New Delhi,Pending
+TXN000688,ACC0084,01-Oct-2026,09:45:15 AM,Debit,10565.52,UPI,Jio Fiber,Bengaluru,Success
+TXN000689,ACC0020,2026-10-24,09:50:57,Debit,16147.40,Card,IRCTC Railways,New Delhi,completed
+TXN000690,ACC0030,04/10/2026,11:15,Debit,10849.38,Card,Indian Oil Fuel,Mumbai,Success
+TXN000691,ACC0138,13-11-2026,08:54 AM,credit,25354.74,Card,Flipkart Marketplace,Pune,Success
+TXN000692,ACC0040,11-Nov-2026,07:51:27 PM,Debit,22411.35,IMPS,MakeMyTrip Travel,Bengaluru,Success
+TXN000693,ACC0104,2026-12-16,06:11:25,Debit,20001.88,UPI,Flipkart Marketplace,Mumbai,Success
+TXN000694,ACC0006,10/11/2026,16:37,Debit,13090.03,ATM,Swiggy Foods,Mumbai,successful
+TXN000695,ACC0020,17-10-2026,04:42 PM,Debit,19008.26,NEFT,Indian Oil Fuel,Pune,Success
+TXN000696,ACC0103,22-Dec-2026,03:54:46 PM,Debit,34739.13,ATM,IRCTC Railways,Pune,Pending
+TXN000697,ACC0010,2026-10-20,07:13:54,Debit,Rs. 16608.43,Card,Westside Apparel,Kochi,Failed
+TXN000698,ACC0036,18/11/2026,08:46,Debit,"₹18,831.72",UPI,Croma Electronics,Kochi,Success
+TXN000699,ACC0140,08-10-2026,09:34 AM,Debit,3502.73,Card,Croma Electronics,Pune,Success
+TXN000700,ACC0092,30-Nov-2026,02:45:57 PM,Debit,33042.47,Card,HPCL Petrol Pump,Kolkata,Success
+TXN000701,ACC0065,2026-12-18,08:27:04,Debit,31919.66,upi,HPCL Petrol Pump,Ahmedabad,Success
+TXN000702,ACC0122,17/10/2026,22:58,Debit,3475.81,UPI,Flipkart Marketplace,Kolkata,Pending
+TXN000703,ACC0122,10-10-2026,05:38 PM,Debit,27330.20,NEFT,Indian Oil Fuel,Kolkata,Success
+TXN000704,ACC0036,20-Nov-2026,03:48:41 PM,DR,12314.90,NEFT,HPCL Petrol Pump,Kolkata,Success
+TXN000705,ACC0050,2026-10-17,09:12:23,Credit,25383.54,IMPS,BigBasket Online,Ahmedabad,completed
+TXN000706,ACC0064,21/12/2026,19:57,Debit,27203.48,UPI,Blue Dart Courier,Lucknow,Success
+TXN000707,ACC0068,14-10-2026,06:46 PM,Credit,32359.63,IMPS,Jio Fiber,Ahmedabad,Success
+TXN000708,ACC0131,02-Dec-2026,06:06:24 PM,Debit,7468.78,IMPS,Metro Cash & Carry,New Delhi,Success
+TXN000709,ACC0083,2026-10-24,08:57:18,Debit,378.73,Card,Cafe Coffee Day,Kochi,Success
+TXN000710,ACC0147,12/12/2026,15:54,Debit,26580.67,ATM,Swiggy Foods,Kochi,Success
+TXN000711,ACC0034,26-11-2026,05:25 PM,Debit,13118.00,ATM,Reliance Fresh,Pune,Success
+TXN000712,ACC0084,20-Oct-2026,07:16:58 PM,Debit,30732.80,IMPS,Flipkart Marketplace,Mumbai,Failed
+TXN000713,ACC0110,2026-12-16,07:45:58,Debit,33293.10,UPI,MedPlus Health,Kochi,Success
+TXN000714,ACC0135,15/12/2026,12:18,debit,2084.76,Debit Card,Flipkart Marketplace,Mumbai,Success
+TXN000715,ACC0060,23-11-2026,10:03 AM,Debit,"₹15,385.43",card,MedPlus Health,New Delhi,successful
+TXN000716,ACC0045,20-Dec-2026,10:33:53 AM,Debit,5478.42,ATM,Starbucks India,Ahmedabad,Success
+TXN000717,ACC0016,2026-12-15,12:20:13,Debit,8105.88,ATM,BookMyShow Events,Kolkata,Success
+TXN000718,ACC0107,13/12/2026,13:20,Credit,19984.28,ATM,Blue Dart Courier,Jaipur,Success
+TXN000719,ACC0024,12-12-2026,06:09 AM,Debit,22003.32,ATM,Amazon India,Ahmedabad,Success
+TXN000720,ACC0124,11-Dec-2026,03:13:14 PM,Credit,11715.31,ATM,Zomato Dining,Mumbai,Success
+TXN000721,ACC0030,2026-10-17,16:51:54,Debit,8897.06,IMPS,Starbucks India,Bengaluru,completed
+TXN000722,ACC0094,23/10/2026,14:07,Credit,2818.12,Card,Indian Oil Fuel,Pune,Success
+TXN000723,ACC0066,23-11-2026,11:30 AM,DR,25524.69,ATM,Airtel Broadband,Pune,Success
+TXN000724,ACC0065,30-Oct-2026,10:23:49 PM,Debit,33898.86,NEFT,Indian Oil Fuel,Mumbai,Success
+TXN000725,ACC0010,2026-10-28,12:56:33,Debit,29987.25,ATM,Reliance Fresh,Mumbai,Success
+TXN000726,ACC0035,14/10/2026,16:10,Debit,Rs. 13198.25,NEFT,BookMyShow Events,Mumbai,Success
+TXN000727,ACC0087,21-11-2026,08:07 AM,Debit,15967.07,IMPS,HPCL Petrol Pump,Kochi,Success
+TXN000728,ACC0112,17-Nov-2026,10:48:22 PM,Debit,5413.40,UPI,Jio Fiber,Mumbai,Success
+TXN000729,ACC0010,2026-11-13,16:12:43,Credit,17977.07,imps,IRCTC Railways,Hyderabad,Success
+TXN000730,ACC0122,05/11/2026,11:42,Credit,10891.76,Card,Flipkart Marketplace,Pune,Success
+TXN000731,ACC0026,21-10-2026,06:21 PM,Credit,25830.86,ATM,Croma Electronics,Hyderabad,Success
+TXN000732,ACC0060,13-Oct-2026,07:25:50 PM,Debit,"₹8,301.49",UPI,Apollo Pharmacy,Kochi,Success
+TXN000733,ACC0135,2026-10-18,06:11:56,Debit,24186.93,ATM,Tata Power Utility,Lucknow,Success
+TXN000734,ACC0016,09/10/2026,18:23,Debit,2936.67,IMPS,Reliance Fresh,Lucknow,Success
+TXN000735,ACC0096,03-10-2026,02:04 PM,Credit,10258.32,NEFT,Cafe Coffee Day,Jaipur,Success
+TXN000736,ACC0082,15-Dec-2026,10:55:20 AM,Debit,30258.97,UPI,BigBasket Online,Jaipur,successful
+TXN000737,ACC0072,2026-10-28,07:22:38,debit,8067.12,IMPS,Jio Fiber,Hyderabad,completed
+TXN000738,ACC0120,16/12/2026,18:16,Debit,14959.42,NEFT,Westside Apparel,Chennai,Success
+TXN000739,ACC0026,30-10-2026,10:22 PM,Debit,19450.05,IMPS,MakeMyTrip Travel,Mumbai,Success
+TXN000740,ACC0109,15-Oct-2026,11:50:15 AM,Credit,5699.96,IMPS,Indian Oil Fuel,New Delhi,Success
+TXN000741,ACC0030,2026-10-17,13:31:42,Debit,4023.79,Card,Starbucks India,Mumbai,Success
+TXN000742,ACC0065,07/10/2026,13:16,DR,19659.59,Card,Westside Apparel,Bengaluru,Success
+TXN000743,ACC0084,14-10-2026,07:34 AM,Credit,7686.50,upi,Flipkart Marketplace,Chennai,Success
+TXN000744,ACC0043,21-Dec-2026,06:15:57 PM,Debit,16953.95,Card,BookMyShow Events,Mumbai,Success
+TXN000745,ACC0042,2026-10-09,16:17:43,Debit,30524.55,Debit Card,Urban Company,Mumbai,Success
+TXN000746,ACC0111,20/11/2026,08:03,Debit,8808.93,UPI,Cafe Coffee Day,Kolkata,Success
+TXN000747,ACC0127,13-12-2026,06:45 AM,Credit,19364.66,UPI,Amazon India,Ahmedabad,Success
+TXN000748,ACC0026,26-Oct-2026,02:43:52 PM,Debit,7990.71,UPI,BookMyShow Events,New Delhi,Success
+TXN000749,ACC0025,2026-10-25,16:37:41,Debit,"₹5,237.18",IMPS,Amazon India,Bengaluru,Success
+TXN000750,ACC0145,10/12/2026,08:07,Debit,31214.44,NEFT,Zomato Dining,Kochi,Success
+TXN000751,ACC0121,24-10-2026,07:54 AM,Debit,20859.62,IMPS,Zomato Dining,Jaipur,Success
+TXN000752,ACC0090,06-Dec-2026,01:19:50 PM,Debit,11153.91,IMPS,Starbucks India,Ahmedabad,Success
+TXN000753,ACC0085,2026-11-18,22:02:12,Debit,2181.49,NEFT,Reliance Fresh,Pune,Pending
+TXN000754,ACC0067,29/11/2026,07:57,Debit,13399.69,IMPS,Apollo Pharmacy,Lucknow,Failed
+TXN000755,ACC0033,09-10-2026,06:27 AM,Debit,Rs. 21616.07,NEFT,HPCL Petrol Pump,Mumbai,Success
+TXN000756,ACC0134,19-Nov-2026,12:16:29 PM,Debit,23612.26,IMPS,HPCL Petrol Pump,Ahmedabad,Success
+TXN000757,ACC0066,2026-12-21,07:01:40,Credit,27876.07,card,HPCL Petrol Pump,Hyderabad,successful
+TXN000758,ACC0003,26/10/2026,18:27,Debit,23047.59,Card,Flipkart Marketplace,New Delhi,Success
+TXN000759,ACC0044,26-11-2026,09:17 PM,Debit,4950.75,ATM,Reliance Fresh,Mumbai,Pending
+TXN000760,ACC0037,13-Dec-2026,05:54:33 PM,debit,12300.09,Card,Tata Power Utility,Hyderabad,Success
+TXN000761,ACC0089,2026-11-02,08:28:56,DR,27205.71,UPI,Swiggy Foods,New Delhi,Success
+TXN000762,ACC0120,26/11/2026,09:03,Debit,20624.11,ATM,Jio Fiber,Ahmedabad,Success
+TXN000763,ACC0126,08-12-2026,09:50 AM,Debit,25986.47,NEFT,Starbucks India,New Delhi,Success
+TXN000764,ACC0076,22-Oct-2026,03:24:53 PM,Debit,31759.87,Card,HPCL Petrol Pump,Chennai,Success
+TXN000765,ACC0010,2026-11-11,20:31:14,Debit,28677.51,UPI,Tata Power Utility,Ahmedabad,Success
+TXN000766,ACC0100,30/11/2026,07:29,Credit,"₹33,730.25",ATM,Reliance Fresh,Hyderabad,Success
+TXN000767,ACC0059,21-10-2026,07:14 AM,Credit,31515.99,Card,Jio Fiber,Chennai,Success
+TXN000768,ACC0072,09-Nov-2026,09:39:45 PM,Credit,29356.15,IMPS,Indian Oil Fuel,Bengaluru,Success
+TXN000769,ACC0039,2026-11-19,08:47:18,Debit,14331.77,IMPS,Swiggy Foods,Hyderabad,completed
+TXN000770,ACC0097,16/12/2026,11:32,Debit,12184.34,ATM,MedPlus Health,Kochi,Success
+TXN000771,ACC0002,12-10-2026,04:18 PM,Debit,31097.56,upi,Croma Electronics,Jaipur,Success
+TXN000772,ACC0046,31-Oct-2026,10:22:34 AM,Debit,23281.18,UPI,MakeMyTrip Travel,New Delhi,Success
+TXN000773,ACC0057,2026-11-19,12:52:12,Debit,9398.61,NEFT,DMart Retail,Jaipur,Success
+TXN000774,ACC0059,27/10/2026,08:13,Credit,29511.80,ATM,Urban Company,Mumbai,Success
+TXN000775,ACC0106,22-10-2026,05:01 PM,Debit,15372.98,NEFT,MakeMyTrip Travel,Pune,Failed
+TXN000776,ACC0023,14-Oct-2026,08:00:54 PM,Debit,15317.54,Debit Card,Blue Dart Courier,Mumbai,Success
+TXN000777,ACC0065,2026-12-10,20:19:18,Credit,3969.30,Card,Starbucks India,Hyderabad,Success
+TXN000778,ACC0066,21/10/2026,12:49,Credit,5905.13,Card,Starbucks India,Kochi,successful
+TXN000779,ACC0121,17-10-2026,10:21 AM,Credit,18261.20,UPI,Metro Cash & Carry,Hyderabad,Success
+TXN000780,ACC0123,03-Oct-2026,04:05:51 PM,DR,26762.88,Card,Zomato Dining,Pune,Success
+TXN000781,ACC0027,2026-11-19,12:19:27,Debit,30736.88,UPI,BookMyShow Events,Pune,Success
+TXN000782,ACC0124,02/10/2026,15:14,Debit,18594.16,IMPS,Swiggy Foods,New Delhi,Success
+TXN000783,ACC0076,18-12-2026,10:42 PM,credit,₹806.14,ATM,Starbucks India,New Delhi,Success
+TXN000784,ACC0131,07-Dec-2026,01:11:38 PM,Debit,Rs. 11103.88,Card,Swiggy Foods,Hyderabad,Success
+TXN000785,ACC0008,2026-10-17,07:44:55,Credit,5250.41,imps,Cafe Coffee Day,Chennai,completed
+TXN000786,ACC0008,02/10/2026,20:33,Debit,19745.71,ATM,Amazon India,Kolkata,Failed
+TXN000787,ACC0142,29-11-2026,05:10 PM,Debit,34228.76,Card,Amazon India,Mumbai,Success
+TXN000788,ACC0094,19-Dec-2026,08:39:33 AM,Credit,3567.94,Card,Starbucks India,Hyderabad,Success
+TXN000789,ACC0104,2026-10-12,22:06:18,Debit,26765.55,UPI,Jio Fiber,Chennai,Success
+TXN000790,ACC0107,31/10/2026,07:40,Debit,17218.25,NEFT,Starbucks India,Mumbai,Success
+TXN000791,ACC0025,08-10-2026,05:48 PM,Debit,32422.65,UPI,MakeMyTrip Travel,Hyderabad,Success
+TXN000792,ACC0027,07-Nov-2026,04:37:09 PM,Credit,22686.87,IMPS,Metro Cash & Carry,Mumbai,Success
+TXN000793,ACC0035,2026-12-15,15:53:10,Debit,12998.98,ATM,MakeMyTrip Travel,Pune,Success
+TXN000794,ACC0012,05/11/2026,19:07,Debit,10981.44,ATM,BigBasket Online,Kochi,Failed
+TXN000795,ACC0049,18-10-2026,11:16 AM,Debit,26018.91,ATM,Starbucks India,Kochi,Success
+TXN000796,ACC0144,07-Nov-2026,10:10:11 AM,Credit,26783.99,Card,Apollo Pharmacy,Mumbai,Success
+TXN000797,ACC0039,2026-10-04,17:34:31,Credit,6535.00,ATM,Urban Company,Bengaluru,Success
+TXN000798,ACC0080,10/10/2026,16:34,Credit,14111.62,IMPS,DMart Retail,Mumbai,Success
+TXN000799,ACC0003,20-10-2026,04:52 PM,DR,4114.13,upi,Starbucks India,Pune,successful
+TXN000800,ACC0074,06-Nov-2026,08:35:13 PM,Debit,"₹32,355.68",NEFT,IRCTC Railways,Mumbai,Success
+TXN000801,ACC0103,2026-11-14,06:12:07,Debit,8769.92,NEFT,Zomato Dining,Hyderabad,completed
+TXN000802,ACC0080,11/10/2026,21:21,Debit,25879.12,IMPS,Flipkart Marketplace,Mumbai,Success
+TXN000803,ACC0051,08-12-2026,04:19 PM,Debit,25835.55,UPI,Metro Cash & Carry,Kolkata,Success
+TXN000804,ACC0134,11-Dec-2026,07:17:25 AM,Debit,21727.31,ATM,Reliance Fresh,Pune,Success
+TXN000805,ACC0012,2026-10-17,21:46:00,Debit,17089.06,IMPS,Zomato Dining,Jaipur,Success
+TXN000806,ACC0002,05/10/2026,16:01,credit,19153.11,Card,BookMyShow Events,Pune,Success
+TXN000807,ACC0084,04-11-2026,08:54 PM,Credit,14836.11,Debit Card,HPCL Petrol Pump,Lucknow,Success
+TXN000808,ACC0112,07-Dec-2026,06:51:05 PM,Debit,13325.63,IMPS,Airtel Broadband,Hyderabad,Failed
+TXN000809,ACC0102,2026-10-02,22:35:56,Debit,6964.27,Card,HPCL Petrol Pump,Pune,Success
+TXN000810,ACC0138,09/11/2026,13:58,Debit,25037.48,IMPS,BookMyShow Events,Bengaluru,Success
+TXN000811,ACC0128,28-11-2026,06:35 PM,Credit,29517.31,Card,Urban Company,Kolkata,Success
+TXN000812,ACC0068,09-Nov-2026,07:35:56 PM,Debit,7808.14,IMPS,MakeMyTrip Travel,Lucknow,Failed
+TXN000813,ACC0128,2026-12-02,15:56:48,Debit,Rs. 23419.91,imps,BookMyShow Events,Hyderabad,Success
+TXN000814,ACC0043,09/11/2026,22:11,Debit,29770.90,Card,Flipkart Marketplace,Pune,Success
+TXN000815,ACC0121,22-12-2026,07:37 PM,Debit,16552.71,NEFT,Swiggy Foods,Bengaluru,Success
+TXN000816,ACC0059,09-Dec-2026,10:53:39 PM,Debit,21551.59,UPI,Metro Cash & Carry,Lucknow,Success
+TXN000817,ACC0144,2026-10-14,11:22:36,Credit,"₹14,339.41",NEFT,Flipkart Marketplace,Bengaluru,completed
+TXN000818,ACC0123,30/11/2026,13:12,CR,32286.11,UPI,BookMyShow Events,Pune,Success
+TXN000819,ACC0098,20-11-2026,09:47 AM,Credit,9595.35,NEFT,MakeMyTrip Travel,Pune,Success
+TXN000820,ACC0075,05-Nov-2026,11:46:41 AM,Debit,379.49,NEFT,BigBasket Online,Mumbai,successful
+TXN000821,ACC0008,2026-12-10,10:40:59,Debit,31471.39,NEFT,Apollo Pharmacy,Ahmedabad,Failed
+TXN000822,ACC0108,07/11/2026,07:05,Debit,22278.56,NEFT,Cafe Coffee Day,Kochi,Success
+TXN000823,ACC0107,23-11-2026,04:34 PM,Debit,22545.07,UPI,Swiggy Foods,Kochi,Success
+TXN000824,ACC0067,16-Dec-2026,01:36:53 PM,Debit,29421.32,Card,BigBasket Online,Lucknow,Success
+TXN000825,ACC0035,2026-11-30,18:16:05,Debit,33500.49,Card,Cafe Coffee Day,Jaipur,Success
+TXN000826,ACC0066,01/10/2026,08:16,Debit,21673.71,IMPS,Croma Electronics,Hyderabad,Success
+TXN000827,ACC0030,15-11-2026,09:57 PM,Debit,13525.54,card,Indian Oil Fuel,Pune,Success
+TXN000828,ACC0085,17-Dec-2026,06:43:22 PM,Credit,4283.53,IMPS,DMart Retail,Kolkata,Failed
+TXN000829,ACC0146,2026-10-31,06:01:53,debit,22918.32,UPI,Reliance Fresh,Chennai,Success
+TXN000830,ACC0141,16/11/2026,20:23,Debit,32220.58,IMPS,Urban Company,Pune,Success
+TXN000831,ACC0010,07-11-2026,12:44 PM,Credit,689.01,IMPS,HPCL Petrol Pump,Bengaluru,Success
+TXN000832,ACC0050,13-Nov-2026,01:25:35 PM,Credit,24832.34,NEFT,Blue Dart Courier,Kochi,Pending
+TXN000833,ACC0050,2026-11-06,17:01:19,Debit,34254.52,NEFT,Cafe Coffee Day,Pune,completed
+TXN000834,ACC0048,15/10/2026,15:39,Debit,"₹24,229.08",Card,Urban Company,Kolkata,Success
+TXN000835,ACC0114,09-11-2026,08:09 PM,Debit,14301.37,NEFT,DMart Retail,Kolkata,Success
+TXN000836,ACC0026,16-Nov-2026,10:49:08 PM,Debit,22183.47,NEFT,Amazon India,Mumbai,Success
+TXN000837,ACC0103,2026-12-02,18:19:06,DR,34475.63,UPI,MakeMyTrip Travel,Kolkata,Success
+TXN000838,ACC0143,10/11/2026,09:54,Debit,5142.15,Debit Card,Blue Dart Courier,Ahmedabad,Success
+TXN000839,ACC0031,30-11-2026,05:04 PM,Credit,19324.45,IMPS,DMart Retail,Mumbai,Success
+TXN000840,ACC0099,22-Nov-2026,11:25:25 AM,Debit,27055.23,NEFT,Starbucks India,Ahmedabad,Success
+TXN000841,ACC0029,2026-12-08,06:46:25,Debit,12644.87,card,Swiggy Foods,Kochi,successful
+TXN000842,ACC0027,21/11/2026,20:05,Debit,Rs. 10603.08,UPI,IRCTC Railways,Jaipur,Success
+TXN000843,ACC0049,08-12-2026,06:00 AM,Credit,32436.91,ATM,Westside Apparel,Bengaluru,Pending
+TXN000844,ACC0082,19-Dec-2026,07:22:16 AM,Debit,10188.78,ATM,Amazon India,Jaipur,Success
+TXN000845,ACC0111,2026-10-20,10:06:49,Debit,14049.22,UPI,Apollo Pharmacy,Chennai,Success
+TXN000846,ACC0066,25/11/2026,15:07,Credit,23834.93,UPI,HPCL Petrol Pump,New Delhi,Failed
+TXN000847,ACC0068,21-10-2026,08:20 PM,Debit,25795.41,ATM,Jio Fiber,Lucknow,Success
+TXN000848,ACC0139,21-Nov-2026,06:00:12 AM,Debit,16889.81,IMPS,Apollo Pharmacy,Jaipur,Success
+TXN000849,ACC0089,2026-10-25,18:46:20,Credit,31647.96,NEFT,MedPlus Health,Ahmedabad,Failed
+TXN000850,ACC0056,01/10/2026,10:22,Debit,6164.13,IMPS,Jio Fiber,Jaipur,Success
+TXN000851,ACC0057,04-10-2026,08:35 AM,Credit,"₹23,907.16",NEFT,Jio Fiber,Hyderabad,Success
+TXN000852,ACC0139,28-Nov-2026,06:41:42 AM,debit,29100.90,IMPS,BigBasket Online,Hyderabad,Success
+TXN000853,ACC0017,2026-11-07,10:11:31,Credit,2084.86,ATM,Swiggy Foods,Mumbai,Pending
+TXN000854,ACC0100,30/11/2026,21:33,Credit,9490.76,IMPS,Tata Power Utility,Pune,Failed
+TXN000855,ACC0013,21-10-2026,06:45 PM,Debit,30127.92,upi,BigBasket Online,New Delhi,Success
+TXN000856,ACC0058,30-Oct-2026,07:44:08 AM,DR,9774.59,UPI,Swiggy Foods,Bengaluru,Success
+TXN000857,ACC0003,2026-10-07,16:53:45,Debit,20974.01,NEFT,Swiggy Foods,New Delhi,Success
+TXN000858,ACC0068,12/10/2026,06:21,Credit,4754.81,UPI,Jio Fiber,Bengaluru,Success
+TXN000859,ACC0035,10-11-2026,07:43 PM,Credit,15275.41,IMPS,Indian Oil Fuel,Kolkata,Success
+TXN000860,ACC0128,13-Oct-2026,10:03:51 AM,Debit,33280.36,Card,HPCL Petrol Pump,Hyderabad,Success
+TXN000861,ACC0008,2026-12-18,13:48:41,Debit,29701.08,ATM,BigBasket Online,Jaipur,Success
+TXN000862,ACC0062,17/11/2026,12:15,Debit,21804.75,Card,Amazon India,Jaipur,successful
+TXN000863,ACC0100,02-12-2026,01:26 PM,Credit,3630.67,IMPS,BigBasket Online,Mumbai,Success
+TXN000864,ACC0015,27-Nov-2026,10:32:00 PM,Debit,24301.05,IMPS,Zomato Dining,Mumbai,Success
+TXN000865,ACC0008,2026-12-06,06:37:04,Debit,16306.49,Card,MedPlus Health,Jaipur,completed
+TXN000866,ACC0059,18/12/2026,22:21,Debit,1924.56,IMPS,Cafe Coffee Day,Mumbai,Success
+TXN000867,ACC0076,22-10-2026,11:43 AM,Credit,34122.75,IMPS,Urban Company,Kolkata,Success
+TXN000868,ACC0140,18-Dec-2026,05:41:11 PM,Credit,"₹9,816.95",UPI,Urban Company,Lucknow,Success
+TXN000869,ACC0113,2026-10-06,07:03:07,Debit,11822.73,imps,Flipkart Marketplace,Bengaluru,Success
+TXN000870,ACC0092,11/10/2026,14:11,Debit,4910.08,UPI,HPCL Petrol Pump,Hyderabad,Success
+TXN000871,ACC0085,10-10-2026,10:40 AM,Debit,Rs. 22128.63,IMPS,Apollo Pharmacy,Jaipur,Success
+TXN000872,ACC0133,29-Oct-2026,08:52:38 AM,Debit,30893.35,UPI,Starbucks India,Hyderabad,Success
+TXN000873,ACC0145,2026-12-17,14:50:39,Debit,16671.72,ATM,Croma Electronics,Mumbai,Success
+TXN000874,ACC0089,18/10/2026,18:15,Credit,16117.49,ATM,MedPlus Health,Chennai,Success
+TXN000875,ACC0044,24-11-2026,07:01 AM,CR,17657.91,UPI,Reliance Fresh,Ahmedabad,Success
+TXN000876,ACC0015,27-Oct-2026,09:21:21 PM,Credit,19928.62,IMPS,Reliance Fresh,Kochi,Success
+TXN000877,ACC0094,2026-11-18,12:11:49,Credit,15987.69,NEFT,Tata Power Utility,Chennai,Success
+TXN000878,ACC0062,12/10/2026,14:15,Debit,1413.72,IMPS,Indian Oil Fuel,Ahmedabad,Success
+TXN000879,ACC0046,10-12-2026,07:07 PM,Credit,5652.97,Card,MedPlus Health,Kolkata,Success
+TXN000880,ACC0057,10-Nov-2026,08:59:13 AM,Debit,1592.39,NEFT,Amazon India,Bengaluru,Success
+TXN000881,ACC0124,2026-10-24,21:02:42,Credit,14285.60,ATM,Jio Fiber,Lucknow,completed
+TXN000882,ACC0031,11/12/2026,10:37,Debit,28346.59,IMPS,Croma Electronics,New Delhi,Success
+TXN000883,ACC0144,17-11-2026,09:51 PM,Debit,32687.27,upi,Reliance Fresh,Bengaluru,successful
+TXN000884,ACC0068,22-Nov-2026,11:40:21 AM,Debit,12785.43,IMPS,Urban Company,Hyderabad,Success
+TXN000885,ACC0032,2026-10-17,12:19:16,Credit,"₹8,317.70",IMPS,Blue Dart Courier,Jaipur,Pending
+TXN000886,ACC0112,09/12/2026,06:11,Credit,28086.40,UPI,BookMyShow Events,Pune,Success
+TXN000887,ACC0064,22-11-2026,10:22 AM,Debit,31087.83,IMPS,BigBasket Online,Jaipur,Success
+TXN000888,ACC0141,23-Nov-2026,02:20:53 PM,Debit,11053.26,Card,Zomato Dining,New Delhi,Success
+TXN000889,ACC0079,2026-10-05,06:42:44,Debit,2008.43,IMPS,Starbucks India,New Delhi,Success
+TXN000890,ACC0070,08/11/2026,11:18,Credit,30540.66,ATM,HPCL Petrol Pump,Jaipur,Failed
+TXN000891,ACC0094,08-11-2026,10:05 AM,Debit,9304.89,NEFT,BigBasket Online,Chennai,Success
+TXN000892,ACC0083,18-Nov-2026,06:21:54 PM,Credit,6451.73,Card,Croma Electronics,Hyderabad,Success
+TXN000893,ACC0039,2026-12-06,22:38:32,Credit,2004.27,Card,BigBasket Online,Kochi,Success
+TXN000894,ACC0020,02/10/2026,07:47,CR,1903.28,UPI,BigBasket Online,Pune,Success
+TXN000895,ACC0053,23-10-2026,02:58 PM,Debit,30885.60,Card,Reliance Fresh,Kochi,Success
+TXN000896,ACC0103,29-Oct-2026,10:34:21 PM,Debit,21744.31,ATM,IRCTC Railways,Chennai,Success
+TXN000897,ACC0016,2026-11-09,22:24:09,Debit,25810.03,neft,BookMyShow Events,Jaipur,completed
+TXN000898,ACC0091,30/10/2026,12:40,credit,31133.85,UPI,Flipkart Marketplace,Bengaluru,Success
+TXN000899,ACC0015,12-12-2026,01:40 PM,Debit,34033.73,Card,Tata Power Utility,Kochi,Success
+TXN000900,ACC0092,03-Oct-2026,10:09:21 AM,Debit,Rs. 33046.99,Debit Card,Tata Power Utility,Kochi,Success
+TXN000901,ACC0094,2026-11-10,21:59:32,Debit,12691.07,NEFT,Metro Cash & Carry,Jaipur,Success
+TXN000902,ACC0122,30/10/2026,17:28,Credit,"₹2,908.62",Card,IRCTC Railways,Hyderabad,Success
+TXN000903,ACC0052,07-10-2026,07:02 PM,Debit,29024.36,NEFT,Cafe Coffee Day,Chennai,Success
+TXN000904,ACC0104,19-Nov-2026,01:01:39 PM,Credit,17431.59,UPI,IRCTC Railways,New Delhi,successful
+TXN000905,ACC0100,2026-10-08,12:40:04,Debit,27073.11,ATM,HPCL Petrol Pump,Kochi,Success
+TXN000906,ACC0017,31/10/2026,21:54,Credit,26269.97,IMPS,Metro Cash & Carry,Kochi,Success
+TXN000907,ACC0027,05-10-2026,07:29 PM,Credit,20490.75,UPI,Indian Oil Fuel,Pune,Success
+TXN000908,ACC0024,02-Dec-2026,06:55:41 PM,Debit,28562.57,Card,BookMyShow Events,Kolkata,Success
+TXN000909,ACC0121,2026-11-11,06:06:53,Debit,1945.48,IMPS,MedPlus Health,Pune,Success
+TXN000910,ACC0041,19/12/2026,12:10,Debit,4574.66,NEFT,IRCTC Railways,Hyderabad,Success
+TXN000911,ACC0007,16-12-2026,07:58 AM,Debit,14695.27,neft,Airtel Broadband,Mumbai,Success
+TXN000912,ACC0109,29-Oct-2026,10:15:30 AM,Debit,8698.69,Card,Metro Cash & Carry,Chennai,Success
+TXN000913,ACC0119,2026-12-16,16:23:37,CR,25920.97,ATM,Metro Cash & Carry,Bengaluru,Failed
+TXN000914,ACC0100,02/10/2026,21:38,Credit,24552.33,IMPS,Airtel Broadband,Kochi,Success
+TXN000915,ACC0002,06-12-2026,06:15 PM,Credit,24842.62,UPI,Starbucks India,Kolkata,Success
+TXN000916,ACC0119,23-Nov-2026,05:12:00 PM,Debit,34988.13,NEFT,DMart Retail,Chennai,Success
+TXN000917,ACC0104,2026-11-22,22:12:38,Debit,5181.05,IMPS,Tata Power Utility,Mumbai,Success
+TXN000918,ACC0135,13/10/2026,07:21,Debit,5719.01,ATM,Croma Electronics,Kolkata,Success
+TXN000919,ACC0126,08-12-2026,09:05 AM,Debit,"₹5,561.15",UPI,Zomato Dining,Bengaluru,Success
+TXN000920,ACC0039,01-Dec-2026,11:20:41 AM,Debit,2897.45,ATM,Airtel Broadband,Chennai,Failed
+TXN000921,ACC0136,2026-12-22,12:02:44,debit,11279.92,UPI,Flipkart Marketplace,Jaipur,Failed
+TXN000922,ACC0034,02/10/2026,10:48,Debit,23675.89,Card,Airtel Broadband,Bengaluru,Success
+TXN000923,ACC0037,25-11-2026,06:02 PM,Credit,14111.65,ATM,Tata Power Utility,Lucknow,Success
+TXN000924,ACC0147,16-Dec-2026,12:10:54 PM,Credit,8635.41,IMPS,BigBasket Online,Mumbai,Success
+TXN000925,ACC0021,2026-10-29,10:07:01,Debit,7578.70,imps,Zomato Dining,Hyderabad,successful
+TXN000926,ACC0037,05/12/2026,06:21,Debit,11857.81,ATM,HPCL Petrol Pump,Lucknow,Success
+TXN000927,ACC0119,24-10-2026,10:50 AM,Debit,25420.13,ATM,Apollo Pharmacy,Lucknow,Success
+TXN000928,ACC0040,04-Nov-2026,06:33:51 AM,Credit,28948.83,NEFT,Westside Apparel,Mumbai,Success
+TXN000929,ACC0049,2026-12-03,13:10:29,Debit,Rs. 3294.16,ATM,Blue Dart Courier,Pune,completed
+TXN000930,ACC0049,28/11/2026,06:53,Debit,15611.34,Card,Swiggy Foods,Bengaluru,Success
+TXN000931,ACC0020,01-12-2026,08:14 AM,Debit,10695.06,Debit Card,IRCTC Railways,Bengaluru,Success
+TXN000932,ACC0024,15-Dec-2026,08:45:11 AM,CR,498.06,NEFT,Indian Oil Fuel,Kochi,Pending
+TXN000933,ACC0013,2026-11-14,06:30:32,Credit,1534.99,UPI,Reliance Fresh,Jaipur,Success
+TXN000934,ACC0088,07/11/2026,13:35,Debit,19328.50,Card,Urban Company,Ahmedabad,Success
+TXN000935,ACC0101,01-12-2026,07:20 PM,Debit,718.90,ATM,BigBasket Online,Hyderabad,Success
+TXN000936,ACC0041,21-Nov-2026,07:56:29 PM,Credit,"₹21,921.08",NEFT,Urban Company,Mumbai,Success
+TXN000937,ACC0035,2026-11-24,11:35:18,Credit,33938.56,IMPS,BookMyShow Events,Chennai,Success
+TXN000938,ACC0062,01/11/2026,17:19,Debit,18522.18,IMPS,Urban Company,Kochi,Success
+TXN000939,ACC0062,29-11-2026,09:51 PM,Debit,5450.03,atm,MedPlus Health,Bengaluru,Success
+TXN000940,ACC0019,04-Oct-2026,06:17:21 PM,Debit,18701.94,ATM,Flipkart Marketplace,Bengaluru,Success
+TXN000941,ACC0074,2026-11-12,21:17:49,Debit,11223.33,Card,Indian Oil Fuel,Kolkata,Success
+TXN000942,ACC0077,01/10/2026,17:08,Debit,12244.16,UPI,BookMyShow Events,New Delhi,Success
+TXN000943,ACC0138,28-11-2026,10:41 AM,Credit,22984.20,UPI,Amazon India,Mumbai,Success
+TXN000944,ACC0059,16-Dec-2026,07:51:42 PM,debit,16930.31,NEFT,Zomato Dining,New Delhi,Failed
+TXN000945,ACC0085,2026-10-03,07:37:10,Debit,27276.74,ATM,Blue Dart Courier,Jaipur,completed
+TXN000946,ACC0012,07/12/2026,11:48,Debit,14048.40,IMPS,Urban Company,Pune,successful
+TXN000947,ACC0073,05-12-2026,08:59 AM,Credit,17750.19,IMPS,Urban Company,Chennai,Pending
+TXN000948,ACC0141,19-Dec-2026,07:31:26 AM,Debit,19693.90,NEFT,Zomato Dining,Ahmedabad,Success
+TXN000949,ACC0132,2026-11-13,12:36:56,Credit,21729.19,NEFT,Airtel Broadband,Bengaluru,Success
+TXN000950,ACC0125,28/11/2026,21:25,Credit,23522.16,ATM,MedPlus Health,Mumbai,Success
+TXN000951,ACC0128,02-12-2026,04:08 PM,DR,25149.60,Card,Cafe Coffee Day,Kochi,Success
+TXN000952,ACC0005,19-Nov-2026,10:40:07 PM,Debit,12094.66,IMPS,Indian Oil Fuel,Jaipur,Success
+TXN000953,ACC0112,2026-10-10,10:08:07,Credit,"₹15,659.32",atm,DMart Retail,Lucknow,Failed
+TXN000954,ACC0067,19/12/2026,15:01,Debit,21846.45,ATM,MakeMyTrip Travel,New Delhi,Success
+TXN000955,ACC0013,09-10-2026,08:11 PM,Debit,15591.96,Card,Indian Oil Fuel,Mumbai,Success
+TXN000956,ACC0028,13-Nov-2026,10:18:50 AM,Debit,840.50,ATM,Zomato Dining,Mumbai,Success
+TXN000957,ACC0043,2026-12-06,15:02:32,Credit,20565.81,NEFT,MakeMyTrip Travel,Ahmedabad,Success
+TXN000958,ACC0121,15/12/2026,09:50,Credit,Rs. 4758.22,UPI,Westside Apparel,Pune,Success
+TXN000959,ACC0112,15-11-2026,04:45 PM,Credit,26769.14,IMPS,Flipkart Marketplace,Mumbai,Success
+TXN000960,ACC0003,14-Dec-2026,08:13:51 PM,Debit,11117.38,UPI,Tata Power Utility,Chennai,Success
+TXN000961,ACC0131,2026-12-19,19:17:47,Debit,33311.89,ATM,BigBasket Online,Pune,completed
+TXN000962,ACC0023,30/10/2026,10:41,Credit,4428.80,Debit Card,Blue Dart Courier,Ahmedabad,Success
+TXN000963,ACC0052,25-10-2026,05:38 PM,Debit,1684.99,NEFT,Urban Company,Pune,Success
+TXN000964,ACC0086,19-Nov-2026,04:04:58 PM,Credit,31830.04,IMPS,Cafe Coffee Day,Ahmedabad,Success
+TXN000965,ACC0087,2026-12-21,13:06:46,Debit,23472.62,UPI,Indian Oil Fuel,Kochi,Success
+TXN000966,ACC0069,15/10/2026,16:36,Debit,20491.08,IMPS,Urban Company,Lucknow,Success
+TXN000967,ACC0075,17-10-2026,11:25 AM,debit,12238.23,upi,Starbucks India,Kochi,successful
+TXN000968,ACC0006,28-Oct-2026,04:45:42 PM,Credit,15826.68,Card,Indian Oil Fuel,Mumbai,Success
+TXN000969,ACC0099,2026-11-24,06:59:46,Credit,4796.42,Card,MedPlus Health,Kolkata,Success
+TXN000970,ACC0086,15/12/2026,18:34,CR,"₹3,738.57",UPI,Starbucks India,Bengaluru,Failed
+TXN000971,ACC0083,11-10-2026,10:19 PM,Credit,27067.71,Card,Urban Company,Jaipur,Success
+TXN000972,ACC0119,25-Oct-2026,08:39:02 AM,Debit,34320.29,ATM,Airtel Broadband,Kolkata,Success
+TXN000973,ACC0059,2026-10-24,17:57:07,Debit,21562.85,ATM,Urban Company,Lucknow,Success
+TXN000974,ACC0145,08/12/2026,13:27,Debit,12446.53,NEFT,Indian Oil Fuel,Hyderabad,Success
+TXN000975,ACC0146,10-10-2026,07:25 PM,Debit,16319.47,IMPS,MedPlus Health,Ahmedabad,Failed
+TXN000976,ACC0033,08-Nov-2026,11:40:35 AM,Credit,32532.52,Card,MedPlus Health,Mumbai,Success
+TXN000977,ACC0086,2026-12-17,14:04:58,Debit,21330.84,ATM,Zomato Dining,New Delhi,completed
+TXN000978,ACC0020,12/10/2026,08:54,Debit,24429.15,IMPS,Westside Apparel,Bengaluru,Success
+TXN000979,ACC0136,21-11-2026,08:44 AM,Debit,1806.28,IMPS,Westside Apparel,Lucknow,Success
+TXN000980,ACC0052,07-Oct-2026,04:40:34 PM,Debit,14869.90,NEFT,IRCTC Railways,Ahmedabad,Failed
+TXN000981,ACC0105,2026-12-07,16:10:48,Credit,15148.04,card,HPCL Petrol Pump,Mumbai,Success
+TXN000982,ACC0099,19/12/2026,09:02,Credit,14115.16,Card,MedPlus Health,Mumbai,Success
+TXN000983,ACC0101,21-11-2026,08:00 AM,Debit,28452.39,UPI,IRCTC Railways,New Delhi,Success
+TXN000984,ACC0050,20-Oct-2026,10:59:38 PM,Credit,31616.57,ATM,HPCL Petrol Pump,Ahmedabad,Success
+TXN000985,ACC0084,2026-12-08,21:48:02,Debit,12828.67,UPI,Reliance Fresh,Mumbai,Success
+TXN000986,ACC0098,20/11/2026,07:24,Debit,1022.83,Card,Zomato Dining,New Delhi,Success
+TXN000987,ACC0086,25-11-2026,09:42 AM,Debit,"₹11,234.09",UPI,Zomato Dining,Kolkata,Success
+TXN000988,ACC0054,01-Nov-2026,04:39:40 PM,Debit,28856.94,IMPS,Swiggy Foods,Chennai,successful
+TXN000989,ACC0079,2026-10-13,22:31:48,CR,12383.91,IMPS,Jio Fiber,Lucknow,Success
+TXN000990,ACC0063,15/12/2026,16:09,debit,7017.82,Card,MakeMyTrip Travel,Bengaluru,Success
+TXN000991,ACC0125,19-12-2026,06:32 PM,Debit,19104.36,UPI,Airtel Broadband,Chennai,Success
+TXN000992,ACC0114,16-Oct-2026,08:16:38 PM,Debit,2623.91,ATM,Tata Power Utility,New Delhi,Success
+TXN000993,ACC0131,2026-10-15,06:38:51,Debit,10092.04,Debit Card,Cafe Coffee Day,Chennai,completed
+TXN000994,ACC0142,28/10/2026,16:36,Credit,6829.70,Card,Metro Cash & Carry,Kolkata,Success
+TXN000995,ACC0132,04-11-2026,06:39 AM,Debit,19830.55,imps,BookMyShow Events,Chennai,Success
+TXN000996,ACC0101,24-Nov-2026,09:24:13 AM,Credit,4729.80,UPI,Metro Cash & Carry,Hyderabad,Success
+TXN000997,ACC0002,2026-11-29,17:35:44,Debit,24263.32,NEFT,IRCTC Railways,Kolkata,Success
+TXN000998,ACC0023,17/10/2026,09:49,Debit,34657.67,ATM,Cafe Coffee Day,Mumbai,Pending
+TXN000999,ACC0052,18-11-2026,08:06 PM,Debit,20110.82,ATM,BigBasket Online,Mumbai,Success
+TXN001000,ACC0060,18-Oct-2026,07:27:06 AM,Debit,27791.41,ATM,Westside Apparel,Ahmedabad,Success
+TXN001001,ACC0101,2026-10-23,16:26:52,Debit,2991.41,IMPS,Airtel Broadband,Lucknow,Success
+TXN001002,ACC0129,15/11/2026,16:04,Debit,30997.61,UPI,HPCL Petrol Pump,Pune,Success
+TXN001003,ACC0131,17-11-2026,10:04 AM,Credit,2480.13,Card,Starbucks India,Ahmedabad,Success
+TXN001004,ACC0137,09-Dec-2026,11:14:02 AM,Debit,"₹10,126.01",ATM,Amazon India,Pune,Success
+TXN001005,ACC0071,2026-11-16,06:09:03,Credit,25838.65,Card,Croma Electronics,Lucknow,Failed
+TXN001006,ACC0104,06/12/2026,17:49,Debit,22626.21,ATM,Apollo Pharmacy,Kochi,Success
+TXN001007,ACC0038,01-10-2026,10:08 AM,Debit,33114.11,IMPS,Westside Apparel,Chennai,Success
+TXN001008,ACC0139,17-Nov-2026,07:17:24 AM,DR,2220.72,UPI,Jio Fiber,Kochi,Pending
+TXN001009,ACC0132,2026-10-27,18:58:50,Debit,18951.42,card,Westside Apparel,Kochi,Failed
+TXN001010,ACC0034,19/10/2026,15:46,Credit,7504.10,UPI,Indian Oil Fuel,New Delhi,Success
+TXN001011,ACC0024,26-10-2026,10:22 AM,Debit,20981.54,UPI,Reliance Fresh,Lucknow,Success
+TXN001012,ACC0031,05-Nov-2026,05:03:54 PM,Debit,34558.43,NEFT,BookMyShow Events,Ahmedabad,Success
+TXN001013,ACC0080,2026-10-14,14:33:49,debit,2953.05,ATM,Apollo Pharmacy,Pune,Failed
+TXN001014,ACC0094,17/12/2026,08:40,Debit,23495.41,IMPS,Croma Electronics,Pune,Success
+TXN001015,ACC0103,27-11-2026,04:56 PM,Debit,26027.71,UPI,Cafe Coffee Day,New Delhi,Failed
+TXN001016,ACC0037,11-Nov-2026,06:09:14 PM,Debit,Rs. 29671.99,NEFT,Flipkart Marketplace,Kolkata,Failed
+TXN001017,ACC0075,2026-11-18,20:40:12,Credit,29419.42,NEFT,Cafe Coffee Day,Kolkata,Success
+TXN001018,ACC0108,23/10/2026,22:25,Debit,7025.03,Card,DMart Retail,New Delhi,Pending
+TXN001019,ACC0058,20-11-2026,01:30 PM,Debit,13831.81,Card,Amazon India,Mumbai,Success
+TXN001020,ACC0073,07-Oct-2026,05:39:10 PM,Debit,3284.62,ATM,Urban Company,Pune,Failed
+TXN001021,ACC0022,2026-10-22,06:14:21,Debit,"₹34,909.16",Card,Urban Company,Mumbai,Success
+TXN001022,ACC0110,13/10/2026,16:15,Debit,15933.90,UPI,HPCL Petrol Pump,Lucknow,Success
+TXN001023,ACC0087,27-10-2026,12:22 PM,Credit,7857.38,upi,Urban Company,New Delhi,Success
+TXN001024,ACC0065,17-Nov-2026,01:27:22 PM,Credit,32398.41,Debit Card,Indian Oil Fuel,Ahmedabad,Failed
+TXN001025,ACC0101,2026-11-26,08:05:08,Debit,32835.48,UPI,HPCL Petrol Pump,New Delhi,completed
+TXN001026,ACC0089,06/10/2026,07:46,Credit,26318.51,UPI,IRCTC Railways,Ahmedabad,Success
+TXN001027,ACC0142,01-12-2026,11:06 AM,CR,16381.24,NEFT,Amazon India,Kolkata,Success
+TXN001028,ACC0125,20-Dec-2026,04:53:09 PM,Debit,3356.33,Card,Amazon India,Hyderabad,Success
+TXN001029,ACC0026,2026-11-28,16:40:40,Debit,11238.86,ATM,Zomato Dining,Ahmedabad,Success
+TXN001030,ACC0039,23/10/2026,06:29,Debit,2289.83,ATM,Metro Cash & Carry,Chennai,Failed
+TXN001031,ACC0145,27-10-2026,07:24 AM,Debit,15992.41,IMPS,Jio Fiber,Kochi,Success
+TXN001032,ACC0117,15-Oct-2026,10:42:40 PM,Debit,20250.67,NEFT,Airtel Broadband,Pune,Success
+TXN001033,ACC0114,2026-10-12,21:35:42,Debit,13166.11,IMPS,BookMyShow Events,Lucknow,Success
+TXN001034,ACC0071,04/12/2026,19:28,Debit,18853.68,UPI,Indian Oil Fuel,Hyderabad,Success
+TXN001035,ACC0133,09-11-2026,03:51 PM,Debit,22266.75,IMPS,Reliance Fresh,Pune,Success
+TXN001036,ACC0034,04-Nov-2026,04:32:33 PM,debit,29970.40,ATM,MakeMyTrip Travel,Bengaluru,Success
+TXN001037,ACC0038,2026-10-02,12:22:44,Credit,21218.68,neft,Flipkart Marketplace,Chennai,Success
+TXN001038,ACC0012,12/12/2026,08:23,Debit,"₹27,010.70",NEFT,Tata Power Utility,New Delhi,Failed
+TXN001039,ACC0133,11-12-2026,10:16 PM,Debit,10229.95,NEFT,Blue Dart Courier,Bengaluru,Success
+TXN001040,ACC0036,23-Nov-2026,08:41:49 PM,Debit,18872.28,UPI,Jio Fiber,Kochi,Success
+TXN001041,ACC0132,2026-11-09,20:53:21,Debit,6804.05,ATM,DMart Retail,Pune,completed
+TXN001042,ACC0114,20/10/2026,15:59,Credit,23986.25,Card,Amazon India,Bengaluru,Success
+TXN001043,ACC0053,22-10-2026,10:30 AM,Debit,18486.09,NEFT,HPCL Petrol Pump,New Delhi,Success
+TXN001044,ACC0138,16-Dec-2026,06:06:22 PM,Debit,34021.70,ATM,BigBasket Online,Mumbai,Success
+TXN001045,ACC0053,2026-10-01,17:08:07,Credit,Rs. 29847.18,Card,BigBasket Online,Hyderabad,Success
+TXN001046,ACC0062,11/10/2026,20:43,DR,2711.01,UPI,Urban Company,Bengaluru,Success
+TXN001047,ACC0073,17-10-2026,07:27 AM,Debit,27734.60,NEFT,Urban Company,Ahmedabad,Success
+TXN001048,ACC0046,29-Oct-2026,07:59:54 AM,Credit,29207.42,UPI,Amazon India,Ahmedabad,Success
+TXN001049,ACC0125,2026-11-12,22:29:10,Debit,29607.16,UPI,Apollo Pharmacy,Kochi,Success
+TXN001050,ACC0060,02/11/2026,13:04,Credit,22755.25,ATM,Starbucks India,Hyderabad,Success
+TXN001051,ACC0089,29-10-2026,10:12 PM,Debit,31627.92,imps,Indian Oil Fuel,New Delhi,successful
+TXN001052,ACC0122,26-Oct-2026,06:18:53 PM,Credit,25976.45,NEFT,Amazon India,Chennai,Success
+TXN001053,ACC0123,2026-10-21,09:26:04,Debit,15809.90,NEFT,BigBasket Online,Chennai,Success
+TXN001054,ACC0070,24/11/2026,16:49,Credit,33022.46,NEFT,MakeMyTrip Travel,Bengaluru,Success
+TXN001055,ACC0078,02-10-2026,12:47 PM,Debit,"₹5,767.05",Debit Card,IRCTC Railways,Pune,Success
+TXN001056,ACC0115,02-Dec-2026,07:27:00 PM,Credit,6176.07,UPI,Metro Cash & Carry,Chennai,Success
+TXN001057,ACC0029,2026-11-05,13:49:15,Debit,32638.30,UPI,Urban Company,Ahmedabad,completed
+TXN001058,ACC0010,02/11/2026,20:07,Credit,28270.45,IMPS,Tata Power Utility,Mumbai,Failed
+TXN001059,ACC0052,05-10-2026,09:05 AM,debit,31845.53,UPI,Tata Power Utility,Jaipur,Success
+TXN001060,ACC0007,02-Dec-2026,02:41:56 PM,Credit,6268.03,UPI,IRCTC Railways,Kochi,Success
+TXN001061,ACC0104,2026-11-01,18:20:32,Debit,24523.68,IMPS,Swiggy Foods,Chennai,Success
+TXN001062,ACC0136,06/10/2026,14:23,Debit,20172.85,IMPS,IRCTC Railways,Hyderabad,Success
+TXN001063,ACC0022,29-11-2026,11:28 AM,Debit,15201.42,Card,DMart Retail,Ahmedabad,Success
+TXN001064,ACC0124,21-Nov-2026,10:06:08 AM,Debit,8072.33,Card,Westside Apparel,Kochi,Success
+TXN001065,ACC0116,2026-10-30,19:18:41,DR,19191.07,imps,BigBasket Online,Mumbai,Pending
+TXN001066,ACC0072,17/12/2026,10:34,Debit,5328.48,ATM,MedPlus Health,Ahmedabad,Success
+TXN001067,ACC0132,25-10-2026,07:00 PM,Debit,3118.45,ATM,Westside Apparel,Ahmedabad,Success
+TXN001068,ACC0070,05-Nov-2026,04:50:56 PM,Debit,33563.27,Card,HPCL Petrol Pump,Ahmedabad,Failed
+TXN001069,ACC0112,2026-12-20,06:30:01,Credit,21395.32,NEFT,Westside Apparel,Lucknow,Failed
+TXN001070,ACC0051,07/12/2026,08:41,Debit,9728.58,Card,BookMyShow Events,Kolkata,Success
+TXN001071,ACC0048,09-10-2026,11:27 AM,Credit,7405.21,ATM,Amazon India,New Delhi,Success
+TXN001072,ACC0123,28-Nov-2026,09:30:38 AM,Debit,"₹24,629.06",NEFT,Blue Dart Courier,Hyderabad,successful
+TXN001073,ACC0101,2026-11-11,07:43:50,Debit,7146.51,IMPS,MakeMyTrip Travel,Pune,completed
+TXN001074,ACC0140,10/12/2026,22:36,Credit,Rs. 9227.31,IMPS,Westside Apparel,Chennai,Success
+TXN001075,ACC0143,27-11-2026,02:27 PM,Debit,18935.16,IMPS,IRCTC Railways,Hyderabad,Success
+TXN001076,ACC0105,01-Dec-2026,06:09:19 AM,Debit,33888.02,ATM,Airtel Broadband,Mumbai,Success
+TXN001077,ACC0109,2026-10-10,15:58:38,Debit,22400.89,NEFT,MakeMyTrip Travel,Pune,Success
+TXN001078,ACC0136,14/10/2026,22:49,Debit,32521.99,ATM,HPCL Petrol Pump,Bengaluru,Success
+TXN001079,ACC0131,03-11-2026,08:56 PM,Credit,29471.73,neft,Tata Power Utility,Mumbai,Success
+TXN001080,ACC0012,14-Nov-2026,08:56:04 AM,Debit,31421.35,Card,Blue Dart Courier,Lucknow,Failed
+TXN001081,ACC0114,2026-11-26,19:01:16,Debit,24355.76,NEFT,Airtel Broadband,Ahmedabad,Success
+TXN001082,ACC0036,22/11/2026,21:06,debit,21711.90,IMPS,Reliance Fresh,Bengaluru,Success
+TXN001083,ACC0119,12-10-2026,02:22 PM,Credit,7583.50,UPI,Indian Oil Fuel,Mumbai,Success
+TXN001084,ACC0104,31-Oct-2026,12:25:47 PM,DR,19848.90,ATM,Apollo Pharmacy,Ahmedabad,Success
+TXN001085,ACC0115,2026-10-20,18:11:05,Credit,9908.91,Card,Urban Company,Bengaluru,Failed
+TXN001086,ACC0020,20/10/2026,08:47,Debit,6571.71,Debit Card,Urban Company,Mumbai,Failed
+TXN001087,ACC0073,30-10-2026,08:36 AM,Debit,14184.60,ATM,DMart Retail,Ahmedabad,Success
+TXN001088,ACC0113,15-Nov-2026,12:45:40 PM,Debit,28859.85,Card,Indian Oil Fuel,Chennai,Success
+TXN001089,ACC0110,2026-12-16,21:55:56,Credit,"₹7,974.77",NEFT,Flipkart Marketplace,Ahmedabad,completed
+TXN001090,ACC0130,22/12/2026,09:16,Credit,5038.50,NEFT,MakeMyTrip Travel,New Delhi,Success
+TXN001091,ACC0098,04-11-2026,12:38 PM,Debit,20843.42,UPI,Flipkart Marketplace,Lucknow,Success
+TXN001092,ACC0099,26-Nov-2026,07:29:34 AM,Credit,11488.96,NEFT,MedPlus Health,Hyderabad,Success
+TXN001093,ACC0098,2026-10-27,12:33:32,Debit,34813.94,imps,MedPlus Health,Mumbai,successful
+TXN001094,ACC0036,08/10/2026,11:36,Debit,11199.83,IMPS,Metro Cash & Carry,Bengaluru,Success
+TXN001095,ACC0024,01-12-2026,03:07 PM,Debit,12410.80,ATM,BigBasket Online,Kochi,Success
+TXN001096,ACC0133,31-Oct-2026,11:11:30 AM,Debit,7162.34,IMPS,BigBasket Online,Hyderabad,Success
+TXN001097,ACC0012,2026-11-19,13:48:43,Debit,19115.62,UPI,Jio Fiber,Mumbai,Success
+TXN001098,ACC0071,13/12/2026,10:45,Debit,30286.12,ATM,BookMyShow Events,Bengaluru,Success
+TXN001099,ACC0144,24-11-2026,06:17 AM,Debit,3324.53,Card,Apollo Pharmacy,Mumbai,Success
+TXN001100,ACC0132,22-Dec-2026,10:42:54 PM,Debit,25423.09,NEFT,Swiggy Foods,Hyderabad,Success
+TXN001101,ACC0103,2026-10-23,21:13:50,Debit,20782.54,IMPS,BookMyShow Events,Kochi,Success
+TXN001102,ACC0107,30/10/2026,11:08,Debit,34977.10,NEFT,Westside Apparel,Bengaluru,Success
+TXN001103,ACC0112,30-11-2026,03:52 PM,DR,Rs. 18768.45,ATM,IRCTC Railways,New Delhi,Success
+TXN001104,ACC0022,27-Nov-2026,06:46:34 PM,Credit,15272.93,Card,Blue Dart Courier,Lucknow,Success
+TXN001105,ACC0127,2026-10-08,10:17:34,credit,34140.92,ATM,Indian Oil Fuel,Mumbai,completed
+TXN001106,ACC0010,20/10/2026,20:18,Credit,"₹21,364.30",NEFT,Urban Company,Ahmedabad,Failed
+TXN001107,ACC0138,21-11-2026,07:57 AM,Debit,20176.52,card,IRCTC Railways,Jaipur,Success
+TXN001108,ACC0106,02-Nov-2026,08:21:18 PM,Debit,3280.13,ATM,HPCL Petrol Pump,Jaipur,Success
+TXN001109,ACC0033,2026-10-18,08:18:12,Debit,8842.17,ATM,BookMyShow Events,Jaipur,Success
+TXN001110,ACC0006,08/11/2026,06:04,Debit,33923.29,Card,MedPlus Health,Kolkata,Failed
+TXN001111,ACC0041,23-10-2026,08:41 PM,Debit,31620.96,ATM,Westside Apparel,Mumbai,Success
+TXN001112,ACC0070,13-Dec-2026,10:53:54 PM,Debit,5220.49,NEFT,Indian Oil Fuel,Bengaluru,Success
+TXN001113,ACC0099,2026-10-17,10:59:59,Credit,9246.84,IMPS,Swiggy Foods,New Delhi,Pending
+TXN001114,ACC0140,31/10/2026,11:36,Debit,10861.93,NEFT,Zomato Dining,Lucknow,Pending
+TXN001115,ACC0104,18-10-2026,12:03 PM,Debit,4898.87,ATM,Westside Apparel,Hyderabad,Success
+TXN001116,ACC0127,14-Oct-2026,07:46:00 PM,Debit,33485.84,Card,Swiggy Foods,Lucknow,Success
+TXN001117,ACC0066,2026-10-26,16:02:24,Debit,7502.89,Debit Card,Urban Company,Kolkata,Success
+TXN001118,ACC0101,13/12/2026,14:40,Credit,26589.00,ATM,Blue Dart Courier,Kolkata,Success
+TXN001119,ACC0022,11-10-2026,03:10 PM,Debit,25916.87,NEFT,Flipkart Marketplace,Mumbai,Pending
+TXN001120,ACC0037,22-Oct-2026,03:18:50 PM,Debit,20502.37,UPI,Westside Apparel,Mumbai,Success
+TXN001121,ACC0098,2026-10-28,12:03:50,Credit,6118.66,atm,BookMyShow Events,Kochi,completed
+TXN001122,ACC0125,28/10/2026,16:48,CR,5480.48,Card,Blue Dart Courier,Bengaluru,Success
+TXN001123,ACC0026,20-11-2026,06:53 PM,Credit,"₹34,714.89",Card,Apollo Pharmacy,Ahmedabad,Failed
+TXN001124,ACC0017,21-Oct-2026,04:35:13 PM,Debit,12278.66,ATM,Blue Dart Courier,Mumbai,Failed
+TXN001125,ACC0138,2026-11-10,08:15:28,Credit,31007.17,ATM,Urban Company,Bengaluru,Success
+TXN001126,ACC0126,01/11/2026,20:53,Debit,34939.69,IMPS,Metro Cash & Carry,Jaipur,Success
+TXN001127,ACC0021,27-10-2026,07:46 AM,Credit,16892.79,ATM,Reliance Fresh,Ahmedabad,Success
+TXN001128,ACC0113,23-Oct-2026,07:05:03 PM,credit,27278.34,UPI,Reliance Fresh,Lucknow,Success
+TXN001129,ACC0100,2026-12-20,07:26:27,Credit,10350.54,UPI,Westside Apparel,Bengaluru,Failed
+TXN001130,ACC0031,07/11/2026,16:25,Credit,16234.28,NEFT,BookMyShow Events,Hyderabad,Success
+TXN001131,ACC0072,29-10-2026,07:34 PM,Debit,34168.84,UPI,Tata Power Utility,Pune,Success
+TXN001132,ACC0087,13-Dec-2026,04:38:21 PM,Debit,Rs. 34103.04,NEFT,Jio Fiber,Pune,Success
+TXN001133,ACC0038,2026-10-10,21:23:05,Credit,33835.95,UPI,Airtel Broadband,Hyderabad,Pending
+TXN001134,ACC0109,27/11/2026,16:34,Debit,25333.63,Card,BigBasket Online,Kolkata,Failed
+TXN001135,ACC0099,02-11-2026,01:39 PM,Debit,16270.97,imps,Indian Oil Fuel,Ahmedabad,successful
+TXN001136,ACC0118,14-Nov-2026,10:51:36 AM,Credit,22668.83,ATM,MedPlus Health,Lucknow,Success
+TXN001137,ACC0140,2026-10-24,08:38:01,Debit,22764.97,UPI,Airtel Broadband,Ahmedabad,completed
+TXN001138,ACC0072,19/12/2026,13:33,Debit,4699.17,Card,DMart Retail,Ahmedabad,Success
+TXN001139,ACC0130,08-12-2026,01:07 PM,Credit,1343.30,NEFT,IRCTC Railways,Kolkata,Success
+TXN001140,ACC0086,01-Nov-2026,10:46:15 AM,Debit,"₹33,827.13",Card,Croma Electronics,Bengaluru,Success
+TXN001141,ACC0037,2026-12-05,13:30:18,DR,9307.05,ATM,Apollo Pharmacy,Pune,Success
+TXN001142,ACC0067,18/11/2026,08:30,Credit,22395.63,UPI,Blue Dart Courier,New Delhi,Success
+TXN001143,ACC0133,06-12-2026,01:14 PM,Credit,28422.79,NEFT,Blue Dart Courier,Jaipur,Success
+TXN001144,ACC0092,07-Dec-2026,07:37:49 AM,Credit,33891.91,Card,Reliance Fresh,Mumbai,Success
+TXN001145,ACC0104,2026-10-08,22:21:35,Debit,25691.90,ATM,Urban Company,Mumbai,Success
+TXN001146,ACC0021,19/10/2026,08:49,Debit,29531.01,UPI,Apollo Pharmacy,Mumbai,Success
+TXN001147,ACC0016,02-12-2026,02:49 PM,Debit,33057.95,ATM,Blue Dart Courier,Hyderabad,Success
+TXN001148,ACC0057,06-Nov-2026,03:19:48 PM,Debit,25846.45,Debit Card,Indian Oil Fuel,Bengaluru,Success
+TXN001149,ACC0037,2026-11-24,12:53:45,Credit,13191.28,upi,Apollo Pharmacy,Kochi,Success
+TXN001150,ACC0002,11/11/2026,11:43,Debit,33528.60,Card,Flipkart Marketplace,Chennai,Success
+TXN001151,ACC0143,28-10-2026,04:02 PM,debit,25128.71,Card,Jio Fiber,Chennai,Success
+TXN001152,ACC0001,27-Nov-2026,01:08:03 PM,Credit,21095.13,IMPS,BigBasket Online,Chennai,Success
+TXN001153,ACC0031,2026-11-05,20:51:38,Debit,16248.27,IMPS,Tata Power Utility,Hyderabad,completed
+TXN001154,ACC0035,21/12/2026,06:12,Credit,26498.37,IMPS,Swiggy Foods,New Delhi,Success
+TXN001155,ACC0147,01-12-2026,10:46 PM,Debit,8058.81,UPI,Cafe Coffee Day,Kolkata,Success
+TXN001156,ACC0132,18-Dec-2026,12:36:56 PM,Credit,18274.60,IMPS,Cafe Coffee Day,Chennai,successful
+TXN001157,ACC0099,2026-11-02,19:17:24,Debit,"₹28,653.50",NEFT,Jio Fiber,Mumbai,Success
+TXN001158,ACC0136,06/12/2026,09:08,Debit,1114.89,IMPS,IRCTC Railways,New Delhi,Success
+TXN001159,ACC0008,09-10-2026,03:10 PM,Debit,198.36,Card,Swiggy Foods,Chennai,Success
+TXN001160,ACC0126,25-Nov-2026,08:39:27 AM,DR,9238.55,IMPS,IRCTC Railways,Kochi,Success
+TXN001161,ACC0097,2026-11-10,08:11:08,Credit,Rs. 30147.50,IMPS,Indian Oil Fuel,Hyderabad,Success
+TXN001162,ACC0124,19/10/2026,20:15,Debit,32924.01,NEFT,DMart Retail,New Delhi,Success
+TXN001163,ACC0020,06-11-2026,06:29 AM,Credit,23990.43,upi,BigBasket Online,Bengaluru,Failed
+TXN001164,ACC0022,18-Oct-2026,03:17:24 PM,Debit,4707.79,UPI,Swiggy Foods,Chennai,Success
+TXN001165,ACC0095,2026-12-02,20:57:07,Debit,6869.97,IMPS,Indian Oil Fuel,Pune,Success
+TXN001166,ACC0138,30/11/2026,08:03,Credit,1267.19,IMPS,BigBasket Online,Mumbai,Success
+TXN001167,ACC0061,19-10-2026,06:01 AM,Credit,25636.82,ATM,Croma Electronics,Chennai,Success
+TXN001168,ACC0091,18-Oct-2026,08:02:23 AM,Credit,6864.35,ATM,HPCL Petrol Pump,Kochi,Success
+TXN001169,ACC0015,2026-12-14,20:27:01,Credit,1871.17,IMPS,Amazon India,Kolkata,completed
+TXN001170,ACC0019,27/11/2026,07:27,Debit,28284.56,IMPS,Amazon India,Kochi,Success
+TXN001171,ACC0132,07-12-2026,09:38 PM,Debit,14340.60,IMPS,BigBasket Online,Hyderabad,Success
+TXN001172,ACC0045,10-Nov-2026,09:47:15 PM,Credit,31727.32,ATM,Flipkart Marketplace,Jaipur,Success
+TXN001173,ACC0027,2026-11-22,06:17:34,Debit,6999.34,Card,Jio Fiber,Lucknow,Success
+TXN001174,ACC0039,26/10/2026,22:16,debit,"₹20,770.17",ATM,Urban Company,Kochi,Failed
+TXN001175,ACC0137,21-10-2026,02:53 PM,Credit,15962.49,NEFT,Airtel Broadband,Mumbai,Failed
+TXN001176,ACC0046,12-Dec-2026,06:27:15 AM,Debit,4028.74,Card,Tata Power Utility,Mumbai,Success
+TXN001177,ACC0007,2026-11-14,18:30:54,Credit,12471.97,upi,Jio Fiber,Mumbai,successful
+TXN001178,ACC0085,07/12/2026,15:36,Debit,2051.16,IMPS,MakeMyTrip Travel,Mumbai,Success
+TXN001179,ACC0128,26-11-2026,09:45 AM,DR,8102.64,Debit Card,Urban Company,Lucknow,Pending
+TXN001180,ACC0048,20-Oct-2026,11:15:27 AM,Credit,10297.83,NEFT,Croma Electronics,Mumbai,Success
+TXN001181,ACC0147,2026-11-18,10:36:29,Debit,15563.39,Card,Metro Cash & Carry,Jaipur,Success
+TXN001182,ACC0112,17/10/2026,06:54,Credit,26414.69,ATM,Amazon India,Pune,Success
+TXN001183,ACC0076,15-10-2026,06:07 AM,Debit,10368.25,Card,Apollo Pharmacy,New Delhi,Failed
+TXN001184,ACC0011,22-Nov-2026,12:02:41 PM,Debit,148.99,ATM,DMart Retail,Jaipur,Pending
+TXN001185,ACC0033,2026-10-08,08:26:57,Debit,13376.21,IMPS,Indian Oil Fuel,Bengaluru,completed
+TXN001186,ACC0132,22/10/2026,21:30,Debit,10378.16,UPI,Reliance Fresh,Pune,Success
+TXN001187,ACC0031,06-11-2026,07:11 PM,Credit,33508.52,NEFT,Amazon India,Jaipur,Success
+TXN001188,ACC0044,19-Dec-2026,06:29:08 PM,Debit,1680.07,NEFT,BookMyShow Events,Mumbai,Success
+TXN001189,ACC0079,2026-11-05,17:53:08,Debit,11484.56,UPI,Indian Oil Fuel,Lucknow,Success
+TXN001190,ACC0144,02/11/2026,16:50,Credit,Rs. 28382.77,UPI,Urban Company,Chennai,Success
+TXN001191,ACC0037,30-11-2026,11:35 AM,Debit,"₹1,712.22",upi,IRCTC Railways,Pune,Success
+TXN001192,ACC0055,09-Dec-2026,04:23:40 PM,Debit,25166.73,UPI,IRCTC Railways,Kolkata,Success
+TXN001193,ACC0109,2026-10-09,14:43:41,Debit,19679.71,IMPS,MakeMyTrip Travel,Mumbai,Pending
+TXN001194,ACC0049,16/12/2026,17:31,Credit,12700.56,NEFT,Airtel Broadband,Chennai,Success
+TXN001195,ACC0121,16-10-2026,09:38 AM,Debit,22383.37,IMPS,Swiggy Foods,Bengaluru,Success
+TXN001196,ACC0136,01-Oct-2026,09:35:30 AM,Debit,25490.84,ATM,Blue Dart Courier,Kochi,Failed
+TXN001197,ACC0092,2026-12-11,18:09:55,debit,19306.76,UPI,Blue Dart Courier,New Delhi,Success
+TXN001198,ACC0030,17/11/2026,17:24,DR,2573.90,ATM,Flipkart Marketplace,Hyderabad,successful
+TXN001199,ACC0094,21-11-2026,08:23 AM,Credit,26207.91,IMPS,Metro Cash & Carry,Bengaluru,Success
+TXN001200,ACC0009,15-Oct-2026,10:22:43 PM,Credit,26589.61,Card,Urban Company,Chennai,Success
+TXN001201,ACC0046,2026-11-08,15:22:55,Debit,9377.01,UPI,Jio Fiber,Bengaluru,completed
+TXN001202,ACC0090,17/10/2026,15:50,Debit,14424.02,UPI,Urban Company,Bengaluru,Success
+TXN001203,ACC0072,01-12-2026,10:57 PM,Credit,5868.55,ATM,BigBasket Online,Lucknow,Success
+TXN001204,ACC0101,11-Dec-2026,04:38:41 PM,Debit,23778.77,UPI,Airtel Broadband,Bengaluru,Success
+TXN001205,ACC0056,2026-12-08,19:11:05,Debit,29369.76,neft,DMart Retail,Bengaluru,Success
+TXN001206,ACC0122,13/10/2026,12:26,Debit,14522.04,Card,Indian Oil Fuel,Pune,Success
+TXN001207,ACC0137,27-11-2026,11:51 AM,Debit,33074.16,UPI,Swiggy Foods,Ahmedabad,Success
+TXN001208,ACC0052,08-Dec-2026,12:40:20 PM,Debit,"₹27,680.74",NEFT,Amazon India,Mumbai,Success
+TXN001209,ACC0107,2026-10-24,22:27:46,Debit,7452.16,ATM,BookMyShow Events,Mumbai,Success
+TXN001210,ACC0106,12/10/2026,14:34,Debit,6290.86,Debit Card,Starbucks India,Lucknow,Success
+TXN001211,ACC0027,10-10-2026,04:51 PM,Credit,1786.90,ATM,Metro Cash & Carry,Hyderabad,Success
+TXN001212,ACC0058,02-Oct-2026,07:59:05 PM,Credit,11843.25,ATM,MakeMyTrip Travel,Lucknow,Success
+TXN001213,ACC0051,2026-10-26,06:56:21,Credit,6510.86,UPI,Airtel Broadband,Lucknow,Success
+TXN001214,ACC0066,29/11/2026,10:38,Debit,25777.05,ATM,MedPlus Health,Mumbai,Success
+TXN001215,ACC0125,30-10-2026,05:01 PM,Credit,34842.01,Card,DMart Retail,New Delhi,Success
+TXN001216,ACC0056,05-Oct-2026,03:26:09 PM,Debit,10250.08,ATM,Flipkart Marketplace,Hyderabad,Success
+TXN001217,ACC0070,2026-11-12,10:39:22,DR,24489.56,NEFT,Tata Power Utility,Hyderabad,completed
+TXN001218,ACC0028,19/11/2026,10:34,Debit,5482.67,NEFT,MakeMyTrip Travel,Bengaluru,Pending
+TXN001219,ACC0110,09-11-2026,06:42 AM,Debit,Rs. 31396.66,card,Zomato Dining,Chennai,successful
+TXN001220,ACC0052,07-Oct-2026,10:36:55 AM,debit,26624.64,UPI,DMart Retail,Lucknow,Pending
+TXN001221,ACC0114,2026-10-16,07:04:39,Credit,34205.83,NEFT,DMart Retail,Mumbai,Success
+TXN001222,ACC0126,03/10/2026,20:57,Credit,22974.03,Card,Croma Electronics,Jaipur,Success
+TXN001223,ACC0009,09-11-2026,06:08 AM,Credit,11253.67,NEFT,Cafe Coffee Day,Kochi,Success
+TXN001224,ACC0004,04-Nov-2026,06:55:18 PM,Credit,10866.11,UPI,Jio Fiber,Kolkata,Success
+TXN001225,ACC0095,2026-11-12,16:20:58,Credit,"₹15,919.82",IMPS,Croma Electronics,Mumbai,Failed
+TXN001226,ACC0006,08/11/2026,12:15,Debit,7779.69,NEFT,Metro Cash & Carry,Jaipur,Success
+TXN001227,ACC0031,11-11-2026,06:10 AM,Debit,1205.12,IMPS,Flipkart Marketplace,Lucknow,Success
+TXN001228,ACC0099,12-Dec-2026,07:48:12 AM,Credit,7072.78,NEFT,Metro Cash & Carry,Mumbai,Success
+TXN001229,ACC0049,2026-10-25,14:05:30,Debit,25317.27,Card,Zomato Dining,Mumbai,Failed
+TXN001230,ACC0013,18/11/2026,07:52,Credit,32535.12,NEFT,Flipkart Marketplace,Kochi,Success
+TXN001231,ACC0138,13-11-2026,08:54 AM,Credit,31283.04,Card,Tata Power Utility,Pune,Success
+TXN001232,ACC0119,28-Oct-2026,10:56:19 PM,Debit,6607.05,NEFT,Reliance Fresh,Chennai,Success
+TXN001233,ACC0048,2026-10-02,22:37:40,Debit,7721.11,neft,IRCTC Railways,Bengaluru,Failed
+TXN001234,ACC0143,04/10/2026,08:59,Credit,27161.74,UPI,Reliance Fresh,Kochi,Success
+TXN001235,ACC0033,25-10-2026,06:32 AM,Debit,5380.23,UPI,Jio Fiber,Kolkata,Success
+TXN001236,ACC0014,30-Oct-2026,09:33:36 AM,CR,22048.88,UPI,BigBasket Online,Bengaluru,Success
+TXN001237,ACC0133,2026-10-09,07:26:47,Debit,18954.58,Card,Indian Oil Fuel,Jaipur,Success
+TXN001238,ACC0007,30/10/2026,17:46,Credit,17093.56,NEFT,Starbucks India,Chennai,Failed
+TXN001239,ACC0044,06-11-2026,07:45 AM,Debit,12324.95,UPI,Zomato Dining,Lucknow,Success
+TXN001240,ACC0095,17-Oct-2026,04:52:42 PM,Credit,30818.62,UPI,Zomato Dining,Hyderabad,successful
+TXN001241,ACC0111,2026-10-15,15:54:08,Debit,17635.37,Debit Card,Swiggy Foods,Chennai,Success
+TXN001242,ACC0071,23/11/2026,09:47,Debit,"₹2,269.75",ATM,DMart Retail,Mumbai,Success
+TXN001243,ACC0118,19-12-2026,02:34 PM,credit,34637.49,UPI,Zomato Dining,Ahmedabad,Success
+TXN001244,ACC0075,22-Dec-2026,06:18:57 PM,Credit,11470.68,ATM,BookMyShow Events,Mumbai,Success
+TXN001245,ACC0040,2026-11-19,18:51:13,Credit,24738.25,Card,Westside Apparel,Lucknow,Success
+TXN001246,ACC0062,25/11/2026,11:25,Debit,18945.98,Card,Metro Cash & Carry,Pune,Success
+TXN001247,ACC0047,06-10-2026,12:14 PM,Credit,6259.89,upi,Jio Fiber,Hyderabad,Success
+TXN001248,ACC0140,21-Nov-2026,06:22:29 AM,Debit,Rs. 30891.75,ATM,Cafe Coffee Day,Mumbai,Success
+TXN001249,ACC0039,2026-11-23,18:19:29,Credit,17824.43,NEFT,Airtel Broadband,Kochi,completed
+TXN001250,ACC0090,27/11/2026,07:10,Debit,4611.78,ATM,HPCL Petrol Pump,Hyderabad,Success
+TXN001251,ACC0147,16-10-2026,07:21 PM,Credit,4460.15,NEFT,Jio Fiber,Ahmedabad,Success
+TXN001252,ACC0132,19-Dec-2026,09:45:48 PM,Debit,15674.02,ATM,Airtel Broadband,Pune,Success
+TXN001253,ACC0065,2026-10-24,11:36:56,Debit,11301.87,Card,Reliance Fresh,Kochi,Success
+TXN001254,ACC0031,05/11/2026,19:04,Debit,6193.58,IMPS,Metro Cash & Carry,New Delhi,Success
+TXN001255,ACC0016,12-11-2026,06:22 PM,DR,12250.07,Card,Jio Fiber,Kolkata,Success
+TXN001256,ACC0033,27-Oct-2026,12:39:53 PM,Debit,16598.32,UPI,BookMyShow Events,Hyderabad,Success
+TXN001257,ACC0065,2026-10-26,22:20:31,Debit,24322.41,ATM,Zomato Dining,Chennai,Success
+TXN001258,ACC0037,01/10/2026,19:13,Debit,34665.61,UPI,Metro Cash & Carry,Chennai,Success
+TXN001259,ACC0109,06-10-2026,07:59 AM,Credit,"₹6,920.80",NEFT,MakeMyTrip Travel,Chennai,Success
+TXN001260,ACC0065,19-Nov-2026,12:18:36 PM,Debit,30854.82,ATM,Starbucks India,New Delhi,Success
+TXN001261,ACC0053,2026-11-27,19:28:56,Debit,14010.71,card,Urban Company,Hyderabad,successful
+TXN001262,ACC0056,22/12/2026,07:15,Debit,34221.86,IMPS,Indian Oil Fuel,Ahmedabad,Success
+TXN001263,ACC0034,24-10-2026,10:10 PM,Debit,28858.24,UPI,Reliance Fresh,Hyderabad,Success
+TXN001264,ACC0007,11-Dec-2026,11:58:52 AM,Debit,30916.94,Card,IRCTC Railways,Mumbai,Success
+TXN001265,ACC0130,2026-11-19,19:01:01,Credit,15491.05,ATM,HPCL Petrol Pump,Pune,Failed
+TXN001266,ACC0120,15/11/2026,22:00,debit,24628.45,Card,Westside Apparel,Mumbai,Success
+TXN001267,ACC0059,05-11-2026,10:26 AM,Debit,2771.66,IMPS,Jio Fiber,Chennai,Success
+TXN001268,ACC0125,13-Oct-2026,06:32:26 AM,Debit,2160.58,Card,HPCL Petrol Pump,Chennai,Failed
+TXN001269,ACC0054,2026-11-16,16:15:26,Debit,7551.02,UPI,Flipkart Marketplace,Mumbai,Success
+TXN001270,ACC0015,01/10/2026,15:24,Debit,25201.62,ATM,Starbucks India,Kolkata,Success
+TXN001271,ACC0118,21-12-2026,02:00 PM,Debit,21478.55,ATM,Urban Company,New Delhi,Success
+TXN001272,ACC0062,26-Oct-2026,06:48:22 PM,Debit,29793.89,Debit Card,Metro Cash & Carry,Mumbai,Success
+TXN001273,ACC0044,2026-10-06,15:35:38,Credit,3770.77,ATM,Airtel Broadband,Jaipur,Failed
+TXN001274,ACC0056,01/10/2026,11:44,CR,7315.53,IMPS,Swiggy Foods,Kolkata,Success
+TXN001275,ACC0029,23-10-2026,10:42 AM,Debit,4825.67,upi,BigBasket Online,Kochi,Success
+TXN001276,ACC0063,28-Nov-2026,06:16:29 PM,Debit,"₹23,876.66",Card,DMart Retail,Kolkata,Success
+TXN001277,ACC0117,2026-10-08,16:33:50,Debit,Rs. 4925.91,ATM,Flipkart Marketplace,Chennai,Success
+TXN001278,ACC0065,05/11/2026,08:40,Debit,13765.30,ATM,Westside Apparel,New Delhi,Success
+TXN001279,ACC0038,08-11-2026,04:20 PM,Debit,14483.91,UPI,Flipkart Marketplace,New Delhi,Success
+TXN001280,ACC0037,02-Nov-2026,02:57:39 PM,Debit,10898.00,NEFT,DMart Retail,Hyderabad,Success
+TXN001281,ACC0081,2026-10-31,21:06:58,Debit,6495.65,UPI,Blue Dart Courier,Hyderabad,completed
+TXN001282,ACC0109,22/12/2026,13:24,Debit,7115.47,ATM,Amazon India,Mumbai,successful
+TXN001283,ACC0009,22-12-2026,10:20 AM,Debit,13764.05,Card,Tata Power Utility,Pune,Pending
+TXN001284,ACC0010,19-Nov-2026,01:52:24 PM,Credit,14099.79,UPI,MedPlus Health,Ahmedabad,Success
+TXN001285,ACC0147,2026-11-24,06:04:12,Debit,9242.30,UPI,BookMyShow Events,Pune,Success
+TXN001286,ACC0002,19/11/2026,20:23,Debit,20390.18,IMPS,Urban Company,Hyderabad,Pending
+TXN001287,ACC0056,07-10-2026,10:56 PM,Credit,8003.79,NEFT,Indian Oil Fuel,Bengaluru,Success
+TXN001288,ACC0132,21-Oct-2026,08:03:00 AM,Debit,25377.29,NEFT,Cafe Coffee Day,Kolkata,Success
+TXN001289,ACC0044,2026-10-17,06:41:05,debit,11275.53,upi,Croma Electronics,Mumbai,Success
+TXN001290,ACC0047,03/12/2026,13:42,Debit,11335.85,NEFT,Apollo Pharmacy,Lucknow,Success
+TXN001291,ACC0072,22-11-2026,11:04 AM,Credit,13260.48,UPI,Jio Fiber,Kochi,Success
+TXN001292,ACC0012,15-Nov-2026,10:29:25 AM,Credit,1507.81,NEFT,Tata Power Utility,Hyderabad,Success
+TXN001293,ACC0028,2026-10-28,06:39:15,DR,"₹24,242.56",IMPS,Swiggy Foods,Lucknow,Pending
+TXN001294,ACC0032,26/11/2026,22:46,Debit,23124.41,IMPS,Flipkart Marketplace,New Delhi,Success
+TXN001295,ACC0106,12-12-2026,09:29 AM,Debit,20333.32,Card,Amazon India,Kolkata,Success
+TXN001296,ACC0060,18-Oct-2026,09:30:58 PM,Debit,296.02,ATM,Amazon India,Kolkata,Success
+TXN001297,ACC0103,2026-12-11,10:04:18,Debit,9405.42,ATM,Cafe Coffee Day,Lucknow,Failed
+TXN001298,ACC0026,12/12/2026,22:01,Debit,195.99,IMPS,HPCL Petrol Pump,Pune,Success
+TXN001299,ACC0079,19-12-2026,08:34 PM,Debit,5198.84,NEFT,HPCL Petrol Pump,Kolkata,Success
+TXN001300,ACC0093,11-Nov-2026,01:47:54 PM,Credit,31403.07,UPI,Westside Apparel,Pune,Failed
+TXN001301,ACC0098,2026-11-02,06:36:05,Credit,17687.45,UPI,MedPlus Health,Mumbai,Success
+TXN001302,ACC0144,19/10/2026,21:37,Debit,3010.31,UPI,Westside Apparel,Mumbai,Success
+TXN001303,ACC0010,05-12-2026,09:26 AM,Debit,32291.37,card,Apollo Pharmacy,Chennai,successful
+TXN001304,ACC0035,12-Dec-2026,03:35:57 PM,Debit,9368.57,Card,Indian Oil Fuel,Kolkata,Success
+TXN001305,ACC0146,2026-11-17,19:02:52,Debit,22577.79,Card,Cafe Coffee Day,Jaipur,Success
+TXN001306,ACC0053,12/11/2026,10:53,Credit,Rs. 21691.67,IMPS,Indian Oil Fuel,Mumbai,Success
+TXN001307,ACC0072,17-10-2026,07:54 AM,Debit,27499.67,NEFT,Croma Electronics,Pune,Success
+TXN001308,ACC0133,26-Nov-2026,07:45:35 AM,Credit,20523.05,ATM,Flipkart Marketplace,Mumbai,Success
+TXN001309,ACC0045,2026-11-18,18:23:27,Credit,1329.39,ATM,IRCTC Railways,Chennai,Success
+TXN001310,ACC0001,25/11/2026,16:44,Credit,"₹8,082.46",IMPS,Starbucks India,Mumbai,Success
+TXN001311,ACC0078,10-12-2026,09:09 PM,Debit,8779.75,Card,Indian Oil Fuel,Chennai,Success
+TXN001312,ACC0064,10-Oct-2026,09:24:56 AM,CR,29941.41,IMPS,Cafe Coffee Day,Lucknow,Success
+TXN001313,ACC0089,2026-10-26,14:11:15,Credit,33322.31,Card,Croma Electronics,Kolkata,completed
+TXN001314,ACC0080,20/11/2026,22:22,Debit,24653.28,Card,Blue Dart Courier,Lucknow,Success
+TXN001315,ACC0110,10-12-2026,10:38 AM,Credit,8277.88,ATM,Croma Electronics,Kochi,Success
+TXN001316,ACC0031,28-Nov-2026,09:03:06 AM,Credit,9808.43,ATM,Blue Dart Courier,Mumbai,Success
+TXN001317,ACC0136,2026-10-10,12:57:49,Credit,34977.63,neft,BigBasket Online,New Delhi,Success
+TXN001318,ACC0018,17/11/2026,15:06,Credit,20666.41,NEFT,Airtel Broadband,Jaipur,Success
+TXN001319,ACC0071,31-10-2026,07:03 AM,Debit,24204.64,ATM,Swiggy Foods,Ahmedabad,Success
+TXN001320,ACC0030,20-Nov-2026,11:33:28 AM,Debit,28476.15,UPI,Swiggy Foods,New Delhi,Success
+TXN001321,ACC0031,2026-12-01,14:35:56,Debit,32386.57,ATM,Starbucks India,Bengaluru,Success
+TXN001322,ACC0062,10/10/2026,19:50,Debit,11600.34,ATM,Airtel Broadband,Lucknow,Success
+TXN001323,ACC0067,29-11-2026,10:07 AM,Credit,23525.53,UPI,MedPlus Health,New Delhi,Pending
+TXN001324,ACC0013,09-Oct-2026,04:33:40 PM,Debit,24298.55,ATM,Reliance Fresh,Kolkata,successful
+TXN001325,ACC0035,2026-11-15,11:07:41,Credit,29540.86,Card,Tata Power Utility,Lucknow,Failed
+TXN001326,ACC0109,15/10/2026,21:23,Debit,29814.55,UPI,MedPlus Health,Kochi,Success
+TXN001327,ACC0011,16-10-2026,09:40 PM,Debit,"₹4,740.69",NEFT,Amazon India,Hyderabad,Success
+TXN001328,ACC0010,30-Nov-2026,05:51:14 PM,Debit,4659.19,IMPS,Starbucks India,Mumbai,Success
+TXN001329,ACC0052,2026-10-10,16:21:22,Debit,23630.49,NEFT,Urban Company,Kochi,completed
+TXN001330,ACC0138,08/11/2026,10:51,Credit,19178.52,UPI,IRCTC Railways,Pune,Failed
+TXN001331,ACC0137,10-11-2026,09:40 PM,CR,6359.57,imps,IRCTC Railways,Kolkata,Success
+TXN001332,ACC0049,30-Oct-2026,12:18:48 PM,Credit,30880.07,UPI,Croma Electronics,Lucknow,Success
+TXN001333,ACC0072,2026-11-11,11:19:50,Credit,3717.66,NEFT,Airtel Broadband,Mumbai,Success
+TXN001334,ACC0108,11/12/2026,12:21,Debit,27200.42,Debit Card,BookMyShow Events,Kochi,Success
+TXN001335,ACC0036,19-10-2026,10:28 AM,credit,Rs. 28177.71,UPI,Jio Fiber,Mumbai,Success
+TXN001336,ACC0063,18-Dec-2026,06:17:33 AM,Credit,5533.39,NEFT,Starbucks India,Kolkata,Success
+TXN001337,ACC0049,2026-12-10,17:13:35,Credit,17233.04,IMPS,Tata Power Utility,Hyderabad,Success
+TXN001338,ACC0057,05/10/2026,07:32,Debit,5586.97,ATM,DMart Retail,Bengaluru,Success
+TXN001339,ACC0113,07-12-2026,03:37 PM,Debit,33477.96,Card,Croma Electronics,Chennai,Success
+TXN001340,ACC0129,28-Nov-2026,08:55:58 PM,Debit,7386.88,NEFT,Reliance Fresh,Mumbai,Success
+TXN001341,ACC0045,2026-12-07,13:52:48,Debit,31467.64,NEFT,Metro Cash & Carry,Chennai,Success
+TXN001342,ACC0017,14/10/2026,18:59,Debit,13157.69,NEFT,Apollo Pharmacy,Ahmedabad,Failed
+TXN001343,ACC0123,21-10-2026,10:27 PM,Credit,28260.14,IMPS,Indian Oil Fuel,Lucknow,Success
+TXN001344,ACC0095,29-Nov-2026,09:39:16 PM,Credit,"₹15,769.65",ATM,Swiggy Foods,Mumbai,Success
+TXN001345,ACC0029,2026-11-06,14:30:25,Debit,32095.57,atm,Indian Oil Fuel,Jaipur,completed
+TXN001346,ACC0136,14/12/2026,21:01,Debit,10989.74,IMPS,Zomato Dining,Hyderabad,Success
+TXN001347,ACC0034,01-10-2026,03:37 PM,Debit,34449.46,NEFT,Swiggy Foods,Jaipur,Success
+TXN001348,ACC0071,21-Oct-2026,02:32:00 PM,Credit,18692.37,ATM,Westside Apparel,Pune,Success
+TXN001349,ACC0098,2026-12-22,15:52:46,Credit,17568.02,NEFT,Swiggy Foods,Chennai,Success
+TXN001350,ACC0092,14/11/2026,11:31,DR,3455.51,IMPS,HPCL Petrol Pump,Chennai,Success
+TXN001351,ACC0116,17-11-2026,01:03 PM,Debit,633.73,IMPS,Metro Cash & Carry,Hyderabad,Success
+TXN001352,ACC0025,02-Oct-2026,10:28:33 AM,Credit,31411.58,UPI,Flipkart Marketplace,Lucknow,Failed
+TXN001353,ACC0047,2026-11-05,18:37:00,Debit,17085.53,UPI,HPCL Petrol Pump,Mumbai,Success
+TXN001354,ACC0028,16/10/2026,11:40,Debit,6640.63,IMPS,IRCTC Railways,Kolkata,Success
+TXN001355,ACC0074,14-10-2026,02:27 PM,Debit,26234.64,Card,Tata Power Utility,Chennai,Success
+TXN001356,ACC0039,01-Nov-2026,09:30:43 AM,Credit,10200.94,Card,DMart Retail,New Delhi,Failed
+TXN001357,ACC0070,2026-10-27,18:00:33,Debit,34595.50,IMPS,Flipkart Marketplace,Jaipur,Success
+TXN001358,ACC0084,14/12/2026,06:58,credit,17470.53,Card,Cafe Coffee Day,Hyderabad,Success
+TXN001359,ACC0144,17-12-2026,07:14 PM,Credit,2297.11,upi,Jio Fiber,New Delhi,Success
+TXN001360,ACC0024,02-Oct-2026,10:55:37 PM,Debit,16156.25,ATM,Apollo Pharmacy,Ahmedabad,Success
+TXN001361,ACC0006,2026-12-03,12:01:03,Debit,"₹28,395.43",ATM,Westside Apparel,Pune,completed
+TXN001362,ACC0001,13/11/2026,22:50,Debit,14969.12,ATM,Airtel Broadband,Mumbai,Success
+TXN001363,ACC0131,19-11-2026,07:04 AM,Debit,2728.10,ATM,Indian Oil Fuel,Hyderabad,Failed
+TXN001364,ACC0039,21-Oct-2026,10:39:42 PM,Debit,Rs. 34319.54,Card,BigBasket Online,Bengaluru,Success
+TXN001365,ACC0139,2026-10-14,20:33:22,Credit,15984.60,Debit Card,Amazon India,Mumbai,Success
+TXN001366,ACC0074,29/11/2026,07:23,Debit,16085.25,IMPS,Apollo Pharmacy,New Delhi,successful
+TXN001367,ACC0100,03-11-2026,02:28 PM,Credit,23189.36,IMPS,Reliance Fresh,Bengaluru,Success
+TXN001368,ACC0113,06-Dec-2026,06:03:53 AM,Debit,3778.19,UPI,Amazon India,Lucknow,Success
+TXN001369,ACC0142,2026-10-22,08:11:21,CR,25301.34,NEFT,Jio Fiber,Jaipur,Success
+TXN001370,ACC0064,22/11/2026,08:50,Debit,33703.27,IMPS,Reliance Fresh,Mumbai,Success
+TXN001371,ACC0106,30-10-2026,12:53 PM,Debit,3996.30,IMPS,Jio Fiber,Bengaluru,Success
+TXN001372,ACC0060,09-Nov-2026,03:57:28 PM,Debit,32711.22,NEFT,Amazon India,Lucknow,Success
+TXN001373,ACC0104,2026-10-06,12:28:10,Debit,22017.97,card,BigBasket Online,Hyderabad,Failed
+TXN001374,ACC0016,01/10/2026,06:55,Debit,17185.29,ATM,Apollo Pharmacy,Lucknow,Success
+TXN001375,ACC0043,05-10-2026,10:54 AM,Credit,7159.13,Card,Indian Oil Fuel,Kolkata,Success
+TXN001376,ACC0018,31-Oct-2026,09:33:26 AM,Debit,13565.91,Card,Tata Power Utility,Kolkata,Success
+TXN001377,ACC0132,2026-11-22,07:05:49,Credit,17106.93,ATM,MakeMyTrip Travel,Pune,completed
+TXN001378,ACC0059,15/11/2026,08:01,Debit,"₹16,512.48",IMPS,IRCTC Railways,New Delhi,Success
+TXN001379,ACC0105,16-10-2026,09:33 AM,Credit,20770.49,IMPS,Urban Company,Kolkata,Success
+TXN001380,ACC0018,19-Nov-2026,03:25:55 PM,Debit,9633.09,NEFT,Swiggy Foods,Hyderabad,Success
+TXN001381,ACC0058,2026-11-07,08:07:05,debit,19939.69,NEFT,BigBasket Online,Bengaluru,Success
+TXN001382,ACC0137,20/12/2026,18:35,Credit,29004.89,NEFT,Apollo Pharmacy,Hyderabad,Pending
+TXN001383,ACC0035,12-10-2026,07:25 AM,Debit,30779.33,Card,Croma Electronics,Mumbai,Success
+TXN001384,ACC0117,05-Dec-2026,07:40:57 AM,Debit,17584.73,ATM,Reliance Fresh,Pune,Success
+TXN001385,ACC0126,2026-11-30,06:00:25,Debit,5893.06,Card,HPCL Petrol Pump,Kochi,Success
+TXN001386,ACC0106,16/11/2026,21:40,Debit,17366.56,NEFT,MakeMyTrip Travel,New Delhi,Failed
+TXN001387,ACC0094,25-10-2026,10:41 AM,Debit,22851.41,card,Urban Company,Mumbai,successful
+TXN001388,ACC0005,13-Oct-2026,02:52:54 PM,DR,18870.21,Card,Jio Fiber,Ahmedabad,Success
+TXN001389,ACC0147,2026-10-17,10:20:55,Debit,18932.61,Card,BigBasket Online,Mumbai,Success
+TXN001390,ACC0140,16/11/2026,13:34,Debit,21577.71,NEFT,Blue Dart Courier,Mumbai,Success
+TXN001391,ACC0032,01-10-2026,08:49 AM,Debit,7445.06,Card,Indian Oil Fuel,Mumbai,Success
+TXN001392,ACC0013,27-Oct-2026,10:56:29 AM,Credit,1022.41,ATM,BigBasket Online,Bengaluru,Success
+TXN001393,ACC0090,2026-11-13,07:17:43,Credit,Rs. 8623.20,UPI,Westside Apparel,Chennai,Failed
+TXN001394,ACC0130,02/12/2026,13:53,Debit,12033.29,ATM,DMart Retail,Pune,Failed
+TXN001395,ACC0133,10-12-2026,07:02 PM,Debit,"₹7,276.33",NEFT,BigBasket Online,Chennai,Failed
+TXN001396,ACC0070,30-Nov-2026,07:00:30 PM,Debit,33413.59,Debit Card,BigBasket Online,Jaipur,Failed
+TXN001397,ACC0126,2026-10-08,15:51:10,Debit,7001.36,NEFT,Metro Cash & Carry,Bengaluru,Success
+TXN001398,ACC0143,12/10/2026,17:23,Credit,17236.65,UPI,Zomato Dining,Jaipur,Success
+TXN001399,ACC0107,21-12-2026,06:54 PM,Debit,8163.50,IMPS,Indian Oil Fuel,Jaipur,Pending
+TXN001400,ACC0010,27-Nov-2026,02:56:23 PM,Credit,6523.46,NEFT,Metro Cash & Carry,Mumbai,Success
+TXN001401,ACC0009,2026-11-05,09:49:04,Debit,19516.12,imps,Flipkart Marketplace,Bengaluru,Success
+TXN001402,ACC0108,13/11/2026,16:45,Debit,7770.07,ATM,IRCTC Railways,New Delhi,Success
+TXN001403,ACC0052,30-10-2026,06:48 AM,Debit,25964.10,ATM,Westside Apparel,Ahmedabad,Success
+TXN001404,ACC0138,13-Nov-2026,02:35:19 PM,credit,778.33,IMPS,BookMyShow Events,New Delhi,Success
+TXN001405,ACC0045,2026-12-01,18:57:34,Debit,20060.90,NEFT,Cafe Coffee Day,Bengaluru,Success
+TXN001406,ACC0099,01/12/2026,06:59,Debit,27277.83,Card,HPCL Petrol Pump,Lucknow,Success
+TXN001407,ACC0076,19-10-2026,07:05 PM,CR,17832.29,Card,Amazon India,Kolkata,Pending
+TXN001408,ACC0103,19-Nov-2026,09:23:22 AM,Debit,12406.03,UPI,Cafe Coffee Day,Kochi,successful
+TXN001409,ACC0075,2026-10-04,07:48:49,Debit,26865.17,ATM,Westside Apparel,Mumbai,completed
+TXN001410,ACC0116,06/12/2026,06:39,Debit,23075.68,UPI,HPCL Petrol Pump,Chennai,Success
+TXN001411,ACC0122,25-10-2026,02:40 PM,Debit,31306.11,ATM,Blue Dart Courier,Kolkata,Success
+TXN001412,ACC0110,11-Oct-2026,01:26:29 PM,Credit,"₹30,652.30",NEFT,BookMyShow Events,Mumbai,Pending
+TXN001413,ACC0047,2026-11-07,10:57:18,Credit,13846.30,UPI,Airtel Broadband,Kolkata,Success
+TXN001414,ACC0081,09/12/2026,19:13,Credit,7004.51,UPI,Apollo Pharmacy,Mumbai,Success
+TXN001415,ACC0066,28-10-2026,12:57 PM,Debit,17124.51,atm,Starbucks India,Jaipur,Success
+TXN001416,ACC0041,29-Nov-2026,11:04:21 AM,Credit,4639.85,ATM,BigBasket Online,Jaipur,Success
+TXN001417,ACC0030,2026-12-14,18:50:54,Debit,3580.18,ATM,Zomato Dining,Mumbai,Success
+TXN001418,ACC0036,14/10/2026,16:49,Credit,19733.04,NEFT,Westside Apparel,Hyderabad,Success
+TXN001419,ACC0053,17-12-2026,05:27 PM,Debit,8153.77,Card,IRCTC Railways,Mumbai,Success
+TXN001420,ACC0146,14-Nov-2026,07:22:06 AM,Debit,33413.95,ATM,Apollo Pharmacy,Jaipur,Success
+TXN001421,ACC0096,2026-10-22,20:21:02,Credit,4168.93,ATM,Swiggy Foods,Ahmedabad,Success
+TXN001422,ACC0051,09/10/2026,10:10,Debit,Rs. 5049.63,NEFT,Amazon India,Chennai,Success
+TXN001423,ACC0022,06-10-2026,10:24 AM,Debit,26319.91,IMPS,BookMyShow Events,Hyderabad,Success
+TXN001424,ACC0076,08-Nov-2026,04:02:34 PM,Credit,11322.98,UPI,Amazon India,Mumbai,Success
+TXN001425,ACC0039,2026-10-19,07:59:46,Debit,13761.28,IMPS,Croma Electronics,Chennai,completed
+TXN001426,ACC0113,15/10/2026,12:23,DR,7452.56,UPI,Urban Company,Jaipur,declined
+TXN001427,ACC0116,14-12-2026,02:00 PM,debit,24380.63,Debit Card,BookMyShow Events,Ahmedabad,Success
+TXN001428,ACC0011,03-Dec-2026,10:51:52 PM,Credit,30624.00,Card,BookMyShow Events,Kochi,Success
+TXN001429,ACC0111,2026-12-01,21:41:14,Credit,"₹4,709.33",upi,HPCL Petrol Pump,Jaipur,successful
+TXN001430,ACC0004,28/10/2026,06:59,Debit,22111.58,UPI,Zomato Dining,Pune,Success
+TXN001431,ACC0005,03-12-2026,05:37 PM,Debit,22451.68,NEFT,Swiggy Foods,Jaipur,Success
+TXN001432,ACC0043,24-Oct-2026,10:12:36 AM,Debit,30480.70,IMPS,BookMyShow Events,Chennai,Failed
+TXN001433,ACC0087,2026-12-07,14:16:38,Credit,23370.54,Card,Indian Oil Fuel,Mumbai,Pending
+TXN001434,ACC0025,06/12/2026,06:42,Debit,6003.26,Card,HPCL Petrol Pump,Mumbai,Success
+TXN001435,ACC0137,24-10-2026,07:57 AM,Debit,9819.87,UPI,Starbucks India,Ahmedabad,Success
+TXN001436,ACC0144,02-Nov-2026,02:14:08 PM,Debit,8432.48,IMPS,IRCTC Railways,Mumbai,Success
+TXN001437,ACC0143,2026-11-12,20:35:06,Credit,24514.41,IMPS,Apollo Pharmacy,Jaipur,Failed
+TXN001438,ACC0107,13/11/2026,19:55,Credit,22957.18,ATM,Starbucks India,Chennai,Success
+TXN001439,ACC0062,21-10-2026,01:33 PM,Credit,18222.43,NEFT,BookMyShow Events,Kolkata,Success
+TXN001440,ACC0083,23-Oct-2026,08:11:50 AM,Debit,17973.25,IMPS,Starbucks India,Chennai,Success
+TXN001441,ACC0092,2026-10-23,20:10:18,Debit,5020.79,IMPS,BookMyShow Events,Hyderabad,completed
+TXN001442,ACC0045,18/11/2026,08:35,Debit,13812.81,UPI,Tata Power Utility,New Delhi,Pending
+TXN001443,ACC0044,06-11-2026,08:21 AM,Credit,15045.87,card,BookMyShow Events,Bengaluru,Success
+TXN001444,ACC0136,26-Oct-2026,06:00:45 PM,Debit,24183.70,ATM,Cafe Coffee Day,Lucknow,Success
+TXN001445,ACC0114,2026-11-19,19:44:10,CR,11243.77,UPI,Zomato Dining,Mumbai,Failed
+TXN001446,ACC0109,10/10/2026,15:56,Debit,"₹19,762.73",UPI,Croma Electronics,New Delhi,Success
+TXN001447,ACC0105,24-10-2026,06:26 AM,Credit,2505.03,Card,Apollo Pharmacy,Kochi,Success
+TXN001448,ACC0142,22-Nov-2026,07:52:09 PM,Credit,27063.02,ATM,Blue Dart Courier,Chennai,Success
+TXN001449,ACC0107,2026-10-24,11:00:21,Credit,23100.79,UPI,Cafe Coffee Day,Mumbai,Success
+TXN001450,ACC0020,08/11/2026,09:34,credit,19034.49,NEFT,Swiggy Foods,New Delhi,successful
+TXN001451,ACC0001,2026-12-18,10:15:00,Debit,727207.25,NEFT,HighValue Realty Corp,Hyderabad,Success
+TXN001452,ACC0002,2026-12-18,11:15:00,Credit,805694.42,IMPS,HighValue Realty Corp,Lucknow,Success
+TXN001453,ACC0003,2026-12-18,12:15:00,Debit,350625.43,NEFT,HighValue Realty Corp,Mumbai,Success
+TXN001454,ACC0004,2026-12-18,13:15:00,Credit,522210.39,IMPS,HighValue Realty Corp,New Delhi,Success
+TXN001455,ACC0005,2026-12-18,14:15:00,Debit,201144.03,NEFT,HighValue Realty Corp,Chennai,Success
+TXN001456,ACC0006,2026-12-18,15:15:00,Credit,335998.45,IMPS,HighValue Realty Corp,Chennai,Success
+TXN001457,ACC0007,2026-12-18,16:15:00,Debit,702177.61,NEFT,HighValue Realty Corp,Bengaluru,Success
+TXN001458,ACC0008,2026-12-18,17:15:00,Credit,579671.14,IMPS,HighValue Realty Corp,Jaipur,Success
+TXN001459,ACC0009,2026-12-18,10:15:00,Debit,593520.78,NEFT,HighValue Realty Corp,New Delhi,Success
+TXN001460,ACC0010,2026-12-18,11:15:00,Credit,560843.26,IMPS,HighValue Realty Corp,Lucknow,Success
+TXN001461,ACC0001,2026-12-18,12:15:00,Debit,759848.54,NEFT,HighValue Realty Corp,Kolkata,Success
+TXN001462,ACC0002,2026-12-18,13:15:00,Credit,472621.18,IMPS,HighValue Realty Corp,Bengaluru,Success
+TXN001463,ACC0005,2026-12-20,14:00:10,Debit,5151.67,UPI,MakeMyTrip Travel,Mumbai,Success
+TXN001464,ACC0005,2026-12-20,14:02:10,Debit,4325.74,UPI,Urban Company,Mumbai,Success
+TXN001465,ACC0005,2026-12-20,14:04:10,Debit,2438.89,UPI,Starbucks India,Mumbai,Success
+TXN001466,ACC0005,2026-12-20,14:06:10,Debit,7328.27,UPI,MedPlus Health,Mumbai,Success
+TXN001467,ACC0005,2026-12-20,14:08:10,Debit,2106.55,UPI,HPCL Petrol Pump,Mumbai,Success
+TXN001468,ACC0005,2026-12-20,14:10:10,Debit,6668.11,UPI,Starbucks India,Mumbai,Success
+TXN001469,ACC0005,2026-12-20,14:12:10,Debit,3640.24,UPI,Amazon India,Mumbai,Success
+TXN001470,ACC0005,2026-12-20,14:14:10,Debit,5172.47,UPI,Airtel Broadband,Mumbai,Success
+TXN001471,ACC0005,2026-12-20,14:16:10,Debit,8269.10,UPI,MakeMyTrip Travel,Mumbai,Success
+TXN001472,ACC0005,2026-12-20,14:18:10,Debit,1661.14,UPI,DMart Retail,Mumbai,Success
+TXN001473,ACC0005,2026-12-20,14:20:10,Debit,5831.86,UPI,Cafe Coffee Day,Mumbai,Success
+TXN001474,ACC0005,2026-12-20,14:22:10,Debit,1606.40,UPI,Westside Apparel,Mumbai,Success
+TXN001475,ACC0005,2026-12-20,14:24:10,Debit,1587.05,UPI,Flipkart Marketplace,Mumbai,Success
+TXN001476,ACC0005,2026-12-20,14:26:10,Debit,5132.28,UPI,Blue Dart Courier,Mumbai,Success
+TXN001477,ACC0005,2026-12-20,14:28:10,Debit,5173.28,UPI,Indian Oil Fuel,Mumbai,Success
+TXN001478,ACC0005,2026-12-20,14:30:10,Debit,8667.90,UPI,Metro Cash & Carry,Mumbai,Success
+TXN001479,ACC0005,2026-12-20,14:32:10,Debit,6563.66,UPI,Westside Apparel,Mumbai,Success
+TXN001480,ACC0005,2026-12-20,14:34:10,Debit,2019.63,UPI,Westside Apparel,Mumbai,Success
+TXN001481,ACC0005,2026-12-20,14:36:10,Debit,3553.58,UPI,Metro Cash & Carry,Mumbai,Success
+TXN001482,ACC0005,2026-12-20,14:38:10,Debit,6071.19,UPI,DMart Retail,Mumbai,Success
+TXN001483,ACC0005,2026-12-20,14:40:10,Debit,7364.31,UPI,Starbucks India,Mumbai,Success
+TXN001484,ACC0005,2026-12-20,14:42:10,Debit,1781.59,UPI,HPCL Petrol Pump,Mumbai,Success
+TXN001485,ACC0005,2026-12-20,14:44:10,Debit,7577.66,UPI,Flipkart Marketplace,Mumbai,Success
+TXN001486,ACC0005,2026-12-20,14:46:10,Debit,3420.38,UPI,BigBasket Online,Mumbai,Success
+TXN001487,ACC0005,2026-12-20,14:48:10,Debit,8617.60,UPI,Swiggy Foods,Mumbai,Success
+TXN001488,ACC0008,2026-12-21,11:00:00,Debit,14500.00,Card,Mumbai Airport Duty Free,Mumbai,Success
+TXN001489,ACC0008,2026-12-21,11:12:00,Debit,18200.00,Card,Delhi CP Electronics,New Delhi,Success
+TXN001490,ACC0010,2026-12-21,16:00:20,Debit,48500.00,IMPS,Online Jewellers Ltd,Hyderabad,Failed
+TXN001491,ACC0010,2026-12-21,16:03:20,Debit,48500.00,IMPS,Online Jewellers Ltd,Hyderabad,Failed
+TXN001492,ACC0010,2026-12-21,16:06:20,Debit,48500.00,IMPS,Online Jewellers Ltd,Hyderabad,Failed
+TXN001493,ACC0010,2026-12-21,16:09:20,Debit,48500.00,IMPS,Online Jewellers Ltd,Hyderabad,Success
+TXN001494,ACC0156,2026-12-19,09:00:00,Debit,3614.65,ATM,Apollo Pharmacy,Kolkata,Failed
+TXN001495,ACC0157,2026-12-19,10:03:00,Debit,38020.66,UPI,IRCTC Railways,Lucknow,Success
+TXN001496,ACC0158,2026-12-19,11:06:00,Debit,16002.99,Card,Reliance Fresh,Lucknow,Success
+TXN001497,ACC0159,2026-12-19,12:09:00,Debit,16849.51,UPI,Tata Power Utility,Kochi,Failed
+TXN001498,ACC0160,2026-12-19,13:12:00,Debit,41467.04,Card,Reliance Fresh,Pune,Success
+TXN001499,ACC0161,2026-12-19,14:15:00,Debit,31916.11,Card,Cafe Coffee Day,Kolkata,Success
+TXN001500,ACC0162,2026-12-19,15:18:00,Debit,29682.32,UPI,BookMyShow Events,Mumbai,Failed
+TXN001501,ACC0163,2026-12-19,16:21:00,Debit,4081.46,UPI,Starbucks India,Kolkata,Success
+TXN001502,ACC0164,2026-12-19,17:24:00,Debit,31548.24,Card,Flipkart Marketplace,Kochi,Success
+TXN001503,ACC0165,2026-12-19,18:27:00,Debit,33143.88,ATM,Swiggy Foods,New Delhi,Failed
+TXN001504,ACC0166,2026-12-19,09:30:00,Debit,7240.98,Card,Blue Dart Courier,Chennai,Success
+TXN001505,ACC0167,2026-12-19,10:33:00,Debit,29861.60,ATM,MakeMyTrip Travel,Jaipur,Success
+TXN001506,ACC0168,2026-12-19,11:36:00,Debit,13655.04,UPI,HPCL Petrol Pump,Kochi,Failed
+TXN001507,ACC0169,2026-12-19,12:39:00,Debit,40244.25,UPI,Amazon India,New Delhi,Success
+TXN001508,ACC0170,2026-12-19,13:42:00,Debit,16705.15,Card,IRCTC Railways,Chennai,Success
+TXN001509,ACC0171,2026-12-19,14:45:00,Debit,36367.02,ATM,Flipkart Marketplace,Mumbai,Failed
+TXN001510,ACC0172,2026-12-19,15:48:00,Debit,10867.07,Card,Zomato Dining,Lucknow,Success
+TXN001511,ACC0173,2026-12-19,16:51:00,Debit,6514.38,Card,Starbucks India,Pune,Success
+TXN000011,ACC0024,09-10-2026,06:15 PM,Debit,1206.02,Card,BookMyShow Events,Pune,Success
+TXN000011,ACC0024,09-10-2026,06:15 PM,Debit,1206.02,Card,BookMyShow Events,Pune,Success
+TXN000026,ACC0108,28/11/2026,19:49,Credit,17801.11,IMPS,Reliance Fresh,Kochi,Success
+TXN000051,ACC0080,23-10-2026,05:22 PM,Debit,23517.18,Card,MedPlus Health,Kochi,Success
+TXN000076,ACC0031,13-Dec-2026,08:29:15 AM,Debit,26181.41,ATM,Amazon India,Mumbai,Success
+TXN000101,ACC0023,2026-10-16,08:31:36,Credit,24375.70,UPI,Croma Electronics,Hyderabad,Success
+TXN000126,ACC0102,18/12/2026,15:08,Credit,16792.89,ATM,MakeMyTrip Travel,Mumbai,Success
+TXN000151,ACC0126,20-12-2026,10:32 PM,Credit,99999.00,NEFT,Tata Power Utility,New Delhi,Success
+TXN000176,ACC0020,06-Nov-2026,09:37:53 PM,Credit,13315.65,ATM,BigBasket Online,New Delhi,Failed
+TXN000201,ACC0009,2026-11-15,14:29:50,Credit,17127.05,NEFT,Conflicting Merchant,Jaipur,Success
+TXN001512,ACC0081,16/12/2026,07:43,Debit,18042.81,Card,Indian Oil Fuel,Bengaluru,Success
+TXN001513,ACC0042,04-12-2026,06:39 AM,Debit,29469.53,IMPS,MakeMyTrip Travel,Hyderabad,Success
+TXN001514,ACC0045,18-Dec-2026,06:58:27 AM,Debit,15537.25,ATM,Indian Oil Fuel,Bengaluru,Pending
+TXN001515,ACC0144,2026-10-03,22:53:25,Credit,10334.63,UPI,Apollo Pharmacy,New Delhi,Success
+TXN001516,ACC9901,2026-12-21,10:01:00,Debit,1200.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001517,ACC9902,2026-12-21,10:02:00,Debit,2400.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001518,ACC9903,2026-12-21,10:03:00,Debit,3600.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001519,ACC9904,2026-12-21,10:04:00,Debit,4800.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001520,ACC9905,2026-12-21,10:05:00,Debit,6000.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001521,ACC9906,2026-12-21,10:06:00,Debit,7200.00,UPI,Unknown Switch Merchant,Mumbai,Success
+TXN001522,,2026-12-21,11:00:00,Credit,5500.00,NEFT,Unmapped Remitter,Pune,Pending
+TXN001523,,2026-12-21,11:01:00,Credit,5500.00,NEFT,Unmapped Remitter,Pune,Pending
+TXN001524,,2026-12-21,11:02:00,Credit,5500.00,NEFT,Unmapped Remitter,Pune,Pending
+TXN001525,ACC0001,2026-12-20,13:15:00,Credit,-2955.71,Card,Amazon India Refund,Mumbai,Success
+TXN001526,ACC0019,2026-12-20,13:15:00,Credit,-1328.40,Card,Flipkart Order Reversal,Hyderabad,Success
+TXN001527,ACC0001,2026-12-20,13:15:00,Credit,-1406.18,Card,Metro Card Cashback,Hyderabad,Success
+TXN001528,ACC0002,2026-12-20,13:15:00,Credit,-4157.73,Card,Swiggy Cancelled Return,Pune,Success
+TXN001529,ACC0009,2026-12-20,13:15:00,Credit,-1564.78,Card,HDFC Chargeback Reversed,Jaipur,Success
+TXN001530,ACC0004,2026-12-20,13:15:00,Credit,-1908.34,Card,Airline Ticket Refund,Ahmedabad,Success
+TXN001531,ACC0006,2026-12-20,15:20:00,Debit,-2192.45,UPI,Local Kirana Store,New Delhi,Success
+TXN001532,ACC0008,2026-12-20,15:20:00,Debit,-923.02,UPI,City Fuel Station,New Delhi,Success
+TXN001533,ACC0018,2026-12-20,15:20:00,Debit,-2846.35,UPI,Corner Medicals,New Delhi,Success
+TXN001534,ACC0007,2026-12-20,15:20:00,Debit,-1847.55,UPI,Fast Food Hub,Bengaluru,Success
+TXN001535,ACC0005,2026-12-20,15:20:00,Debit,-1482.96,UPI,Roadside Hardware,Jaipur,Success
+TXN001536,ACC0001,2026-12-20,12:00:00,Debit,0.00,UPI,Verification Ping,Bengaluru,Success
+TXN001537,ACC0002,2026-12-20,12:00:00,Debit,0.00,UPI,Verification Ping,Bengaluru,Success
+TXN001538,ACC0003,2026-12-20,12:00:00,Debit,0.00,UPI,Verification Ping,Bengaluru,Success
+TXN001539,ACC0004,2026-12-20,12:00:00,Debit,0.00,UPI,Verification Ping,Bengaluru,Success
+TXN001540,ACC0001,2026-12-21,10:30:00,TRANSFER,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001541,ACC0001,2026-12-21,10:30:00,SWAP,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001542,ACC0001,2026-12-21,10:30:00,UNKNOWN_TYPE,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001543,ACC0001,2026-12-21,10:30:00,Debit,1250.00,CRYPTO,Test Merchant,Mumbai,Success
+TXN001544,ACC0001,2026-12-21,10:30:00,Debit,1250.00,CHEQUE_OLD,Test Merchant,Mumbai,Success
+TXN001545,ACC0001,2026-12-21,10:30:00,Debit,1250.00,WIRE_INTL,Test Merchant,Mumbai,Success
+TXN001546,ACC0001,2026-12-21,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,MAYBE
+TXN001547,ACC0001,2026-12-21,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,TIMEOUT_ERR
+TXN001548,ACC0001,2026-12-21,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,PARTIAL
+TXN001549,ACC0001,31/02/2026,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001550,ACC0001,99-99-2026,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001551,ACC0001,BAD_DATE,10:30:00,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001552,ACC0001,2026-12-21,25:61:00,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001553,ACC0001,2026-12-21,99:00,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001554,ACC0001,2026-12-21,BAD_TIME,Debit,1250.00,UPI,Test Merchant,Mumbai,Success
+TXN001555,ACC0001,2026-12-21,10:30:00,Debit,ABC,UPI,Test Merchant,Mumbai,Success
+TXN001556,ACC0001,2026-12-21,10:30:00,Debit,12..50,UPI,Test Merchant,Mumbai,Success
+TXN001557,ACC0001,2026-12-21,10:30:00,Debit,ERR,UPI,Test Merchant,Mumbai,Success
+TXN001558,ACC0002,2026-12-21,,Debit,2200.00,Card,Mall Retail,Chennai,Success
+TXN001559,ACC0002,2026-12-21,11:45:00,Debit,,Card,Mall Retail,Chennai,Success
+TXN001560,ACC0002,2026-12-21,11:45:00,Debit,2200.00,,Mall Retail,Chennai,Success
+TXN001561,ACC0002,2026-12-21,11:45:00,Debit,2200.00,Card,Mall Retail,Chennai,
+,ACC0003,2026-12-21,12:15:00,Debit,800.00,ATM,ATM Cash,Kochi,Success
+,ACC0003,2026-12-21,12:15:00,Debit,800.00,ATM,ATM Cash,Kochi,Success
+TXN001562,ACC0004,2026-12-21,14:00:00,Debit,650.00,UPI,,Pune,Success
+TXN001563,ACC0004,2026-12-21,14:01:00,Debit,650.00,UPI,Street Vendor,,Success
+TXN001564,ACC0004,2026-12-21,14:02:00,Debit,650.00,UPI,,Pune,Success
+TXN001565,ACC0004,2026-12-21,14:03:00,Debit,650.00,UPI,Street Vendor,,Success
+TXN001566,ACC0004,2026-12-21,14:04:00,Debit,650.00,UPI,,Pune,Success

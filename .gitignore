@@ -16,12 +16,13 @@ env/
 .coverage
 htmlcov/
 
-# Logs
-logs/*.log
+# Logs (tracking logs/etl_pipeline.log per explicit user request for hackathon demo)
+# logs/*.log
 
-# Raw banking data (protect sensitive raw data from accidental commits)
-data/raw/*.csv
-!data/raw/.gitkeep
+# Raw banking data (ONLY synthetic demo datasets are committed here per user request;
+# re-enable this rule before storing any real/sensitive banking data)
+# data/raw/*.csv
+# !data/raw/.gitkeep
 
 # Processed / local temp outputs (uncomment if team chooses not to track CSV outputs)
 # data/processed/*.csv

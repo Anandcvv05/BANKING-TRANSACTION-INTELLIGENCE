@@ -123,7 +123,7 @@ To scale beyond hackathon dataset sizes:
 |---|---|
 | Duplicate `transaction_id`s could represent retries OR conflicting corrupt entries | Compare normalized attribute signatures to split exact duplicates, conflicting IDs, and distinct-ID repeated events. |
 | Negative amounts could be refunds/reversals OR entry errors | Inspect reversal keywords across merchant/type/status/description fields to keep reversal candidates flagged for review while quarantining ambiguous negatives. |
-| Real raw CSV files were not present in the initial GitHub repo | Pipeline validates file existence explicitly and fails fast with clear errors. Per user request, deterministic synthetic hackathon-aligned datasets were generated in `data/raw/` (gitignored) matching the Day 02 Data Pack schema and embedding all incident scenarios; official bank/hackathon CSVs can replace them at any time. |
+| Real raw CSV files were not present in the initial GitHub repo | Pipeline validates file existence explicitly and fails fast with clear errors. Per user request, deterministic synthetic hackathon-aligned datasets were generated in `data/raw/` matching the Day 02 Data Pack schema and embedding all incident scenarios; official bank/hackathon CSVs can replace them at any time. |
 
 ## 9. Actual Execution & Verification Results
 

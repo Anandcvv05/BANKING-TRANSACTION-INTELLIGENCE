@@ -10,7 +10,7 @@
   - `data/raw/branches.csv`
   - `data/raw/transactions.csv`
 
-> **Status Note:** Because the initial GitHub repository contained only `README.md`, deterministic synthetic hackathon-aligned CSV datasets were generated in `data/raw/` (gitignored) per user request and processed end-to-end. Replace those files in `data/raw/` with official datasets anytime and rerun the pipeline.
+> **Status Note:** Because the initial GitHub repository contained only `README.md`, deterministic synthetic hackathon-aligned CSV datasets were generated in `data/raw/` per user request and processed end-to-end. Replace those files in `data/raw/` with official datasets anytime and rerun the pipeline.
 
 ## 2. Installation
 
