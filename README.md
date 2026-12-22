@@ -34,6 +34,17 @@ A private bank observed a surge in unusual transaction activities across custome
 
 ## 3. End-to-End Architecture
 
+```mermaid
+flowchart TD
+    A["Raw CSVs (data/raw/)"] --> B["Member 1: Python ETL & Data Quality (python/etl_pipeline.py)"]
+    B --> C["Cleaned CSVs (datasets/cleaned/ & data/processed/) + DQ Reports"]
+    C --> D["Member 2: MySQL Banking_Transaction_System (4 Tables, Indexes, 15 SQL Queries)"]
+    C --> E["Member 3: Suspicious Activity Detection Engine (Rules R01–R07, Risk Scoring)"]
+    C --> F["Member 4: Power BI Monitoring Dashboard (2 Pages, 7 DAX Measures, 4 Slicers)"]
+    D --> F
+    E --> F
+```
+
 ```text
 Raw CSVs (data/raw/)
    │
