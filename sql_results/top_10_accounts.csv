@@ -1,0 +1,11 @@
+activity_rank,account_id,customer_id,customer_name,branch_name,account_type,account_status,total_transactions,total_debit_amount,total_credit_amount,net_transaction_amount,failed_transactions
+1,ACC0005,CUST0005,Reyansh Tiwari,Andheri West,Savings,Active,34,411068.98,38203.33,449272.31,0
+2,ACC0010,CUST0010,Arnav Yadav,Pune Camp,Savings,Active,24,324647.89,714124.61,1038772.50,8
+3,ACC0031,CUST0031,Karthik Kulkarni,Kolkata Park Street,Savings,Active,23,288346.10,196625.46,484971.56,2
+4,ACC0132,CUST0013,Pranav Sharma,Bengaluru Mg Road,Current,Active,20,187033.82,119080.25,306114.07,2
+5,ACC0099,CUST0099,Nandini Malhotra,Hyderabad Banjara Hills,Current,Active,19,214581.66,90412.59,304994.25,0
+6,ACC0070,CUST0070,Nandini Pillai,Ahmedabad Navrangpura,Savings,Active,16,268032.09,95401.53,363433.62,5
+6,ACC0138,CUST0019,Siddharth Agarwal,Jaipur Malviya Nagar,Current,Active,16,146425.91,161506.73,307932.64,2
+6,ACC0131,CUST0012,Isha Shetty,Kochi Central,Savings,Active,16,126316.91,83887.34,210204.25,1
+7,ACC0004,CUST0004,Bhavna Mishra,Chennai Anna Nagar,Savings,Active,15,67311.90,609931.99,677243.89,0
+7,ACC0100,CUST0100,Sai Deshmukh,Kolkata Park Street,Savings,Active,15,115430.46,193218.74,308649.20,3

@@ -1,0 +1,16 @@
+activity_rank,customer_id,customer_name,city,state,linked_accounts,total_transactions,share_of_all_txns_pct,failed_transactions,total_debit_amount,total_credit_amount,gross_transaction_volume
+1,CUST0005,Reyansh Tiwari,Mumbai,Maharashtra,2,47,3.09,0,582555.67,129446.61,712002.28
+2,CUST0010,Arnav Yadav,Mumbai,Maharashtra,2,32,2.10,8,410113.87,750956.82,1161070.69
+3,CUST0013,Pranav Sharma,Mumbai,Maharashtra,2,30,1.97,2,288509.01,195317.09,483826.10
+4,CUST0012,Isha Shetty,Kolkata,West Bengal,2,26,1.71,4,247850.22,146889.98,394740.20
+5,CUST0002,Shreya Kapoor,Kolkata,West Bengal,2,24,1.58,2,269733.44,1380805.52,1658854.42
+6,CUST0004,Bhavna Mishra,Pune,Maharashtra,2,24,1.58,1,186590.54,670478.24,860885.46
+7,CUST0006,Gayatri Reddy,Mumbai,Maharashtra,2,24,1.58,3,260594.13,477819.13,738413.26
+8,CUST0008,Sai Patel,Jaipur,Rajasthan,2,23,1.51,4,322050.62,716931.93,1038982.55
+9,CUST0031,Karthik Kulkarni,Jaipur,Rajasthan,1,23,1.51,2,288346.10,196625.46,484971.56
+10,CUST0019,Siddharth Agarwal,Bengaluru,Karnataka,2,23,1.51,2,233511.17,204646.64,440814.61
+11,CUST0023,Divya Gupta,Bengaluru,Karnataka,2,23,1.51,2,196056.66,230039.01,426095.67
+12,CUST0027,Vihaan Patel,Jaipur,Rajasthan,2,23,1.51,2,269797.39,99799.55,369596.94
+13,CUST0003,Sai Pillai,Jaipur,Rajasthan,2,22,1.44,1,541139.24,117949.45,659088.69
+14,CUST0025,Ananya Mehta,Bengaluru,Karnataka,2,22,1.44,2,161079.63,178572.12,339651.75
+15,CUST0007,Shreya Tiwari,Lucknow,Uttar Pradesh,2,21,1.38,1,907899.93,122224.51,1030124.44

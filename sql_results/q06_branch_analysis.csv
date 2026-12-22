@@ -1,0 +1,12 @@
+branch_id,branch_name,city,state,branch_manager,total_accounts,active_accounts,total_transactions,success_count,failed_count,pending_count,total_debit_amount,total_credit_amount,gross_transaction_volume,branch_activity_rank
+BR007,Kochi Central,Kochi,Kerala,Meera Menon,20,19,194,176,11,7,2067195.90,1200605.27,3267801.17,1
+BR009,Kolkata Park Street,Kolkata,West Bengal,Debashish Sen,22,18,181,159,12,10,3581746.65,1413234.52,5003704.95,2
+BR005,Chennai Anna Nagar,Chennai,Tamil Nadu,Lakshmi Narayanan,18,16,169,138,20,11,2480794.75,2187415.94,4674684.17,3
+BR002,Andheri West,Mumbai,Maharashtra,Sunita Kulkarni,17,15,149,131,11,7,1936685.55,633096.30,2569781.85,4
+BR011,Jaipur Malviya Nagar,Jaipur,Rajasthan,Rekha Choudhary,15,14,148,126,14,8,1742263.21,2155038.24,3905616.91,5
+BR008,New Delhi Connaught Place,New Delhi,Delhi,Arvind Khanna,18,14,142,123,12,7,1905880.50,676114.00,2581994.50,6
+BR001,Mumbai Main,Mumbai,Maharashtra,Rakesh Verma,17,15,131,116,8,7,2235526.49,478418.77,2717074.82,7
+BR004,Bengaluru Mg Road,Bengaluru,Karnataka,Srinivas Rao,15,13,131,120,8,3,1572413.18,730383.97,2302797.15,7
+BR006,Hyderabad Banjara Hills,Hyderabad,Telangana,Venkat Reddy,15,12,106,91,10,5,1100627.06,696974.52,1797601.58,8
+BR010,Ahmedabad Navrangpura,Ahmedabad,Gujarat,Hitesh Patel,13,12,103,87,12,4,1222195.59,730703.02,1952898.61,9
+BR003,Pune Camp,Pune,Maharashtra,Mahesh Deshmukh,9,7,69,54,13,2,754335.56,1003310.21,1757645.77,10

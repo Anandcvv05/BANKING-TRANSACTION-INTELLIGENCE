@@ -1,0 +1,71 @@
+{
+  "verified_at_utc": "2026-12-22 05:12:59 UTC",
+  "database": "Banking_Transaction_System",
+  "summary": {
+    "passed": 12,
+    "failed": 0,
+    "total": 12
+  },
+  "checks": [
+    {
+      "check": "Database Connection",
+      "status": "PASS",
+      "details": "Connected to banking_transaction_system on MySQL 8.0.46 as root@localhost"
+    },
+    {
+      "check": "Core & Support Tables Exist",
+      "status": "PASS",
+      "details": "Core OK=['Customers', 'Branches', 'Accounts', 'Transactions'], Support OK=['load_rejected_records', 'load_audit_log']"
+    },
+    {
+      "check": "Integration View Exists",
+      "status": "PASS",
+      "details": "vw_transaction_investigation present"
+    },
+    {
+      "check": "Primary Keys Configured",
+      "status": "PASS",
+      "details": "Detected PKs: {'accounts': 'account_id', 'branches': 'branch_id', 'customers': 'customer_id', 'load_audit_log': 'log_id', 'load_rejected_records': 'rejection_id', 'transactions': 'transaction_id'}"
+    },
+    {
+      "check": "Foreign Keys & Zero Orphans",
+      "status": "PASS",
+      "details": "FKs=['accounts.branch_name->branches.branch_name', 'accounts.customer_id->customers.customer_id', 'transactions.account_id->accounts.account_id']; orphans(acc->cust=0, acc->br=0, txn->acc=0)"
+    },
+    {
+      "check": "CHECK Constraints Defined",
+      "status": "PASS",
+      "details": "6 CHECK constraints: ['chk_accounts_status', 'chk_accounts_type', 'chk_txn_amount_nonzero', 'chk_txn_mode', 'chk_txn_status', 'chk_txn_type']"
+    },
+    {
+      "check": "Duplicate transaction_id Blocked",
+      "status": "PASS",
+      "details": "PK rejected duplicate insert for TXN000001"
+    },
+    {
+      "check": "Record Count Reconciliation",
+      "status": "PASS",
+      "details": "Customers: db=119, csv=119, rej_log=0; Branches: db=11, csv=11, rej_log=0; Accounts: db=179, csv=179, rej_log=0; Transactions: db=1523, csv=1523, rej_log=0"
+    },
+    {
+      "check": "SQL Investigation Queries (Q01-Q15)",
+      "status": "PASS",
+      "details": "All 15 queries executed successfully"
+    },
+    {
+      "check": "Member 3 Integration View Verification",
+      "status": "PASS",
+      "details": "rows=1523/1523, null_account_status=0, missing_cols=[]"
+    },
+    {
+      "check": "CHECK Constraint Enforcement",
+      "status": "PASS",
+      "details": "MySQL rejected invalid transaction_type (errno 3819)"
+    },
+    {
+      "check": "Member 3 Read-Only Access",
+      "status": "PASS",
+      "details": "User bti_detector_ro read 1523 rows from view; DELETE denied=True"
+    }
+  ]
+}

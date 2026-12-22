@@ -1,0 +1,12 @@
+metric,value
+total_customers,119
+total_branches,11
+total_accounts,179
+total_transactions,1523
+successful_transactions,1321
+failed_transactions,131
+pending_transactions,71
+total_debit_amount,20599664.44
+total_credit_amount,11905294.76
+reversal_credit_adjustments,-13321.14
+accounts_without_transactions,14

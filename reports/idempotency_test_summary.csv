@@ -1,0 +1,5 @@
+run_id,dataset_name,source_record_count,inserted_records,rejected_records,duplicate_records,already_loaded_records,loading_status
+LOAD_20261222_051241_6a2214,customers,119,0,0,119,119,SKIPPED_ALREADY_LOADED
+LOAD_20261222_051241_6a2214,branches,11,0,0,11,11,SKIPPED_ALREADY_LOADED
+LOAD_20261222_051241_6a2214,accounts,179,0,0,179,179,SKIPPED_ALREADY_LOADED
+LOAD_20261222_051241_6a2214,transactions,1523,0,0,1523,1523,SKIPPED_ALREADY_LOADED

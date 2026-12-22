@@ -1,0 +1,5 @@
+run_id,dataset_name,source_record_count,inserted_records,rejected_records,duplicate_records,already_loaded_records,loading_status
+LOAD_20261222_051204_c585f8,customers,119,119,0,0,0,SUCCESS
+LOAD_20261222_051204_c585f8,branches,11,11,0,0,0,SUCCESS
+LOAD_20261222_051204_c585f8,accounts,179,179,0,0,0,SUCCESS
+LOAD_20261222_051204_c585f8,transactions,1523,1523,0,0,0,SUCCESS

@@ -1,0 +1,120 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+CUST0001,Aditi Krishnan,aditi.krishnan1@bankmail.in,7330851025,Bengaluru,Karnataka,2022-07-15
+CUST0002,Shreya Kapoor,shreya.kapoor2@bankmail.in,7512575752,Kolkata,West Bengal,2022-11-17
+CUST0003,Sai Pillai,sai.pillai3@bankmail.in,8981378484,Jaipur,Rajasthan,2022-12-13
+CUST0004,Bhavna Mishra,bhavna.mishra4@bankmail.in,8347930810,Pune,Maharashtra,2025-09-18
+CUST0005,Reyansh Tiwari,reyansh.tiwari5@bankmail.in,+919347103709,Mumbai,Maharashtra,2024-06-07
+CUST0006,Gayatri Reddy,gayatri.reddy6@bankmail.in,7910351743,Mumbai,Maharashtra,2022-11-26
+CUST0007,Shreya Tiwari,shreya.tiwari7@bankmail.in,8898118484,Lucknow,Uttar Pradesh,2023-10-24
+CUST0008,Sai Patel,sai.patel8@bankmail.in,7924981013,Jaipur,Rajasthan,2022-03-12
+CUST0009,Aarav Verma,aarav.verma9@bankmail.in,9709415990,Mumbai,Maharashtra,2024-11-06
+CUST0010,Arnav Yadav,arnav.yadav10@bankmail.in,+917605351113,Mumbai,Maharashtra,2025-02-26
+CUST0011,Neha Pillai,neha.pillai11@bankmail.in,8315299783,Lucknow,Uttar Pradesh,2023-04-22
+CUST0012,Isha Shetty,isha.shetty12@bankmail.in,9135129789,Kolkata,West Bengal,2022-04-09
+CUST0013,Pranav Sharma,pranav.sharma13@bankmail.in,7422724471,Mumbai,Maharashtra,2024-11-25
+CUST0014,Siddharth Kapoor,siddharth.kapoor14@bankmail.in,7892799500,New Delhi,Delhi,2025-08-27
+CUST0015,Divya Nair,divya.nair15@bankmail.in,+919639649388,Lucknow,Uttar Pradesh,2022-07-12
+CUST0016,Vivaan Malhotra,vivaan.malhotra16@bankmail.in,8526420003,Mumbai,Maharashtra,2024-07-19
+CUST0017,Karthik Patel,karthik.patel17@bankmail.in,8516627129,Kochi,Kerala,2025-05-16
+CUST0018,Reyansh Rao,reyansh.rao18@bankmail.in,8196585833,Jaipur,Rajasthan,2022-02-07
+CUST0019,Siddharth Agarwal,siddharth.agarwal19@bankmail.in,8247216616,Bengaluru,Karnataka,2022-01-27
+CUST0020,Suresh Banerjee,suresh.banerjee20@bankmail.in,+919972237218,Bengaluru,Karnataka,2024-11-08
+CUST0021,Rohan Iyer,rohan.iyer21@bankmail.in,8196180512,Bengaluru,Karnataka,2024-03-23
+CUST0022,Deepak Singh,deepak.singh22@bankmail.in,8832949507,Hyderabad,Telangana,2023-07-25
+CUST0023,Divya Gupta,divya.gupta23@bankmail.in,7764705947,Bengaluru,Karnataka,2023-07-27
+CUST0024,Rahul Singh,rahul.singh24@bankmail.in,8976439419,Mumbai,Maharashtra,2024-06-07
+CUST0025,Ananya Mehta,ananya.mehta25@bankmail.in,+919396175688,Bengaluru,Karnataka,2024-01-02
+CUST0026,Arjun Patel,arjun.patel26@bankmail.in,9561701777,Lucknow,Uttar Pradesh,2023-10-20
+CUST0027,Vihaan Patel,vihaan.patel27@bankmail.in,9322812172,Jaipur,Rajasthan,2025-03-20
+CUST0028,Nandini Shah,nandini.shah28@bankmail.in,9455699962,Bengaluru,Karnataka,2023-01-28
+CUST0029,Lakshmi Rao,lakshmi.rao29@bankmail.in,9953880414,Kolkata,West Bengal,2025-04-02
+CUST0030,Aishwarya Yadav,aishwarya.yadav30@bankmail.in,+918703480452,Hyderabad,Telangana,2025-03-14
+CUST0031,Karthik Kulkarni,karthik.kulkarni31@bankmail.in,9317138974,Jaipur,Rajasthan,2023-07-12
+CUST0032,Isha Reddy,isha.reddy32@bankmail.in,7438041265,Mumbai,Maharashtra,2023-11-03
+CUST0033,Rohan Verma,rohan.verma33@bankmail.in,8623374979,Mumbai,Maharashtra,2023-01-23
+CUST0034,Vikram Tiwari,vikram.tiwari34@bankmail.in,7803233184,Mumbai,Maharashtra,2023-01-31
+CUST0035,Arjun Bhat,arjun.bhat35@bankmail.in,+917606458060,Mumbai,Maharashtra,2025-04-07
+CUST0036,Aditi Shetty,aditi.shetty36@bankmail.in,9268278857,Chennai,Tamil Nadu,2022-09-03
+CUST0037,Rahul Mehta,rahul.mehta37@bankmail.in,7583381938,New Delhi,Delhi,2024-03-24
+CUST0038,Aarav Mishra,aarav.mishra38@bankmail.in,7938647918,Kochi,Kerala,2023-09-27
+CUST0039,Arjun Mukherjee,arjun.mukherjee39@bankmail.in,8484138335,Lucknow,Uttar Pradesh,2022-03-15
+CUST0040,Rahul Malhotra,rahul.malhotra40@bankmail.in,+917993740621,Hyderabad,Telangana,2024-10-02
+CUST0041,Rohan Kapoor,rohan.kapoor41@bankmail.in,8615877296,New Delhi,Delhi,2024-02-19
+CUST0042,Ananya Shetty,ananya.shetty42@bankmail.in,8435880752,Lucknow,Uttar Pradesh,2022-05-19
+CUST0043,Rajesh Menon,rajesh.menon43@bankmail.in,8563997551,Chennai,Tamil Nadu,2024-08-10
+CUST0044,Ananya Tiwari,ananya.tiwari44@bankmail.in,9976244115,Jaipur,Rajasthan,2022-12-12
+CUST0045,Isha Subramanian,isha.subramanian45@bankmail.in,+917615547798,Kochi,Kerala,2024-09-27
+CUST0046,Rahul Subramanian,rahul.subramanian46@bankmail.in,8893195499,Kochi,Kerala,2024-05-26
+CUST0047,Ritu Yadav,ritu.yadav47@bankmail.in,7969102843,Kolkata,West Bengal,2023-07-01
+CUST0048,Anand Malhotra,anand.malhotra48@bankmail.in,7417235426,Kolkata,West Bengal,2022-04-01
+CUST0049,Swati Tiwari,swati.tiwari49@bankmail.in,7868916809,Ahmedabad,Gujarat,2023-07-12
+CUST0050,Diya Joshi,diya.joshi50@bankmail.in,+917865430757,New Delhi,Delhi,2025-09-02
+CUST0051,Neha Patel,neha.patel51@bankmail.in,8497277627,Mumbai,Maharashtra,2023-11-25
+CUST0052,Aarav Chatterjee,aarav.chatterjee52@bankmail.in,7995159476,Mumbai,Maharashtra,2023-06-04
+CUST0053,Isha Deshmukh,isha.deshmukh53@bankmail.in,9333023698,Mumbai,Maharashtra,2024-01-19
+CUST0054,Deepak Bhat,deepak.bhat54@bankmail.in,7418546170,Kolkata,West Bengal,2024-01-31
+CUST0055,Ritu Iyer,ritu.iyer55@bankmail.in,+918342048233,New Delhi,Delhi,2022-05-18
+CUST0056,Reyansh Chatterjee,reyansh.chatterjee56@bankmail.in,9676052122,Hyderabad,Telangana,2025-04-09
+CUST0057,Ananya Mehta,ananya.mehta57@bankmail.in,9954655257,Lucknow,Uttar Pradesh,2025-07-12
+CUST0058,Nandini Gupta,nandini.gupta58@bankmail.in,7700695763,Bengaluru,Karnataka,2025-04-22
+CUST0059,Ananya Patel,ananya.patel59@bankmail.in,7275396061,Chennai,Tamil Nadu,2024-09-07
+CUST0060,Suresh Chatterjee,suresh.chatterjee60@bankmail.in,+917217563890,New Delhi,Delhi,2022-04-22
+CUST0061,Aditi Reddy,aditi.reddy61@bankmail.in,8984778371,Mumbai,Maharashtra,2023-11-30
+CUST0062,Reyansh Gupta,reyansh.gupta62@bankmail.in,7360572373,Pune,Maharashtra,2023-07-12
+CUST0063,Lakshmi Pandey,lakshmi.pandey63@bankmail.in,8823026745,Mumbai,Maharashtra,2022-09-17
+CUST0064,Suresh Sharma,suresh.sharma64@bankmail.in,9279855091,Lucknow,Uttar Pradesh,2023-06-06
+CUST0065,Tanvi Rao,tanvi.rao65@bankmail.in,+917188082166,Kochi,Kerala,2023-08-30
+CUST0066,Deepak Tiwari,deepak.tiwari66@bankmail.in,8866613147,Bengaluru,Karnataka,2025-08-13
+CUST0067,Isha Kulkarni,isha.kulkarni67@bankmail.in,7365595521,Bengaluru,Karnataka,2022-11-10
+CUST0068,Vihaan Pillai,vihaan.pillai68@bankmail.in,8538065546,Chennai,Tamil Nadu,2023-03-17
+CUST0069,Divya Shah,divya.shah69@bankmail.in,8348337045,Kochi,Kerala,2023-10-24
+CUST0070,Nandini Pillai,nandini.pillai70@bankmail.in,+919259528227,Jaipur,Rajasthan,2023-03-04
+CUST0071,Nandini Joshi,nandini.joshi71@bankmail.in,9805594023,New Delhi,Delhi,2023-05-07
+CUST0072,Arnav Rao,arnav.rao72@bankmail.in,7760253762,Lucknow,Uttar Pradesh,2022-02-11
+CUST0073,Shreya Krishnan,shreya.krishnan73@bankmail.in,7374019350,New Delhi,Delhi,2025-07-04
+CUST0074,Divya Joshi,divya.joshi74@bankmail.in,7435749695,Lucknow,Uttar Pradesh,2022-11-26
+CUST0075,Karthik Malhotra,karthik.malhotra75@bankmail.in,+917609435841,Bengaluru,Karnataka,2025-04-12
+CUST0076,Karthik Kulkarni,karthik.kulkarni76@bankmail.in,8988422924,New Delhi,Delhi,2023-07-14
+CUST0077,Rajesh Joshi,rajesh.joshi77@bankmail.in,9920995072,Bengaluru,Karnataka,2024-11-19
+CUST0078,Lakshmi Mukherjee,lakshmi.mukherjee78@bankmail.in,9155031950,Bengaluru,Karnataka,2024-03-29
+CUST0079,Rajesh Mukherjee,rajesh.mukherjee79@bankmail.in,9477960439,Kolkata,West Bengal,2022-03-25
+CUST0080,Pranav Subramanian,pranav.subramanian80@bankmail.in,+919556453497,Ahmedabad,Gujarat,2022-02-06
+CUST0081,Sneha Joshi,sneha.joshi81@bankmail.in,7408549919,Bengaluru,Karnataka,2022-01-27
+CUST0082,Pooja Menon,pooja.menon82@bankmail.in,8988269148,Lucknow,Uttar Pradesh,2025-05-30
+CUST0083,Vihaan Agarwal,vihaan.agarwal83@bankmail.in,8500890889,New Delhi,Delhi,2022-08-09
+CUST0084,Lakshmi Verma,lakshmi.verma84@bankmail.in,9130846614,Ahmedabad,Gujarat,2023-07-21
+CUST0085,Pooja Mishra,pooja.mishra85@bankmail.in,+917327005777,Ahmedabad,Gujarat,2022-09-20
+CUST0086,Suresh Tiwari,suresh.tiwari86@bankmail.in,7985635624,Ahmedabad,Gujarat,2025-09-19
+CUST0087,Sneha Yadav,sneha.yadav87@bankmail.in,9561769775,Hyderabad,Telangana,2025-03-20
+CUST0088,Divya Tiwari,divya.tiwari88@bankmail.in,9248077826,Pune,Maharashtra,2022-02-15
+CUST0089,Aditya Chatterjee,aditya.chatterjee89@bankmail.in,7111057046,Mumbai,Maharashtra,2025-04-13
+CUST0090,Vikram Pandey,vikram.pandey90@bankmail.in,+918927028926,Hyderabad,Telangana,2024-04-24
+CUST0091,Ritu Iyer,ritu.iyer91@bankmail.in,9790521122,Mumbai,Maharashtra,2023-03-05
+CUST0092,Manoj Kulkarni,manoj.kulkarni92@bankmail.in,7733346218,Lucknow,Uttar Pradesh,2024-06-20
+CUST0093,Rohan Krishnan,rohan.krishnan93@bankmail.in,8878987540,Mumbai,Maharashtra,2024-05-02
+CUST0094,Ritu Yadav,ritu.yadav94@bankmail.in,8422295853,Chennai,Tamil Nadu,2024-07-19
+CUST0095,Meera Pandey,meera.pandey95@bankmail.in,+919603710420,Mumbai,Maharashtra,2023-10-17
+CUST0096,Ananya Verma,ananya.verma96@bankmail.in,8842527775,Lucknow,Uttar Pradesh,2022-10-30
+CUST0097,Vihaan Krishnan,vihaan.krishnan97@bankmail.in,7711850926,Mumbai,Maharashtra,2023-09-17
+CUST0098,Arjun Singh,arjun.singh98@bankmail.in,7687690456,Pune,Maharashtra,2022-09-09
+CUST0099,Nandini Malhotra,nandini.malhotra99@bankmail.in,9289974011,Chennai,Tamil Nadu,2022-01-23
+CUST0100,Sai Deshmukh,sai.deshmukh100@bankmail.in,+919354330134,Mumbai,Maharashtra,2024-07-06
+CUST0101,Tanvi Krishnan,tanvi.krishnan101@bankmail.in,7566488951,Chennai,Tamil Nadu,2022-05-20
+CUST0102,Pooja Yadav,pooja.yadav102@bankmail.in,8773782545,New Delhi,Delhi,2024-06-22
+CUST0103,Rohan Shetty,rohan.shetty103@bankmail.in,9947841987,Mumbai,Maharashtra,2024-04-05
+CUST0104,Kavya Banerjee,kavya.banerjee104@bankmail.in,9637109827,Kolkata,West Bengal,2025-06-15
+CUST0105,Pooja Sharma,pooja.sharma105@bankmail.in,+917462110327,Lucknow,Uttar Pradesh,2022-01-12
+CUST0106,Vikram Agarwal,vikram.agarwal106@bankmail.in,9148636033,Ahmedabad,Gujarat,2022-12-05
+CUST0107,Vivaan Iyer,vivaan.iyer107@bankmail.in,9501637408,Ahmedabad,Gujarat,2022-12-09
+CUST0108,Kavya Mehta,kavya.mehta108@bankmail.in,8257066682,Lucknow,Uttar Pradesh,2022-02-10
+CUST0109,Sneha Deshmukh,sneha.deshmukh109@bankmail.in,7609094692,Hyderabad,Telangana,2023-05-28
+CUST0110,Deepak Pandey,deepak.pandey110@bankmail.in,+917517760957,Bengaluru,Karnataka,2025-09-05
+CUST0111,Arjun Agarwal,arjun.agarwal111@bankmail.in,7778556228,Lucknow,Uttar Pradesh,2025-02-01
+CUST0112,Ritu Subramanian,ritu.subramanian112@bankmail.in,9518382321,New Delhi,Delhi,2024-12-31
+CUST0113,Rahul Shetty,rahul.shetty113@bankmail.in,7464279467,Bengaluru,Karnataka,2023-08-21
+CUST0114,Rohan Singh,rohan.singh114@bankmail.in,7635339600,New Delhi,Delhi,2023-11-06
+CUST0115,Tanvi Singh,tanvi.singh115@bankmail.in,+917472204790,Mumbai,Maharashtra,2022-11-03
+CUST0116,Vikram Rao,vikram.rao116@bankmail.in,7535085490,Kolkata,West Bengal,2025-10-05
+CUST0117,Aishwarya Banerjee,aishwarya.banerjee117@bankmail.in,7578518642,New Delhi,Delhi,2023-01-05
+CUST0118,Deepak Chatterjee,deepak.chatterjee118@bankmail.in,9261165932,Lucknow,Uttar Pradesh,2025-04-28
+CUST0119,Rajesh Kulkarni,rajesh.kulkarni119@bankmail.in,7976983073,Mumbai,Maharashtra,2025-04-01

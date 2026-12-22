@@ -1,0 +1,15 @@
+account_id,customer_id,customer_name,branch_name,account_type,account_status,account_open_date,available_balance
+ACC0153,CUST0034,Vikram Tiwari,Ahmedabad Navrangpura,Current,Active,2022-06-06,318783.97
+ACC0154,CUST0035,Arjun Bhat,Kolkata Park Street,Savings,Active,2022-07-12,267593.59
+ACC0149,CUST0030,Aishwarya Yadav,Andheri West,Savings,Active,2022-09-04,91201.75
+ACC0155,CUST0036,Aditi Shetty,Hyderabad Banjara Hills,Savings,Active,2023-10-07,51788.37
+ACC0174,CUST0055,Ritu Iyer,Pune Camp,Current,Blocked,2023-11-18,50271.79
+ACC0175,CUST0056,Reyansh Chatterjee,Mumbai Main,Savings,Blocked,2024-01-23,170629.78
+ACC0177,CUST0058,Nandini Gupta,Kochi Central,Current,Blocked,2024-04-30,664814.08
+ACC0152,CUST0033,Rohan Verma,Hyderabad Banjara Hills,Savings,Active,2024-12-23,493953.77
+ACC0176,CUST0057,Ananya Mehta,New Delhi Connaught Place,Savings,Blocked,2025-01-08,210921.76
+ACC0150,CUST0031,Karthik Kulkarni,Kolkata Park Street,Current,Active,2025-03-12,6261.51
+ACC0148,CUST0029,Lakshmi Rao,Pune Camp,Savings,Active,2025-04-21,131612.47
+ACC0179,CUST0060,Suresh Chatterjee,Kolkata Park Street,Savings,Blocked,2025-07-07,593534.29
+ACC0178,CUST0059,Ananya Patel,Bengaluru Mg Road,Savings,Blocked,2025-07-29,268211.17
+ACC0151,CUST0032,Isha Reddy,Bengaluru Mg Road,Savings,Active,2025-08-18,132878.33

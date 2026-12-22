@@ -1,0 +1,180 @@
+account_id,customer_id,customer_name,account_type,branch_name,account_status,total_transactions,debit_count,credit_count,success_count,failed_count,pending_count,total_debit_amount,total_credit_amount
+ACC0005,CUST0005,Reyansh Tiwari,Savings,Andheri West,Active,34,32,2,34,0,0,411068.98,38203.33
+ACC0010,CUST0010,Arnav Yadav,Savings,Pune Camp,Active,24,13,11,16,8,0,324647.89,714124.61
+ACC0031,CUST0031,Karthik Kulkarni,Savings,Kolkata Park Street,Active,23,13,10,21,2,0,288346.10,196625.46
+ACC0132,CUST0013,Pranav Sharma,Current,Bengaluru Mg Road,Active,20,14,6,18,2,0,187033.82,119080.25
+ACC0099,CUST0099,Nandini Malhotra,Current,Hyderabad Banjara Hills,Active,19,11,8,18,0,1,214581.66,90412.59
+ACC0070,CUST0070,Nandini Pillai,Savings,Ahmedabad Navrangpura,Active,16,11,5,11,5,0,268032.09,95401.53
+ACC0131,CUST0012,Isha Shetty,Savings,Kochi Central,Active,16,9,7,15,1,0,126316.91,83887.34
+ACC0138,CUST0019,Siddharth Agarwal,Current,Jaipur Malviya Nagar,Active,16,7,9,14,2,0,146425.91,161506.73
+ACC0004,CUST0004,Bhavna Mishra,Savings,Chennai Anna Nagar,Active,15,8,7,14,0,1,67311.90,609931.99
+ACC0100,CUST0100,Sai Deshmukh,Savings,Kolkata Park Street,Active,15,5,10,10,3,2,115430.46,193218.74
+ACC0103,CUST0103,Rohan Shetty,Savings,Andheri West,Active,15,14,1,10,3,2,276454.54,16543.16
+ACC0133,CUST0014,Siddharth Kapoor,Savings,Kochi Central,Active,15,10,5,13,1,1,185326.51,103470.29
+ACC0144,CUST0025,Ananya Mehta,Current,Kochi Central,Active,15,6,9,15,0,0,85179.83,135316.06
+ACC0037,CUST0037,Rahul Mehta,Savings,Jaipur Malviya Nagar,Active,14,10,4,13,1,0,193003.24,62338.63
+ACC0039,CUST0039,Arjun Mukherjee,Current,New Delhi Connaught Place,Active,14,9,5,9,4,1,146072.50,69799.81
+ACC0072,CUST0072,Arnav Rao,Current,Chennai Anna Nagar,Active,14,9,5,12,2,0,166461.35,85639.80
+ACC0104,CUST0104,Kavya Banerjee,Savings,Chennai Anna Nagar,Active,14,11,3,12,2,0,188080.52,39871.87
+ACC0125,CUST0006,Gayatri Reddy,Savings,Bengaluru Mg Road,Active,14,9,5,12,1,1,136443.18,114672.55
+ACC0027,CUST0027,Vihaan Patel,Current,Andheri West,Active,13,7,6,12,1,0,121175.97,80798.96
+ACC0030,CUST0030,Aishwarya Yadav,Current,Mumbai Main,Active,13,13,0,12,0,1,165609.20,0.00
+ACC0045,CUST0045,Isha Subramanian,Current,New Delhi Connaught Place,Active,13,8,5,10,0,3,128902.97,83079.97
+ACC0056,CUST0056,Reyansh Chatterjee,Savings,New Delhi Connaught Place,Active,13,9,4,13,0,0,162643.77,76459.45
+ACC0065,CUST0065,Tanvi Rao,Savings,Ahmedabad Navrangpura,Active,13,10,3,12,1,0,223026.49,66071.38
+ACC0090,CUST0090,Vikram Pandey,Current,New Delhi Connaught Place,Active,13,9,4,10,2,1,126271.17,55286.01
+ACC0107,CUST0107,Vivaan Iyer,Savings,Kolkata Park Street,Active,13,8,5,12,0,1,130145.24,89410.85
+ACC0112,CUST0112,Ritu Subramanian,Savings,Jaipur Malviya Nagar,Active,13,7,6,10,3,0,100670.75,133863.98
+ACC0113,CUST0113,Rahul Shetty,Savings,Jaipur Malviya Nagar,Active,13,10,3,11,1,1,208146.20,90040.58
+ACC0124,CUST0005,Reyansh Tiwari,Savings,Bengaluru Mg Road,Active,13,9,4,13,0,0,171486.69,91243.28
+ACC0001,CUST0001,Aditi Krishnan,Savings,Kolkata Park Street,Active,12,5,7,12,0,0,1535053.33,46708.56
+ACC0002,CUST0002,Shreya Kapoor,Savings,Jaipur Malviya Nagar,Active,12,6,6,10,0,2,136544.07,1326666.06
+ACC0008,CUST0008,Sai Patel,Savings,Chennai Anna Nagar,Active,12,10,2,8,4,0,184934.50,584921.55
+ACC0016,CUST0016,Vivaan Malhotra,Savings,Kolkata Park Street,Active,12,10,2,12,0,0,177386.10,13056.96
+ACC0023,CUST0023,Divya Gupta,Savings,Chennai Anna Nagar,Active,12,6,6,7,1,4,101231.02,76827.31
+ACC0024,CUST0024,Rahul Singh,Current,New Delhi Connaught Place,Active,12,10,2,11,0,1,184351.01,18788.40
+ACC0035,CUST0035,Arjun Bhat,Savings,Chennai Anna Nagar,Active,12,7,5,10,2,0,134737.23,110735.99
+ACC0049,CUST0049,Swati Tiwari,Savings,New Delhi Connaught Place,Active,12,6,6,10,1,1,125148.27,109268.07
+ACC0057,CUST0057,Ananya Mehta,Current,Bengaluru Mg Road,Active,12,11,1,11,0,1,176866.08,23907.16
+ACC0059,CUST0059,Ananya Patel,Savings,Kolkata Park Street,Active,12,10,2,10,2,0,128178.64,61027.79
+ACC0066,CUST0066,Deepak Tiwari,Current,Hyderabad Banjara Hills,Active,12,7,5,11,1,0,139805.43,109395.38
+ACC0092,CUST0092,Manoj Kulkarni,Savings,Kochi Central,Active,12,9,3,11,1,0,160727.02,93635.42
+ACC0101,CUST0101,Tanvi Krishnan,Savings,Mumbai Main,Active,12,8,4,12,0,0,107314.03,65036.62
+ACC0121,CUST0002,Shreya Kapoor,Savings,Hyderabad Banjara Hills,Active,12,8,4,10,2,0,133189.37,54139.46
+ACC0122,CUST0003,Sai Pillai,Savings,Hyderabad Banjara Hills,Active,12,7,5,10,1,1,107493.75,77524.45
+ACC0136,CUST0017,Karthik Patel,Savings,Kochi Central,Active,12,11,1,9,2,1,203218.14,34977.63
+ACC0147,CUST0028,Nandini Shah,Current,New Delhi Connaught Place,Active,12,7,5,11,1,0,102074.55,57717.67
+ACC0007,CUST0007,Shreya Tiwari,Savings,Chennai Anna Nagar,Active,11,6,5,9,1,1,804258.45,87376.42
+ACC0015,CUST0015,Divya Nair,Current,Kolkata Park Street,Active,11,6,5,11,0,0,128856.31,54057.11
+ACC0026,CUST0026,Arjun Patel,Savings,Pune Camp,Active,11,8,3,10,1,0,132623.09,66536.25
+ACC0034,CUST0034,Vikram Tiwari,Savings,Jaipur Malviya Nagar,Active,11,7,4,10,1,0,165639.51,25148.94
+ACC0036,CUST0036,Aditi Shetty,Current,Chennai Anna Nagar,Active,11,8,3,10,1,0,144453.66,53513.60
+ACC0042,CUST0042,Ananya Shetty,Current,Andheri West,Active,11,10,1,11,0,0,233198.75,15396.61
+ACC0062,CUST0062,Reyansh Gupta,Savings,Andheri West,Active,11,10,1,11,0,0,138616.32,18222.43
+ACC0068,CUST0068,Vihaan Pillai,Savings,Kochi Central,Active,11,6,5,9,1,1,125404.62,70336.09
+ACC0073,CUST0073,Shreya Krishnan,Savings,Mumbai Main,Active,11,8,3,9,1,1,151264.99,62804.20
+ACC0076,CUST0076,Karthik Kulkarni,Savings,Kolkata Park Street,Active,11,6,5,9,1,1,103161.14,96781.35
+ACC0085,CUST0085,Pooja Mishra,Savings,Mumbai Main,Active,11,9,2,7,2,2,147647.88,17778.55
+ACC0087,CUST0087,Sneha Yadav,Current,Ahmedabad Navrangpura,Active,11,6,5,10,0,1,124586.20,70632.57
+ACC0094,CUST0094,Ritu Yadav,Savings,Kochi Central,Active,11,6,5,10,1,0,97462.15,81221.41
+ACC0106,CUST0106,Vikram Agarwal,Savings,Jaipur Malviya Nagar,Active,11,8,3,8,2,1,70442.08,55832.04
+ACC0109,CUST0109,Sneha Deshmukh,Savings,Kochi Central,Active,11,9,2,8,1,2,177292.15,12620.76
+ACC0127,CUST0008,Sai Patel,Savings,Kolkata Park Street,Active,11,5,6,11,0,0,137116.12,132010.38
+ACC0137,CUST0018,Reyansh Rao,Savings,Kochi Central,Active,11,8,3,9,1,1,134490.26,51326.95
+ACC0142,CUST0023,Divya Gupta,Savings,Ahmedabad Navrangpura,Active,11,3,8,10,1,0,94825.64,153211.70
+ACC0003,CUST0003,Sai Pillai,Current,New Delhi Connaught Place,Active,10,8,2,10,0,0,433645.49,40425.00
+ACC0006,CUST0006,Gayatri Reddy,Current,Kolkata Park Street,Active,10,7,3,7,2,1,124150.95,363146.58
+ACC0012,CUST0012,Isha Shetty,Current,Bengaluru Mg Road,Active,10,7,3,7,3,0,121533.31,63002.64
+ACC0013,CUST0013,Pranav Sharma,Savings,Kochi Central,Active,10,5,5,10,0,0,101475.19,76236.84
+ACC0020,CUST0020,Suresh Banerjee,Savings,Pune Camp,Active,10,6,4,8,2,0,88759.73,70304.70
+ACC0033,CUST0033,Rohan Verma,Current,Chennai Anna Nagar,Active,10,8,2,9,1,0,120254.54,47657.92
+ACC0048,CUST0048,Anand Malhotra,Current,Andheri West,Active,10,6,4,9,1,0,99083.10,54749.00
+ACC0052,CUST0052,Aarav Chatterjee,Savings,Bengaluru Mg Road,Active,10,10,0,8,1,1,231749.25,0.00
+ACC0075,CUST0075,Karthik Malhotra,Current,Jaipur Malviya Nagar,Active,10,5,5,9,1,0,59692.75,76632.25
+ACC0079,CUST0079,Rajesh Mukherjee,Savings,Bengaluru Mg Road,Active,10,7,3,10,0,0,93836.90,56706.26
+ACC0089,CUST0089,Aditya Chatterjee,Savings,Hyderabad Banjara Hills,Active,10,3,7,7,2,1,65485.69,158172.56
+ACC0108,CUST0108,Kavya Mehta,Current,Hyderabad Banjara Hills,Active,10,9,1,8,1,1,154689.36,17801.11
+ACC0114,CUST0114,Rohan Singh,Current,Ahmedabad Navrangpura,Active,10,6,4,9,1,0,66138.52,100555.60
+ACC0126,CUST0007,Shreya Tiwari,Current,Kochi Central,Active,10,8,2,10,0,0,103641.48,34848.09
+ACC0128,CUST0009,Aarav Verma,Savings,Jaipur Malviya Nagar,Active,10,7,3,9,0,1,138053.84,77254.82
+ACC0139,CUST0020,Suresh Banerjee,Savings,Kochi Central,Active,10,8,2,9,0,1,135654.43,23929.44
+ACC0141,CUST0022,Deepak Singh,Current,Bengaluru Mg Road,Active,10,7,3,10,0,0,102229.57,63856.99
+ACC0146,CUST0027,Vihaan Patel,Savings,Mumbai Main,Active,10,7,3,8,1,1,148621.42,19000.59
+ACC0032,CUST0032,Isha Reddy,Savings,Kolkata Park Street,Active,9,8,1,6,0,3,85443.92,8317.70
+ACC0041,CUST0041,Rohan Kapoor,Savings,Mumbai Main,Active,9,6,3,8,0,1,87028.71,29392.82
+ACC0043,CUST0043,Rajesh Menon,Savings,New Delhi Connaught Place,Active,9,6,3,8,1,0,137764.67,33401.59
+ACC0044,CUST0044,Ananya Tiwari,Savings,Pune Camp,Active,9,6,3,7,1,1,84823.11,36474.55
+ACC0046,CUST0046,Rahul Subramanian,Savings,Bengaluru Mg Road,Active,9,4,5,9,0,0,45463.83,101624.79
+ACC0051,CUST0051,Neha Patel,Current,Chennai Anna Nagar,Active,9,5,4,7,0,2,61732.25,73500.40
+ACC0060,CUST0060,Suresh Chatterjee,Current,Mumbai Main,Active,9,7,2,9,0,0,117157.32,48326.14
+ACC0063,CUST0063,Lakshmi Pandey,Current,New Delhi Connaught Place,Active,9,8,1,8,1,0,109709.53,5533.39
+ACC0071,CUST0071,Nandini Joshi,Savings,Chennai Anna Nagar,Active,9,6,3,7,2,0,136665.65,74888.40
+ACC0077,CUST0077,Rajesh Joshi,Savings,Hyderabad Banjara Hills,Active,9,5,4,9,0,0,71453.27,53145.61
+ACC0080,CUST0080,Pranav Subramanian,Savings,Mumbai Main,Active,9,5,4,8,1,0,87860.19,87026.08
+ACC0081,CUST0081,Sneha Joshi,Current,Ahmedabad Navrangpura,Active,9,7,2,8,1,0,93054.02,33840.66
+ACC0083,CUST0083,Vihaan Agarwal,Savings,New Delhi Connaught Place,Active,9,6,3,9,0,0,107336.43,56206.40
+ACC0084,CUST0084,Lakshmi Verma,Current,Jaipur Malviya Nagar,Active,9,6,3,8,1,0,91836.63,39993.14
+ACC0098,CUST0098,Arjun Singh,Savings,Kochi Central,Active,9,4,5,9,0,0,66935.57,57843.72
+ACC0102,CUST0102,Pooja Yadav,Current,Andheri West,Active,9,4,5,8,0,1,68259.26,75943.00
+ACC0105,CUST0105,Pooja Sharma,Current,Kochi Central,Active,9,3,6,9,0,0,85818.09,87984.88
+ACC0123,CUST0004,Bhavna Mishra,Current,Bengaluru Mg Road,Active,9,7,2,8,1,0,119278.64,60546.25
+ACC0009,CUST0009,Aarav Verma,Current,Mumbai Main,Active,8,5,3,7,0,1,655550.13,36278.50
+ACC0022,CUST0022,Deepak Singh,Savings,Jaipur Malviya Nagar,Active,8,7,1,7,0,1,138947.35,15272.93
+ACC0028,CUST0028,Nandini Shah,Savings,Chennai Anna Nagar,Active,8,5,3,5,1,2,41175.21,76462.51
+ACC0029,CUST0029,Lakshmi Rao,Savings,Jaipur Malviya Nagar,Active,8,7,1,7,0,1,159181.42,19606.12
+ACC0038,CUST0038,Aarav Mishra,Savings,Ahmedabad Navrangpura,Active,8,4,4,7,0,1,104077.79,87714.78
+ACC0040,CUST0040,Rahul Malhotra,Savings,Chennai Anna Nagar,Active,8,3,5,7,1,0,63407.29,92964.01
+ACC0047,CUST0047,Ritu Yadav,Savings,New Delhi Connaught Place,Active,8,5,3,8,0,0,56276.49,22638.57
+ACC0053,CUST0053,Isha Deshmukh,Savings,Kochi Central,Active,8,6,2,8,0,0,112193.69,51538.85
+ACC0064,CUST0064,Suresh Sharma,Savings,Kolkata Park Street,Active,8,6,2,8,0,0,139836.53,46185.48
+ACC0086,CUST0086,Suresh Tiwari,Savings,Hyderabad Banjara Hills,Active,8,5,3,6,1,1,93687.48,42899.91
+ACC0095,CUST0095,Meera Pandey,Savings,Ahmedabad Navrangpura,Active,8,4,4,7,1,0,28983.64,63498.52
+ACC0110,CUST0110,Deepak Pandey,Savings,Andheri West,Active,8,4,4,7,0,1,87085.65,68936.96
+ACC0116,CUST0116,Vikram Rao,Savings,Pune Camp,Active,8,5,3,7,0,1,75453.67,51879.89
+ACC0119,CUST0119,Rajesh Kulkarni,Savings,Kolkata Park Street,Active,8,4,4,7,1,0,101335.60,62006.53
+ACC0129,CUST0010,Arnav Yadav,Current,Chennai Anna Nagar,Active,8,5,3,7,0,1,85465.98,36832.21
+ACC0134,CUST0015,Divya Nair,Savings,Kolkata Park Street,Active,8,7,1,8,0,0,156377.12,198.46
+ACC0140,CUST0021,Rohan Iyer,Savings,Kolkata Park Street,Active,8,6,2,7,0,1,106234.81,19044.26
+ACC0011,CUST0011,Neha Pillai,Savings,Kolkata Park Street,Active,7,5,2,6,0,1,44065.17,31438.31
+ACC0017,CUST0017,Karthik Patel,Savings,Jaipur Malviya Nagar,Active,7,4,3,4,2,1,38482.81,38922.44
+ACC0018,CUST0018,Reyansh Rao,Current,Mumbai Main,Active,7,5,2,7,0,0,73174.41,25288.38
+ACC0019,CUST0019,Siddharth Agarwal,Savings,Chennai Anna Nagar,Active,7,4,3,7,0,0,87085.26,43139.91
+ACC0025,CUST0025,Ananya Mehta,Savings,Andheri West,Active,7,5,2,5,2,0,75899.80,43256.06
+ACC0050,CUST0050,Diya Joshi,Savings,Andheri West,Active,7,2,5,5,1,1,44976.01,101634.45
+ACC0055,CUST0055,Ritu Iyer,Savings,Mumbai Main,Active,7,5,2,6,1,0,99430.10,42516.62
+ACC0058,CUST0058,Nandini Gupta,Savings,Bengaluru Mg Road,Active,7,5,2,7,0,0,75033.78,35743.80
+ACC0067,CUST0067,Isha Kulkarni,Savings,Ahmedabad Navrangpura,Active,7,4,3,5,1,1,84187.00,47173.53
+ACC0078,CUST0078,Lakshmi Mukherjee,Current,Mumbai Main,Active,7,5,2,6,1,0,73143.05,9885.58
+ACC0091,CUST0091,Ritu Iyer,Savings,Chennai Anna Nagar,Active,7,3,4,6,1,0,47854.63,93152.05
+ACC0096,CUST0096,Ananya Verma,Current,Kochi Central,Active,7,2,5,7,0,0,26900.53,66308.91
+ACC0111,CUST0111,Arjun Agarwal,Current,Kochi Central,Active,7,5,2,7,0,0,64136.48,19194.83
+ACC0021,CUST0021,Rohan Iyer,Current,Pune Camp,Active,6,3,3,6,0,0,44413.42,63990.21
+ACC0069,CUST0069,Divya Shah,Current,Andheri West,Active,6,6,0,5,0,1,151127.94,0.00
+ACC0074,CUST0074,Divya Joshi,Savings,Mumbai Main,Active,6,6,0,6,0,0,130941.98,0.00
+ACC0093,CUST0093,Rohan Krishnan,Current,Kochi Central,Active,6,4,2,4,2,0,57187.58,65068.40
+ACC0118,CUST0118,Deepak Chatterjee,Savings,Andheri West,Active,6,4,2,6,0,0,54641.06,57306.32
+ACC0135,CUST0016,Vivaan Malhotra,Current,Bengaluru Mg Road,Active,6,6,0,6,0,0,69991.09,0.00
+ACC0143,CUST0024,Rahul Singh,Savings,Hyderabad Banjara Hills,Active,6,3,3,5,1,0,49206.02,68912.80
+ACC0145,CUST0026,Arjun Patel,Savings,Mumbai Main,Active,6,5,1,6,0,0,90645.81,6547.17
+ACC0014,CUST0014,Siddharth Kapoor,Savings,Andheri West,Active,5,3,2,4,1,0,61341.44,44854.51
+ACC0082,CUST0082,Pooja Menon,Savings,Mumbai Main,Active,5,4,1,5,0,0,86482.23,28537.52
+ACC0088,CUST0088,Divya Tiwari,Savings,Andheri West,Active,5,4,1,4,0,1,60540.20,17251.51
+ACC0115,CUST0115,Tanvi Singh,Savings,Hyderabad Banjara Hills,Active,5,1,4,4,1,0,11546.70,24570.65
+ACC0117,CUST0117,Aishwarya Banerjee,Current,Ahmedabad Navrangpura,Active,5,5,0,5,0,0,77717.23,0.00
+ACC0120,CUST0001,Aditi Krishnan,Current,Jaipur Malviya Nagar,Active,5,4,1,5,0,0,65335.05,31959.58
+ACC0054,CUST0054,Deepak Bhat,Current,Ahmedabad Navrangpura,Active,4,3,1,2,1,1,51052.59,12602.75
+ACC0097,CUST0097,Vihaan Krishnan,Savings,Kochi Central,Active,4,2,2,4,0,0,17835.27,50859.36
+ACC0130,CUST0011,Neha Pillai,Savings,New Delhi Connaught Place,Active,4,1,3,2,2,0,12033.29,21872.85
+ACC0061,CUST0061,Aditi Reddy,Savings,New Delhi Connaught Place,Active,1,0,1,1,0,0,0.00,25636.82
+ACC0156,CUST0037,Rahul Mehta,Current,Pune Camp,Inactive,1,1,0,0,1,0,3614.65,0.00
+ACC0157,CUST0038,Aarav Mishra,Savings,New Delhi Connaught Place,Inactive,1,1,0,1,0,0,38020.66,0.00
+ACC0158,CUST0039,Arjun Mukherjee,Savings,Chennai Anna Nagar,Inactive,1,1,0,1,0,0,16002.99,0.00
+ACC0159,CUST0040,Rahul Malhotra,Current,Andheri West,Inactive,1,1,0,0,1,0,16849.51,0.00
+ACC0160,CUST0041,Rohan Kapoor,Savings,Bengaluru Mg Road,Inactive,1,1,0,1,0,0,41467.04,0.00
+ACC0161,CUST0042,Ananya Shetty,Savings,Hyderabad Banjara Hills,Inactive,1,1,0,1,0,0,31916.11,0.00
+ACC0162,CUST0043,Rajesh Menon,Current,Chennai Anna Nagar,Inactive,1,1,0,0,1,0,29682.32,0.00
+ACC0163,CUST0044,Ananya Tiwari,Savings,New Delhi Connaught Place,Inactive,1,1,0,1,0,0,4081.46,0.00
+ACC0164,CUST0045,Isha Subramanian,Savings,New Delhi Connaught Place,Inactive,1,1,0,1,0,0,31548.24,0.00
+ACC0165,CUST0046,Rahul Subramanian,Current,Kolkata Park Street,Inactive,1,1,0,0,1,0,33143.88,0.00
+ACC0166,CUST0047,Ritu Yadav,Savings,Kolkata Park Street,Inactive,1,1,0,1,0,0,7240.98,0.00
+ACC0167,CUST0048,Anand Malhotra,Savings,Jaipur Malviya Nagar,Inactive,1,1,0,1,0,0,29861.60,0.00
+ACC0168,CUST0049,Swati Tiwari,Current,Mumbai Main,Inactive,1,1,0,0,1,0,13655.04,0.00
+ACC0169,CUST0050,Diya Joshi,Savings,Kolkata Park Street,Inactive,1,1,0,1,0,0,40244.25,0.00
+ACC0170,CUST0051,Neha Patel,Savings,Hyderabad Banjara Hills,Inactive,1,1,0,1,0,0,16705.15,0.00
+ACC0171,CUST0052,Aarav Chatterjee,Current,Andheri West,Blocked,1,1,0,0,1,0,36367.02,0.00
+ACC0172,CUST0053,Isha Deshmukh,Savings,Hyderabad Banjara Hills,Blocked,1,1,0,1,0,0,10867.07,0.00
+ACC0173,CUST0054,Deepak Bhat,Savings,Ahmedabad Navrangpura,Blocked,1,1,0,1,0,0,6514.38,0.00
+ACC0148,CUST0029,Lakshmi Rao,Savings,Pune Camp,Active,0,0,0,0,0,0,0.00,0.00
+ACC0149,CUST0030,Aishwarya Yadav,Savings,Andheri West,Active,0,0,0,0,0,0,0.00,0.00
+ACC0150,CUST0031,Karthik Kulkarni,Current,Kolkata Park Street,Active,0,0,0,0,0,0,0.00,0.00
+ACC0151,CUST0032,Isha Reddy,Savings,Bengaluru Mg Road,Active,0,0,0,0,0,0,0.00,0.00
+ACC0152,CUST0033,Rohan Verma,Savings,Hyderabad Banjara Hills,Active,0,0,0,0,0,0,0.00,0.00
+ACC0153,CUST0034,Vikram Tiwari,Current,Ahmedabad Navrangpura,Active,0,0,0,0,0,0,0.00,0.00
+ACC0154,CUST0035,Arjun Bhat,Savings,Kolkata Park Street,Active,0,0,0,0,0,0,0.00,0.00
+ACC0155,CUST0036,Aditi Shetty,Savings,Hyderabad Banjara Hills,Active,0,0,0,0,0,0,0.00,0.00
+ACC0174,CUST0055,Ritu Iyer,Current,Pune Camp,Blocked,0,0,0,0,0,0,0.00,0.00
+ACC0175,CUST0056,Reyansh Chatterjee,Savings,Mumbai Main,Blocked,0,0,0,0,0,0,0.00,0.00
+ACC0176,CUST0057,Ananya Mehta,Savings,New Delhi Connaught Place,Blocked,0,0,0,0,0,0,0.00,0.00
+ACC0177,CUST0058,Nandini Gupta,Current,Kochi Central,Blocked,0,0,0,0,0,0,0.00,0.00
+ACC0178,CUST0059,Ananya Patel,Savings,Bengaluru Mg Road,Blocked,0,0,0,0,0,0,0.00,0.00
+ACC0179,CUST0060,Suresh Chatterjee,Savings,Kolkata Park Street,Blocked,0,0,0,0,0,0,0.00,0.00

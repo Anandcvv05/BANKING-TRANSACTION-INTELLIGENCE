@@ -1,0 +1,4 @@
+txn_month,total_transactions,prev_month_transactions,mom_txn_change,mom_txn_change_pct,active_accounts,debit_count,credit_count,success_count,failed_count,pending_count,total_debit_amount,total_credit_amount,gross_volume,prev_month_gross_volume,mom_volume_change_pct
+2026-10,573,,,,143,379,194,501,48,24,6404439.27,3350678.34,9755117.61,,
+2026-11,511,573,-62,-10.82,145,327,184,435,48,28,5715085.32,3416759.92,9131845.24,9755117.61,-6.39
+2026-12,439,511,-72,-14.09,153,303,136,385,35,19,8480139.85,5137856.50,13644638.63,9131845.24,49.42

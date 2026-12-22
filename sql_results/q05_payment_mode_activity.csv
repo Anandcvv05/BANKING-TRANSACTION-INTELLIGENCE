@@ -1,0 +1,6 @@
+transaction_mode,total_transactions,transaction_share_pct,unique_accounts,debit_count,credit_count,success_count,failed_count,pending_count,failure_rate_pct,total_debit_amount,total_credit_amount,avg_abs_transaction_amount
+Card,333,21.86,143,218,115,296,23,14,6.91,3687888.28,1974010.17,17082.70
+UPI,333,21.86,134,229,104,297,26,10,7.81,3743104.59,1733368.11,16445.86
+ATM,301,19.76,126,208,93,251,32,18,10.63,3632937.46,1500588.96,17054.91
+IMPS,283,18.58,121,182,101,241,28,14,9.89,3283332.12,4932547.86,29031.38
+NEFT,273,17.93,128,172,101,236,22,15,8.06,6252401.99,1764779.66,29366.97

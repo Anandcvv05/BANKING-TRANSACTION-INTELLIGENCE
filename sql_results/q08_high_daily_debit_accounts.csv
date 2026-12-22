@@ -1,0 +1,8 @@
+account_id,customer_id,customer_name,branch_name,account_status,transaction_date,debit_txn_count,daily_debit_total,max_single_debit,portfolio_avg_daily_debit,stat_threshold_mean_plus_2sd,ratio_to_portfolio_avg,anomaly_flag
+ACC0001,CUST0001,Aditi Krishnan,Kolkata Park Street,Active,2026-12-18,2,1487055.79,759848.54,22031.73,139900.61,67.50,CRITICAL: High Value & Statistical Outlier
+ACC0007,CUST0007,Shreya Tiwari,Chennai Anna Nagar,Active,2026-12-18,1,702177.61,702177.61,22031.73,139900.61,31.87,CRITICAL: High Value & Statistical Outlier
+ACC0009,CUST0009,Aarav Verma,Mumbai Main,Active,2026-12-18,1,593520.78,593520.78,22031.73,139900.61,26.94,CRITICAL: High Value & Statistical Outlier
+ACC0003,CUST0003,Sai Pillai,New Delhi Connaught Place,Active,2026-12-18,1,350625.43,350625.43,22031.73,139900.61,15.91,CRITICAL: High Value & Statistical Outlier
+ACC0005,CUST0005,Reyansh Tiwari,Andheri West,Active,2026-12-18,1,201144.03,201144.03,22031.73,139900.61,9.13,CRITICAL: High Value & Statistical Outlier
+ACC0010,CUST0010,Arnav Yadav,Pune Camp,Active,2026-12-21,4,194000.00,48500.00,22031.73,139900.61,8.81,CRITICAL: High Value & Statistical Outlier
+ACC0005,CUST0005,Reyansh Tiwari,Andheri West,Active,2026-12-20,25,121730.55,8667.90,22031.73,139900.61,5.53,"HIGH: Daily Debit >= 100,000"

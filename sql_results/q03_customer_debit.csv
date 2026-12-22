@@ -1,0 +1,120 @@
+customer_id,customer_name,city,state,total_accounts,debit_transaction_count,total_debit_amount,successful_debit_amount,largest_debit_amount
+CUST0001,Aditi Krishnan,Bengaluru,Karnataka,2,9,1600388.38,1600388.38,759848.54
+CUST0007,Shreya Tiwari,Lucknow,Uttar Pradesh,2,14,907899.93,889571.76,702177.61
+CUST0009,Aarav Verma,Mumbai,Maharashtra,2,12,793603.97,771737.28,593520.78
+CUST0005,Reyansh Tiwari,Mumbai,Maharashtra,2,41,582555.67,582555.67,201144.03
+CUST0003,Sai Pillai,Jaipur,Rajasthan,2,15,541139.24,537428.99,350625.43
+CUST0010,Arnav Yadav,Mumbai,Maharashtra,2,18,410113.87,246501.66,48500.00
+CUST0008,Sai Patel,Jaipur,Rajasthan,2,15,322050.62,242981.51,33693.23
+CUST0013,Pranav Sharma,Mumbai,Maharashtra,2,19,288509.01,261433.03,30127.92
+CUST0031,Karthik Kulkarni,Jaipur,Rajasthan,2,13,288346.10,288346.10,34558.43
+CUST0015,Divya Nair,Lucknow,Uttar Pradesh,2,13,285233.43,285233.43,34033.73
+CUST0103,Rohan Shetty,Mumbai,Maharashtra,1,14,276454.54,157266.65,34739.13
+CUST0027,Vihaan Patel,Jaipur,Rajasthan,2,14,269797.39,253477.92,33413.95
+CUST0002,Shreya Kapoor,Kolkata,West Bengal,2,14,269733.44,242783.68,33528.60
+CUST0052,Aarav Chatterjee,Mumbai,Maharashtra,2,11,268116.27,190254.71,36367.02
+CUST0070,Nandini Pillai,Jaipur,Rajasthan,1,11,268032.09,171627.10,34998.38
+CUST0042,Ananya Shetty,Lucknow,Uttar Pradesh,2,11,265114.86,265114.86,33437.15
+CUST0006,Gayatri Reddy,Mumbai,Maharashtra,2,16,260594.13,212907.77,33923.29
+CUST0012,Isha Shetty,Kolkata,West Bengal,2,16,247850.22,175708.63,33311.89
+CUST0016,Vivaan Malhotra,Mumbai,Maharashtra,2,16,247377.19,247377.19,33057.95
+CUST0014,Siddharth Kapoor,New Delhi,Delhi,2,13,246667.95,177487.67,34591.46
+CUST0017,Karthik Patel,Kochi,Kerala,2,15,241700.95,149965.54,32521.99
+CUST0022,Deepak Singh,Hyderabad,Telangana,2,14,241176.92,215260.05,34909.16
+CUST0024,Rahul Singh,Mumbai,Maharashtra,2,13,233557.03,233557.03,29542.33
+CUST0019,Siddharth Agarwal,Bengaluru,Karnataka,2,11,233511.17,205886.63,34021.70
+CUST0020,Suresh Banerjee,Bengaluru,Karnataka,2,14,224414.16,215621.73,34756.32
+CUST0026,Arjun Patel,Lucknow,Uttar Pradesh,2,13,223268.90,223268.90,32644.12
+CUST0065,Tanvi Rao,Kochi,Kerala,1,10,223026.49,223026.49,33898.86
+CUST0099,Nandini Malhotra,Chennai,Tamil Nadu,1,11,214581.66,214581.66,34371.70
+CUST0113,Rahul Shetty,Bengaluru,Karnataka,1,10,208146.20,200693.64,33477.96
+CUST0018,Reyansh Rao,Jaipur,Rajasthan,2,13,207664.67,207664.67,33074.16
+CUST0037,Rahul Mehta,New Delhi,Delhi,2,11,196617.89,163331.25,34665.61
+CUST0023,Divya Gupta,Bengaluru,Karnataka,2,9,196056.66,116246.04,34657.67
+CUST0104,Kavya Banerjee,Kolkata,West Bengal,1,11,188080.52,153380.59,26765.55
+CUST0004,Bhavna Mishra,Pune,Maharashtra,2,15,186590.54,174293.98,26762.88
+CUST0109,Sneha Deshmukh,Hyderabad,Telangana,1,9,177292.15,111866.30,29814.55
+CUST0057,Ananya Mehta,Lucknow,Uttar Pradesh,2,11,176866.08,162569.59,32567.88
+CUST0043,Rajesh Menon,Chennai,Tamil Nadu,2,7,167446.99,107283.97,30480.70
+CUST0072,Arnav Rao,Lucknow,Uttar Pradesh,1,9,166461.35,156043.63,34886.73
+CUST0034,Vikram Tiwari,Mumbai,Maharashtra,2,7,165639.51,165639.51,34449.46
+CUST0030,Aishwarya Yadav,Hyderabad,Telangana,2,13,165609.20,140080.07,28476.15
+CUST0056,Reyansh Chatterjee,Hyderabad,Telangana,2,9,162643.77,162643.77,34221.86
+CUST0039,Arjun Mukherjee,Lucknow,Uttar Pradesh,2,10,162075.49,121739.62,34319.54
+CUST0025,Ananya Mehta,Bengaluru,Karnataka,2,11,161079.63,142642.90,32687.27
+CUST0092,Manoj Kulkarni,Lucknow,Uttar Pradesh,1,9,160727.02,133914.49,33046.99
+CUST0045,Isha Subramanian,Kochi,Kerala,2,9,160451.21,115563.90,31548.24
+CUST0029,Lakshmi Rao,Kolkata,West Bengal,2,7,159181.42,134224.64,32638.30
+CUST0108,Kavya Mehta,Lucknow,Uttar Pradesh,1,9,154689.36,119617.10,28047.23
+CUST0073,Shreya Krishnan,New Delhi,Delhi,1,8,151264.99,147980.37,34511.08
+CUST0069,Divya Shah,Kochi,Kerala,1,6,151127.94,135148.23,32951.25
+CUST0021,Rohan Iyer,Bengaluru,Karnataka,2,9,150648.23,139786.30,30891.75
+CUST0085,Pooja Mishra,Ahmedabad,Gujarat,1,9,147647.88,119954.13,31215.63
+CUST0036,Aditi Shetty,Chennai,Tamil Nadu,2,8,144453.66,119854.56,32480.12
+CUST0028,Nandini Shah,Bengaluru,Karnataka,2,12,143249.76,113524.53,26580.67
+CUST0038,Aarav Mishra,Kochi,Kerala,2,5,142098.45,142098.45,38020.66
+CUST0064,Suresh Sharma,Lucknow,Uttar Pradesh,1,6,139836.53,139836.53,33703.27
+CUST0066,Deepak Tiwari,Bengaluru,Karnataka,1,7,139805.43,139805.43,28865.70
+CUST0049,Swati Tiwari,Ahmedabad,Gujarat,2,7,138803.31,99831.00,34284.82
+CUST0062,Reyansh Gupta,Pune,Maharashtra,1,10,138616.32,138616.32,29793.89
+CUST0071,Nandini Joshi,New Delhi,Delhi,1,6,136665.65,110130.35,34516.16
+CUST0035,Arjun Bhat,Mumbai,Maharashtra,2,7,134737.23,109962.10,33500.49
+CUST0074,Divya Joshi,Lucknow,Uttar Pradesh,1,6,130941.98,130941.98,33726.99
+CUST0107,Vivaan Iyer,Ahmedabad,Gujarat,1,8,130145.24,121981.74,34977.10
+CUST0048,Anand Malhotra,Kolkata,West Bengal,2,7,128944.70,121223.59,29861.60
+CUST0041,Rohan Kapoor,New Delhi,Delhi,2,7,128495.75,105786.38,41467.04
+CUST0059,Ananya Patel,Chennai,Tamil Nadu,2,10,128178.64,77777.06,33471.27
+CUST0090,Vikram Pandey,Hyderabad,Telangana,1,9,126271.17,98863.85,34401.15
+CUST0068,Vihaan Pillai,Chennai,Tamil Nadu,1,6,125404.62,89719.35,29769.03
+CUST0087,Sneha Yadav,Hyderabad,Telangana,1,6,124586.20,124586.20,34103.04
+CUST0053,Isha Deshmukh,Mumbai,Maharashtra,2,7,123060.76,123060.76,30885.60
+CUST0033,Rohan Verma,Mumbai,Maharashtra,2,8,120254.54,95452.88,24801.66
+CUST0060,Suresh Chatterjee,New Delhi,Delhi,2,7,117157.32,117157.32,32711.22
+CUST0100,Sai Deshmukh,Mumbai,Maharashtra,1,5,115430.46,106733.08,33084.07
+CUST0063,Lakshmi Pandey,Mumbai,Maharashtra,1,8,109709.53,98200.40,25791.56
+CUST0083,Vihaan Agarwal,New Delhi,Delhi,1,6,107336.43,107336.43,28487.26
+CUST0101,Tanvi Krishnan,Chennai,Tamil Nadu,1,8,107314.03,107314.03,32835.48
+CUST0076,Karthik Kulkarni,New Delhi,Delhi,1,6,103161.14,92792.89,34029.98
+CUST0119,Rajesh Kulkarni,Mumbai,Maharashtra,1,4,101335.60,101335.60,34988.13
+CUST0112,Ritu Subramanian,New Delhi,Delhi,1,7,100670.75,87345.12,33518.39
+CUST0055,Ritu Iyer,New Delhi,Delhi,2,5,99430.10,82744.36,31459.88
+CUST0094,Ritu Yadav,Chennai,Tamil Nadu,1,6,97462.15,76339.60,23495.41
+CUST0079,Rajesh Mukherjee,Kolkata,West Bengal,1,7,93836.90,93836.90,27049.24
+CUST0086,Suresh Tiwari,Ahmedabad,Gujarat,1,5,93687.48,90898.57,33827.13
+CUST0081,Sneha Joshi,Bengaluru,Karnataka,1,7,93054.02,75981.76,18042.81
+CUST0084,Lakshmi Verma,Ahmedabad,Gujarat,1,6,91836.63,61103.83,30732.80
+CUST0044,Ananya Tiwari,Jaipur,Rajasthan,2,7,88904.57,83953.82,29799.41
+CUST0080,Pranav Subramanian,Ahmedabad,Gujarat,1,5,87860.19,84907.14,25879.12
+CUST0110,Deepak Pandey,Bengaluru,Karnataka,1,4,87085.65,87085.65,33293.10
+CUST0082,Pooja Menon,Lucknow,Uttar Pradesh,1,4,86482.23,86482.23,30258.97
+CUST0105,Pooja Sharma,Lucknow,Uttar Pradesh,1,3,85818.09,85818.09,33888.02
+CUST0032,Isha Reddy,Mumbai,Maharashtra,2,8,85443.92,61316.86,23124.41
+CUST0050,Diya Joshi,New Delhi,Delhi,2,3,85220.26,74498.77,40244.25
+CUST0067,Isha Kulkarni,Bengaluru,Karnataka,1,4,84187.00,70787.31,29421.32
+CUST0040,Rahul Malhotra,Hyderabad,Telangana,2,4,80256.80,63407.29,26415.28
+CUST0046,Rahul Subramanian,Kochi,Kerala,2,5,78607.71,45463.83,33143.88
+CUST0051,Neha Patel,Mumbai,Maharashtra,2,6,78437.40,78437.40,25835.55
+CUST0117,Aishwarya Banerjee,New Delhi,Delhi,1,5,77717.23,77717.23,28214.08
+CUST0116,Vikram Rao,Kolkata,West Bengal,1,5,75453.67,56262.60,24380.63
+CUST0058,Nandini Gupta,Bengaluru,Karnataka,2,5,75033.78,75033.78,22992.11
+CUST0078,Lakshmi Mukherjee,Bengaluru,Karnataka,1,5,73143.05,44813.33,28329.72
+CUST0077,Rajesh Joshi,Bengaluru,Karnataka,1,5,71453.27,71453.27,22425.77
+CUST0106,Vikram Agarwal,Ahmedabad,Gujarat,1,8,70442.08,37702.54,20333.32
+CUST0102,Pooja Yadav,New Delhi,Delhi,1,4,68259.26,55596.30,29018.83
+CUST0098,Arjun Singh,Pune,Maharashtra,1,4,66935.57,66935.57,34813.94
+CUST0114,Rohan Singh,New Delhi,Delhi,1,6,66138.52,66138.52,24355.76
+CUST0089,Aditya Chatterjee,Mumbai,Maharashtra,1,3,65485.69,58833.63,31627.92
+CUST0111,Arjun Agarwal,Lucknow,Uttar Pradesh,1,5,64136.48,64136.48,20416.99
+CUST0047,Ritu Yadav,Kolkata,West Bengal,2,6,63517.47,63517.47,17505.54
+CUST0088,Divya Tiwari,Pune,Maharashtra,1,4,60540.20,52294.48,29051.75
+CUST0075,Karthik Malhotra,Bengaluru,Karnataka,1,5,59692.75,54374.21,26865.17
+CUST0054,Deepak Bhat,Kolkata,West Bengal,2,4,57566.97,42922.34,28856.94
+CUST0093,Rohan Krishnan,Mumbai,Maharashtra,1,4,57187.58,56935.86,26813.87
+CUST0011,Neha Pillai,Lucknow,Uttar Pradesh,2,6,56098.46,43916.18,17716.80
+CUST0118,Deepak Chatterjee,Lucknow,Uttar Pradesh,1,4,54641.06,54641.06,21478.55
+CUST0091,Ritu Iyer,Mumbai,Maharashtra,1,3,47854.63,44922.94,33523.44
+CUST0095,Meera Pandey,Mumbai,Maharashtra,1,4,28983.64,28983.64,13868.51
+CUST0096,Ananya Verma,Lucknow,Uttar Pradesh,1,2,26900.53,26900.53,14642.72
+CUST0097,Vihaan Krishnan,Mumbai,Maharashtra,1,2,17835.27,17835.27,12184.34
+CUST0115,Tanvi Singh,Mumbai,Maharashtra,1,1,11546.70,11546.70,11546.70
+CUST0061,Aditi Reddy,Mumbai,Maharashtra,1,0,0.00,0.00,0.00

@@ -1,0 +1,29 @@
+account_id,customer_id,customer_name,branch_name,account_status,failed_txn_count,failure_days,total_failed_amount,first_failure_at,latest_failure_at,risk_level
+ACC0010,CUST0010,Arnav Yadav,Pune Camp,Active,8,5,238007.50,2026-10-07 14:10:20,2026-12-21 16:06:20,CRITICAL: 5+ Failures
+ACC0070,CUST0070,Nandini Pillai,Ahmedabad Navrangpura,Active,5,5,126945.65,2026-10-07 07:35:03,2026-11-30 19:00:30,CRITICAL: 5+ Failures
+ACC0008,CUST0008,Sai Patel,Chennai Anna Nagar,Active,4,4,79069.11,2026-10-02 20:33:00,2026-12-10 10:40:59,HIGH: 3-4 Failures
+ACC0039,CUST0039,Arjun Mukherjee,New Delhi Connaught Place,Active,4,4,36158.39,2026-10-23 06:29:00,2026-12-01 11:20:41,HIGH: 3-4 Failures
+ACC0012,CUST0012,Isha Shetty,Bengaluru Mg Road,Active,3,3,69413.49,2026-11-05 19:07:00,2026-12-12 08:23:00,HIGH: 3-4 Failures
+ACC0103,CUST0103,Rohan Shetty,Andheri West,Active,3,3,60592.76,2026-10-25 17:22:00,2026-12-11 10:04:18,HIGH: 3-4 Failures
+ACC0112,CUST0112,Ritu Subramanian,Jaipur Malviya Nagar,Active,3,3,50380.27,2026-10-10 10:08:07,2026-12-20 06:30:01,HIGH: 3-4 Failures
+ACC0100,CUST0100,Sai Deshmukh,Kolkata Park Street,Active,3,3,28538.68,2026-10-24 12:04:03,2026-12-20 07:26:27,HIGH: 3-4 Failures
+ACC0035,CUST0035,Arjun Bhat,Chennai Anna Nagar,Active,2,2,54315.99,2026-11-06 20:52:00,2026-11-15 11:07:41,MEDIUM: 2 Failures
+ACC0071,CUST0071,Nandini Joshi,Chennai Anna Nagar,Active,2,2,52373.95,2026-10-31 21:38:00,2026-11-16 06:09:03,MEDIUM: 2 Failures
+ACC0059,CUST0059,Ananya Patel,Kolkata Park Street,Active,2,2,50401.58,2026-10-24 08:38:13,2026-12-16 19:51:42,MEDIUM: 2 Failures
+ACC0025,CUST0025,Ananya Mehta,Andheri West,Active,2,2,49848.31,2026-10-02 10:28:33,2026-11-15 18:11:00,MEDIUM: 2 Failures
+ACC0138,CUST0019,Siddharth Agarwal,Jaipur Malviya Nagar,Active,2,2,46803.06,2026-11-08 10:51:00,2026-12-14 16:12:10,MEDIUM: 2 Failures
+ACC0072,CUST0072,Arnav Rao,Chennai Anna Nagar,Active,2,2,43854.68,2026-10-28 18:46:54,2026-11-21 06:14:18,MEDIUM: 2 Failures
+ACC0006,CUST0006,Gayatri Reddy,Kolkata Park Street,Active,2,2,41999.69,2026-10-07 21:01:47,2026-11-08 06:04:00,MEDIUM: 2 Failures
+ACC0089,CUST0089,Aditya Chatterjee,Hyderabad Banjara Hills,Active,2,2,38300.02,2026-10-23 14:05:00,2026-10-25 18:46:20,MEDIUM: 2 Failures
+ACC0031,CUST0031,Karthik Kulkarni,Kolkata Park Street,Active,2,2,36778.18,2026-10-22 07:23:00,2026-11-12 12:17:00,MEDIUM: 2 Failures
+ACC0136,CUST0017,Karthik Patel,Kochi Central,Active,2,2,36770.76,2026-10-01 09:35:30,2026-12-22 12:02:44,MEDIUM: 2 Failures
+ACC0104,CUST0104,Kavya Banerjee,Chennai Anna Nagar,Active,2,2,34699.93,2026-10-06 12:28:10,2026-11-19 09:58:00,MEDIUM: 2 Failures
+ACC0106,CUST0106,Vikram Agarwal,Jaipur Malviya Nagar,Active,2,2,32739.54,2026-10-22 17:01:00,2026-11-16 21:40:00,MEDIUM: 2 Failures
+ACC0093,CUST0093,Rohan Krishnan,Kochi Central,Active,2,2,31654.79,2026-11-10 13:19:00,2026-11-11 13:47:54,MEDIUM: 2 Failures
+ACC0020,CUST0020,Suresh Banerjee,Pune Camp,Active,2,2,30562.14,2026-10-20 08:47:00,2026-11-06 06:29:00,MEDIUM: 2 Failures
+ACC0130,CUST0011,Neha Pillai,New Delhi Connaught Place,Active,2,2,27524.34,2026-11-19 19:01:01,2026-12-02 13:53:00,MEDIUM: 2 Failures
+ACC0132,CUST0013,Pranav Sharma,Bengaluru Mg Road,Active,2,2,27075.98,2026-10-27 18:58:50,2026-11-20 19:24:00,MEDIUM: 2 Failures
+ACC0017,CUST0017,Karthik Patel,Jaipur Malviya Nagar,Active,2,2,25436.35,2026-10-14 18:59:00,2026-10-21 16:35:13,MEDIUM: 2 Failures
+ACC0121,CUST0002,Shreya Kapoor,Hyderabad Banjara Hills,Active,2,2,23727.45,2026-10-17 07:53:47,2026-11-10 12:00:36,MEDIUM: 2 Failures
+ACC0085,CUST0085,Pooja Mishra,Mumbai Main,Active,2,2,21268.16,2026-11-03 21:32:24,2026-12-17 18:43:22,MEDIUM: 2 Failures
+ACC0090,CUST0090,Vikram Pandey,New Delhi Connaught Place,Active,2,2,12915.87,2026-10-25 06:57:21,2026-11-13 07:17:43,MEDIUM: 2 Failures
