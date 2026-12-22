@@ -1,0 +1,5 @@
+dataset_name,total_records,valid_records,invalid_records,incomplete_records,duplicate_records,missing_values,referential_integrity_issues
+customers,134,119,12,3,5,4,0
+branches,15,11,3,1,3,1,0
+accounts,196,179,15,2,5,2,6
+transactions,1578,1523,48,7,13,14,9

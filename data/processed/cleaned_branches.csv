@@ -1,0 +1,12 @@
+branch_id,branch_name,city,state,branch_manager
+BR001,Mumbai Main,Mumbai,Maharashtra,Rakesh Verma
+BR002,Andheri West,Mumbai,Maharashtra,Sunita Kulkarni
+BR003,Pune Camp,Pune,Maharashtra,Mahesh Deshmukh
+BR004,Bengaluru Mg Road,Bengaluru,Karnataka,Srinivas Rao
+BR005,Chennai Anna Nagar,Chennai,Tamil Nadu,Lakshmi Narayanan
+BR006,Hyderabad Banjara Hills,Hyderabad,Telangana,Venkat Reddy
+BR007,Kochi Central,Kochi,Kerala,Meera Menon
+BR008,New Delhi Connaught Place,New Delhi,Delhi,Arvind Khanna
+BR009,Kolkata Park Street,Kolkata,West Bengal,Debashish Sen
+BR010,Ahmedabad Navrangpura,Ahmedabad,Gujarat,Hitesh Patel
+BR011,Jaipur Malviya Nagar,Jaipur,Rajasthan,Rekha Choudhary

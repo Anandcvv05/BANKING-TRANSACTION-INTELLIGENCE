@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+logs/*.log
+
+# Raw banking data (protect sensitive raw data from accidental commits)
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Processed / local temp outputs (uncomment if team chooses not to track CSV outputs)
+# data/processed/*.csv
+# data/reports/*.csv
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment variables & secrets
+.env
+.env.*
